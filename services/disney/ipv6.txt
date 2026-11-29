@@ -29,8 +29,8 @@
 # (no public DNS addresses found)
 
 # Disney+ — babble.com
-2600:1406:35:5::1722:3e88
-2600:1406:35:5::1722:3e8b
+2600:1407:3c00:2e::17c8:9cd1
+2600:1407:3c00:2e::17c8:9cd5
 
 # Disney+ — babyzone.com
 # (no public DNS addresses found)
@@ -358,7 +358,7 @@
 2620:138:301d:4:8000::25
 
 # Disney+ — dssott.com
-2620:138:302f:4:8000::18
+2620:138:300d:4:8000::a3
 
 # Disney+ — dtci.co
 # (no public DNS addresses found)
@@ -373,14 +373,14 @@
 # (no public DNS addresses found)
 
 # Disney+ — espn.com
-2600:9000:200e:3800:d:ac18:e2c0:93a1
-2600:9000:200e:5000:d:ac18:e2c0:93a1
-2600:9000:200e:5400:d:ac18:e2c0:93a1
-2600:9000:200e:9000:d:ac18:e2c0:93a1
-2600:9000:200e:ca00:d:ac18:e2c0:93a1
-2600:9000:200e:d200:d:ac18:e2c0:93a1
-2600:9000:200e:d800:d:ac18:e2c0:93a1
-2600:9000:200e:f600:d:ac18:e2c0:93a1
+2600:9000:200e:1c00:d:ac18:e2c0:93a1
+2600:9000:200e:2600:d:ac18:e2c0:93a1
+2600:9000:200e:3400:d:ac18:e2c0:93a1
+2600:9000:200e:5a00:d:ac18:e2c0:93a1
+2600:9000:200e:6800:d:ac18:e2c0:93a1
+2600:9000:200e:a000:d:ac18:e2c0:93a1
+2600:9000:200e:ae00:d:ac18:e2c0:93a1
+2600:9000:200e:de00:d:ac18:e2c0:93a1
 
 # Disney+ — espn.hb.omtrdc.net
 # (no public DNS addresses found)
@@ -395,14 +395,14 @@
 # (no public DNS addresses found)
 
 # Disney+ — espnqa.com
-2600:9000:2616:1c00:b:fd26:df00:93a1
-2600:9000:2616:3e00:b:fd26:df00:93a1
-2600:9000:2616:6000:b:fd26:df00:93a1
-2600:9000:2616:8400:b:fd26:df00:93a1
-2600:9000:2616:9600:b:fd26:df00:93a1
-2600:9000:2616:c200:b:fd26:df00:93a1
-2600:9000:2616:c600:b:fd26:df00:93a1
-2600:9000:2616:e400:b:fd26:df00:93a1
+2600:9000:2616:3c00:b:fd26:df00:93a1
+2600:9000:2616:4800:b:fd26:df00:93a1
+2600:9000:2616:4a00:b:fd26:df00:93a1
+2600:9000:2616:6400:b:fd26:df00:93a1
+2600:9000:2616:da00:b:fd26:df00:93a1
+2600:9000:2616:dc00:b:fd26:df00:93a1
+2600:9000:2616:e600:b:fd26:df00:93a1
+2600:9000:2616:f000:b:fd26:df00:93a1
 
 # Disney+ — execute-api.us-east-1.amazonaws.com
 # (no public DNS addresses found)

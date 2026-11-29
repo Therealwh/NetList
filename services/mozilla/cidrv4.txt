@@ -43,8 +43,8 @@
 18.160.200.77/32
 
 # Mozilla — incoming-telemetry.thunderbird.net
+18.235.236.212/32
 98.86.152.194/32
-98.87.67.240/32
 
 # Mozilla — incoming.telemetry.mozilla.org
 34.54.185.247/32

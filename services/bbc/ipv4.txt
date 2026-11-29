@@ -2,8 +2,8 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # BBC — aod-dash-uk-live.akamaized.net
-23.64.114.198
-23.64.114.204
+23.205.110.212
+23.205.110.214
 
 # BBC — aod-hls-uk-live.akamaized.net
 23.205.110.204
@@ -99,8 +99,8 @@
 23.220.161.11
 
 # BBC — vod-sub-uk-live.akamaized.net
-23.33.20.206
-23.33.20.216
+23.220.161.16
+23.220.161.18
 
 # BBC — vod-thumb-uk-live.akamaized.net
 23.33.20.219
@@ -111,12 +111,12 @@
 23.220.161.20
 
 # BBC — vs-cmaf-push-uk-live.akamaized.net
-23.219.87.13
-23.53.127.177
+2.21.9.102
+2.21.9.111
 
 # BBC — vs-cmaf-pushb-ww-live.akamaized.net
-23.33.29.71
-23.33.29.79
+23.52.42.5
+23.52.42.59
 
 # BBC — vs-hls-push-uk-live.akamaized.net
 23.219.87.48
