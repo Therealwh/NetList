@@ -83,9 +83,7 @@
 192.0.66.2
 
 # Slack — wss-backup.slack.com
-3.213.4.111
-3.215.27.40
-34.232.2.134
+3.14.34.68
 
 # Slack — wss-mobile.slack.com
 3.211.37.212

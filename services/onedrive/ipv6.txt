@@ -11,11 +11,10 @@
 # (no public DNS addresses found)
 
 # OneDrive — oneclient.sfx.ms
-2600:1408:a:200::212:43c2
+2600:1408:a:201::212:430d
 2600:1408:a:201::212:430e
-2600:1408:a:201::212:4319
-2600:1408:a:201::212:431b
-2600:1408:a:203::170f:383
+2600:1408:a:202::170f:3cd
+2600:1408:a:202::170f:3ce
 
 # OneDrive — onedrive.com
 # (no public DNS addresses found)
@@ -33,7 +32,7 @@
 # (no public DNS addresses found)
 
 # OneDrive — skydrive.wns.windows.com
-2603:1030:40c:e::
+2603:1030:40c:e::2
 
 # OneDrive — spoprod-a.akamaihd.net
 # (no public DNS addresses found)

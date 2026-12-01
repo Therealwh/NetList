@@ -352,7 +352,8 @@
 # (no public DNS addresses found)
 
 # Nintendo — wiipartyu.com
-# (no public DNS addresses found)
+2606:4700:3030::6815:3669/128
+2606:4700:3033::ac43:8a30/128
 
 # Nintendo — wiisports.com
 # (no public DNS addresses found)

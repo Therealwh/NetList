@@ -1130,8 +1130,9 @@
 # (no public DNS addresses found)
 
 # KinoGo — kinogo.online
-104.18.12.83
-104.18.13.83
+104.26.10.244
+104.26.11.244
+172.67.69.47
 
 # KinoGo — kkt-online.kinogo.online
 # (no public DNS addresses found)
@@ -1269,8 +1270,9 @@
 # (no public DNS addresses found)
 
 # KinoGo — m.kinogo.online
-104.18.12.83
-104.18.13.83
+104.26.10.244
+104.26.11.244
+172.67.69.47
 
 # KinoGo — magyartortenelem.kinogo.online
 # (no public DNS addresses found)
@@ -2548,8 +2550,9 @@
 # (no public DNS addresses found)
 
 # KinoGo — w.kinogo.online
-104.18.12.83
-104.18.13.83
+104.26.10.244
+104.26.11.244
+172.67.69.47
 
 # KinoGo — wa.kinogo.online
 # (no public DNS addresses found)
@@ -3818,8 +3821,9 @@
 # (no public DNS addresses found)
 
 # KinoGo — www.kinogo.online
-104.18.12.83
-104.18.13.83
+104.26.10.244
+104.26.11.244
+172.67.69.47
 
 # KinoGo — www.kkt-online.kinogo.online
 # (no public DNS addresses found)

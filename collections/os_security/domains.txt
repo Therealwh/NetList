@@ -176,7 +176,6 @@ apple.co.th
 apple.co.uk
 apple.com
 apple.com.af
-apple.com.akadns.net
 apple.com.au
 apple.com.bo
 apple.com.br
@@ -1042,7 +1041,6 @@ collaborate.download.prss.microsoft.com
 collaborateppe.download.prss.microsoft.com
 communities.apple.com
 companymanager.microsoftonline.com
-configuration-lb.ls-apple.com.akadns.net
 configuration.apple.com
 configuration.apple.com.akadns.net
 configuration.ls.apple.com
@@ -2272,7 +2270,6 @@ provisioningapi.microsoftonline.com
 public-trust.com
 publicassets.cdn-apple.com
 pullstring.net
-push-apple.com.akadns.net
 push.apple.com
 pwabuilder.com
 pxt.io

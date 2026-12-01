@@ -21,10 +21,10 @@
 # (no public DNS addresses found)
 
 # Discord — discord-attachments-uploads-prd.storage.googleapis.com
-2607:f8b0:4004:c07::cf
 2607:f8b0:4004:c1b::cf
-2607:f8b0:4004:c1d::cf
 2607:f8b0:4004:c23::cf
+2607:f8b0:4004:c27::cf
+2607:f8b0:4004:c2f::cf
 
 # Discord — discord.co
 # (no public DNS addresses found)

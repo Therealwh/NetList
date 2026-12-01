@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "dataset": "netlist",
-  "generated_at": "2026-11-27T11:52:06+00:00",
+  "generated_at": "2026-12-01T20:36:09+00:00",
   "notice": "Кандидаты для проверки: наличие домена в списке не подтверждает блокировку, доступность или принадлежность IP сервису.",
   "counts": {
     "services": 277,
     "categories": 28,
-    "domains": 24139
+    "domains": 24136
   },
   "categories": [
     {
@@ -107,7 +107,7 @@
     {
       "id": "os_security",
       "services_count": 11,
-      "domains_count": 2668
+      "domains_count": 2665
     },
     {
       "id": "search_ecosystems",
@@ -723,7 +723,6 @@
         "apple.co.uk",
         "apple.com",
         "apple.com.af",
-        "apple.com.akadns.net",
         "apple.com.au",
         "apple.com.bo",
         "apple.com.br",
@@ -1439,7 +1438,6 @@
         "cn-smp-paymentservices.apple.com",
         "cnshopin.com",
         "communities.apple.com",
-        "configuration-lb.ls-apple.com.akadns.net",
         "configuration.apple.com",
         "configuration.apple.com.akadns.net",
         "configuration.ls.apple.com",
@@ -2147,7 +2145,6 @@
         "prostudiobeatscybersale.com",
         "publicassets.cdn-apple.com",
         "pullstring.net",
-        "push-apple.com.akadns.net",
         "push.apple.com",
         "quatrowireless.com",
         "quicktime.cc",
@@ -2331,7 +2328,7 @@
         "xp.apple.com",
         "yourmonsterbeats.com"
       ],
-      "domain_count": 1747,
+      "domain_count": 1744,
       "categories": [
         "os_security"
       ],

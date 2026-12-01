@@ -21,13 +21,15 @@
 # (no public DNS addresses found)
 
 # Discord — discord-attachments-uploads-prd.storage.googleapis.com
+142.250.31.207
+142.251.111.207
 142.251.16.207
 142.251.163.207
 142.251.179.207
 172.253.115.207
-172.253.122.207
+172.253.62.207
 172.253.63.207
-192.179.18.207
+192.178.155.207
 
 # Discord — discord.co
 104.17.117.93

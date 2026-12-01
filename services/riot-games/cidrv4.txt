@@ -135,8 +135,8 @@
 # (no public DNS addresses found)
 
 # Riot Games — riotgames.com
-23.53.35.167/32
-23.53.35.172/32
+23.39.174.184/32
+23.48.104.135/32
 
 # Riot Games — riotgames.info
 3.33.139.32/32

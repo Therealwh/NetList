@@ -6,7 +6,7 @@
 23.218.217.183
 
 # BBC — aod-hls-uk-live.akamaized.net
-23.218.217.152
+23.218.217.132
 23.218.217.187
 
 # BBC — aod-pod-uk-live.akamaized.net
@@ -69,8 +69,8 @@
 # (no public DNS addresses found)
 
 # BBC — bbcpersian.com
-23.58.157.135
-23.58.157.145
+23.212.250.134
+23.212.250.139
 
 # BBC — bbcverticals.com
 # (no public DNS addresses found)
@@ -79,49 +79,49 @@
 # (no public DNS addresses found)
 
 # BBC — ve-dash-uk-live.akamaized.net
-23.218.218.76
-23.218.218.80
+23.15.3.77
+23.15.3.82
 
 # BBC — ve-uhd-push-uk-live.akamaized.net
-23.218.218.68
-23.218.218.77
+23.15.3.77
+23.15.3.98
 
 # BBC — vod-dash-uk-live.akamaized.net
-23.46.156.136
-23.46.156.169
+23.205.104.14
+23.205.104.52
 
 # BBC — vod-dash-ww-live.akamaized.net
-23.46.156.156
-23.46.156.162
+23.205.104.12
+23.205.104.16
 
 # BBC — vod-hls-uk-live.akamaized.net
-23.215.0.42
-23.215.0.49
+23.205.104.19
+23.205.104.8
 
 # BBC — vod-sub-uk-live.akamaized.net
-23.205.105.10
-23.205.105.38
+23.15.3.68
+23.15.3.81
 
 # BBC — vod-thumb-uk-live.akamaized.net
-23.205.105.24
-23.205.105.44
+23.15.3.68
+23.15.3.78
 
 # BBC — vod-thumb-ww-live.akamaized.net
-23.46.156.156
-23.46.156.176
+23.205.104.12
+23.205.104.20
 
 # BBC — vs-cmaf-push-uk-live.akamaized.net
-23.15.3.77
-23.15.3.93
+23.223.247.203
+23.223.247.211
 
 # BBC — vs-cmaf-pushb-ww-live.akamaized.net
 23.218.217.24
 23.218.217.54
 
 # BBC — vs-hls-push-uk-live.akamaized.net
-23.218.218.72
-23.218.218.78
+23.15.3.79
+23.15.3.82
 
 # BBC — vs-hls-pushb-uk-live.akamaized.net
-23.218.218.76
-23.218.218.81
+23.15.3.89
+23.15.3.92
