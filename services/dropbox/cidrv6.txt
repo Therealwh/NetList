@@ -3,25 +3,25 @@
 # (no public DNS addresses found)
 
 # Dropbox — api-content-au.dropbox.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — api-content-eu.dropbox.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — api-content-jp.dropbox.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — api-content-photos.dropbox.com
-2620:100:601c:16::a27d:610/128
+2620:100:601f:16::a27d:910/128
 
 # Dropbox — api-content-uk.dropbox.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — api-content.dropbox.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — api-content1-eu.dropbox.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — app.hellosign.com
 # (no public DNS addresses found)
@@ -30,19 +30,19 @@
 # (no public DNS addresses found)
 
 # Dropbox — content-au.dropboxapi.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — content-eu.dropboxapi.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — content-jp.dropboxapi.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — content-uk.dropboxapi.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — content.dropboxapi.com
-2620:100:601c:14::a27d:60e/128
+2620:100:601f:14::a27d:90e/128
 
 # Dropbox — dash.ai
 # (no public DNS addresses found)
@@ -180,7 +180,7 @@
 # (no public DNS addresses found)
 
 # Dropbox — links.dropbox.com
-2620:100:601c:18::a27d:612/128
+2620:100:601f:18::a27d:912/128
 
 # Dropbox — paper-attachments.s3.amazonaws.com
 # (no public DNS addresses found)

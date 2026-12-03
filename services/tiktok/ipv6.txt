@@ -56,8 +56,8 @@
 # (no public DNS addresses found)
 
 # TikTok — p16-tiktokcdn-com.akamaized.net
-2600:1408:a:53::170f:345
-2600:1408:a:53::170f:355
+2600:1408:c400:29::17da:da48
+2600:1408:c400:29::17da:da4c
 
 # TikTok — roovza-launches.appsflyersdk.com
 # (no public DNS addresses found)
@@ -69,14 +69,14 @@
 # (no public DNS addresses found)
 
 # TikTok — roovza.skadsdk.appsflyersdk.com
-2600:9000:201d:2000:17:9ba7:39c0:93a1
-2600:9000:201d:3200:17:9ba7:39c0:93a1
-2600:9000:201d:5e00:17:9ba7:39c0:93a1
+2600:9000:201d:6800:17:9ba7:39c0:93a1
+2600:9000:201d:7400:17:9ba7:39c0:93a1
 2600:9000:201d:7800:17:9ba7:39c0:93a1
-2600:9000:201d:a200:17:9ba7:39c0:93a1
-2600:9000:201d:a800:17:9ba7:39c0:93a1
-2600:9000:201d:b600:17:9ba7:39c0:93a1
-2600:9000:201d:ec00:17:9ba7:39c0:93a1
+2600:9000:201d:ac00:17:9ba7:39c0:93a1
+2600:9000:201d:c400:17:9ba7:39c0:93a1
+2600:9000:201d:d000:17:9ba7:39c0:93a1
+2600:9000:201d:d800:17:9ba7:39c0:93a1
+2600:9000:201d:ee00:17:9ba7:39c0:93a1
 
 # TikTok — sgpstatp.com
 # (no public DNS addresses found)

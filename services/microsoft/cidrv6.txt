@@ -21,13 +21,15 @@
 # (no public DNS addresses found)
 
 # Microsoft — a122.dscg3.akamai.net
-2600:1408:a:201::212:4312/128
-2600:1408:a:201::212:4313/128
+2600:1404:ec00:63::1735:7f09/128
+2600:1404:ec00:63::1735:7f0e/128
+2600:1404:ec00:63::1735:7f19/128
+2600:1404:ec00:63::1735:7f1c/128
+2600:1404:ec00:63::1735:7f1e/128
 
 # Microsoft — a767.dscg3.akamai.net
-2600:1408:a:201::212:430f/128
-2600:1408:a:202::170f:3c6/128
-2600:1408:a:202::170f:3dd/128
+2600:141b:e800:5a::17ca:3d93/128
+2600:141b:e800:5a::17ca:3dbe/128
 
 # Microsoft — aadrm.cn
 # (no public DNS addresses found)
@@ -118,27 +120,27 @@
 # (no public DNS addresses found)
 
 # Microsoft — aurora-customization-usw2.lithium.com
-2600:9000:244d:1000:11:e84c:f680:93a1/128
-2600:9000:244d:1c00:11:e84c:f680:93a1/128
-2600:9000:244d:3800:11:e84c:f680:93a1/128
-2600:9000:244d:6c00:11:e84c:f680:93a1/128
-2600:9000:244d:8400:11:e84c:f680:93a1/128
-2600:9000:244d:8c00:11:e84c:f680:93a1/128
-2600:9000:244d:a800:11:e84c:f680:93a1/128
-2600:9000:244d:e600:11:e84c:f680:93a1/128
+2600:9000:244d:200:11:e84c:f680:93a1/128
+2600:9000:244d:4400:11:e84c:f680:93a1/128
+2600:9000:244d:6a00:11:e84c:f680:93a1/128
+2600:9000:244d:9200:11:e84c:f680:93a1/128
+2600:9000:244d:9c00:11:e84c:f680:93a1/128
+2600:9000:244d:b200:11:e84c:f680:93a1/128
+2600:9000:244d:c600:11:e84c:f680:93a1/128
+2600:9000:244d:de00:11:e84c:f680:93a1/128
 
 # Microsoft — auth.microsoft.com
 # (no public DNS addresses found)
 
 # Microsoft — autologon.microsoftazuread-sso.com
-2603:1036:3000:e8::2/128
-2603:1036:3000:e8::3/128
-2603:1036:3000:f0::2/128
-2603:1036:3000:f0::3/128
-2603:1036:3000:f0::4/128
-2603:1036:3000:f8::2/128
-2603:1036:3000:f8::3/128
-2603:1036:3000:f8::4/128
+2603:1036:3000:138::3/128
+2603:1036:3000:138::4/128
+2603:1037:1:128::6/128
+2603:1037:1:128::7/128
+2603:1037:1:128::9/128
+2603:1037:1:130::3/128
+2603:1037:1:130::5/128
+2603:1037:1:130::6/128
 
 # Microsoft — azcrmc-test.cn
 # (no public DNS addresses found)
@@ -298,10 +300,11 @@
 # (no public DNS addresses found)
 
 # Microsoft — azuremigrate.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2a04:4e42:79::684/128
 
 # Microsoft — azuremigratetest.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:1404:ec00:1e::17dc:a20e/128
+2600:1404:ec00:1e::17dc:a213/128
 
 # Microsoft — azuremresolver.cn
 # (no public DNS addresses found)
@@ -331,14 +334,12 @@
 # (no public DNS addresses found)
 
 # Microsoft — azurestackhub.download.prss.microsoft.com
-2600:1408:a:200::212:43c9/128
-2600:1408:a:200::212:43d2/128
-2600:1408:a:202::170f:3d7/128
-2600:1408:a:202::170f:3d9/128
-2600:1408:a:202::170f:3de/128
+2600:1404:ec00:1e::17dc:a20e/128
+2600:1404:ec00:1e::17dc:a213/128
 
 # Microsoft — azurestackhubuat.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:1404:ec00:1e::17dc:a20e/128
+2600:1404:ec00:1e::17dc:a213/128
 
 # Microsoft — azurestackvalidation.com
 # (no public DNS addresses found)
@@ -350,7 +351,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — b.c2r.ts.cdn.office.net
-2a04:4e42:95::684/128
+2a04:4e42:79::684/128
 
 # Microsoft — b2clogin.cn
 # (no public DNS addresses found)
@@ -369,24 +370,24 @@
 # (no public DNS addresses found)
 
 # Microsoft — bethesda.net
-2600:9000:27c2:0:1d:9d0:cd40:93a1/128
-2600:9000:27c2:1600:1d:9d0:cd40:93a1/128
-2600:9000:27c2:7a00:1d:9d0:cd40:93a1/128
-2600:9000:27c2:800:1d:9d0:cd40:93a1/128
+2600:9000:27c2:1000:1d:9d0:cd40:93a1/128
+2600:9000:27c2:2a00:1d:9d0:cd40:93a1/128
+2600:9000:27c2:6600:1d:9d0:cd40:93a1/128
 2600:9000:27c2:8e00:1d:9d0:cd40:93a1/128
-2600:9000:27c2:a400:1d:9d0:cd40:93a1/128
-2600:9000:27c2:d000:1d:9d0:cd40:93a1/128
+2600:9000:27c2:9600:1d:9d0:cd40:93a1/128
+2600:9000:27c2:e00:1d:9d0:cd40:93a1/128
 2600:9000:27c2:ea00:1d:9d0:cd40:93a1/128
+2600:9000:27c2:f400:1d:9d0:cd40:93a1/128
 
 # Microsoft — bethesdagamestudios.com
-2600:9000:215a:4800:1d:336e:4880:93a1/128
-2600:9000:215a:5200:1d:336e:4880:93a1/128
+2600:9000:215a:1c00:1d:336e:4880:93a1/128
+2600:9000:215a:3c00:1d:336e:4880:93a1/128
+2600:9000:215a:4200:1d:336e:4880:93a1/128
+2600:9000:215a:5800:1d:336e:4880:93a1/128
+2600:9000:215a:5c00:1d:336e:4880:93a1/128
 2600:9000:215a:7a00:1d:336e:4880:93a1/128
-2600:9000:215a:a400:1d:336e:4880:93a1/128
-2600:9000:215a:c000:1d:336e:4880:93a1/128
-2600:9000:215a:e000:1d:336e:4880:93a1/128
-2600:9000:215a:e00:1d:336e:4880:93a1/128
-2600:9000:215a:f800:1d:336e:4880:93a1/128
+2600:9000:215a:a800:1d:336e:4880:93a1/128
+2600:9000:215a:f000:1d:336e:4880:93a1/128
 
 # Microsoft — bethsoft.com
 # (no public DNS addresses found)
@@ -522,21 +523,14 @@
 # (no public DNS addresses found)
 
 # Microsoft — cbdstest.download.prss.microsoft.com
-2600:1408:a:200::212:43c9/128
-2600:1408:a:200::212:43d2/128
-2600:1408:a:202::170f:3d7/128
-2600:1408:a:202::170f:3d9/128
-2600:1408:a:202::170f:3de/128
+2600:141b:e800:74::173a:5569/128
+2600:141b:e800:74::173a:5571/128
 
 # Microsoft — ccs.login.microsoftonline.com
-2603:1036:303:3c03::2/128
-2603:1036:303:3c04::2/128
-2603:1036:303:3c09::2/128
-2603:1036:303:3c0d::2/128
-2603:1036:303:3c1b::2/128
-2603:1036:303:3c1e::2/128
-2603:1036:303:3c30::2/128
-2603:1036:303:3c36::2/128
+2603:1036:207:455::2/128
+2603:1036:207:458::2/128
+2603:1036:302:4842::2/128
+2603:1036:302:489a::2/128
 
 # Microsoft — cegid-cloud.cn
 # (no public DNS addresses found)
@@ -583,10 +577,10 @@
 # (no public DNS addresses found)
 
 # Microsoft — collaborate.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2a04:4e42:79::684/128
 
 # Microsoft — collaborateppe.download.prss.microsoft.com
-2a04:4e42:95::684/128
+# (no public DNS addresses found)
 
 # Microsoft — companymanager.microsoftonline.com
 2603:1036:3000:128::7/128
@@ -628,21 +622,25 @@
 # (no public DNS addresses found)
 
 # Microsoft — ctldl.windowsupdate.com
-2a04:4e42:95::684/128
+2600:1408:a:200::212:43d4/128
+2600:1408:a:201::212:4304/128
+2600:1408:a:201::212:430a/128
+2600:1408:a:201::212:430e/128
+2600:1408:a:201::212:430f/128
 
 # Microsoft — developer.microsoft.com
 2600:1408:c400:f8a::b69/128
 2600:1408:c400:f96::b69/128
 
 # Microsoft — device.login.microsoftonline.com
-2603:1036:3000:138::3/128
-2603:1036:3000:138::4/128
-2603:1036:3000:138::5/128
-2603:1036:3000:138::6/128
-2603:1037:1:128::8/128
-2603:1037:1:128::9/128
-2603:1037:1:130::3/128
-2603:1037:1:130::6/128
+2603:1036:3000:e8::1/128
+2603:1036:3000:e8::2/128
+2603:1036:3000:e8::3/128
+2603:1036:3000:f0::2/128
+2603:1036:3000:f0::3/128
+2603:1036:3000:f8::2/128
+2603:1036:3000:f8::3/128
+2603:1036:3000:f8::4/128
 
 # Microsoft — devopsassessment.net
 # (no public DNS addresses found)
@@ -671,14 +669,12 @@
 # (no public DNS addresses found)
 
 # Microsoft — dreamspark.download.prss.microsoft.com
-2600:1408:a:200::212:43c4/128
-2600:1408:a:200::212:43ca/128
-2600:1408:a:200::212:43d9/128
-2600:1408:a:202::170f:3cd/128
-2600:1408:a:202::170f:3d9/128
+2600:141b:e800:74::173a:5569/128
+2600:141b:e800:74::173a:5571/128
 
 # Microsoft — dreamsparkuat.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:141b:e800:74::173a:5569/128
+2600:141b:e800:74::173a:5571/128
 
 # Microsoft — dwh5.com
 # (no public DNS addresses found)
@@ -723,7 +719,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — f.c2r.ts.cdn.office.net
-2a04:4e42:77::684/128
+2600:141b:1c00:30::1739:5a65/128
+2600:141b:1c00:30::1739:5a6c/128
 
 # Microsoft — fabric.io
 2001:4860:4802:32::1d/128
@@ -787,14 +784,14 @@
 # (no public DNS addresses found)
 
 # Microsoft — graph.microsoft.com
-2603:1036:3000:10::82/128
-2603:1036:3000:10::83/128
-2603:1036:3000:18::80/128
-2603:1036:3000:8::80/128
-2603:1036:3000:8::81/128
-2603:1036:3000:8::82/128
-2603:1037:1:10::80/128
-2603:1037:1:8::81/128
+2603:1036:3000:128::80/128
+2603:1036:3000:128::82/128
+2603:1036:3000:128::83/128
+2603:1036:3000:128::84/128
+2603:1036:3000:130::80/128
+2603:1037:1:130::80/128
+2603:1037:1:130::81/128
+2603:1037:1:138::83/128
 
 # Microsoft — graphengine.io
 # (no public DNS addresses found)
@@ -806,14 +803,14 @@
 # (no public DNS addresses found)
 
 # Microsoft — helpshift.com
-2600:9000:201f:1000:b:5dfc:a1c0:93a1/128
-2600:9000:201f:2600:b:5dfc:a1c0:93a1/128
-2600:9000:201f:3600:b:5dfc:a1c0:93a1/128
-2600:9000:201f:6a00:b:5dfc:a1c0:93a1/128
-2600:9000:201f:a000:b:5dfc:a1c0:93a1/128
-2600:9000:201f:a00:b:5dfc:a1c0:93a1/128
-2600:9000:201f:e000:b:5dfc:a1c0:93a1/128
-2600:9000:201f:e00:b:5dfc:a1c0:93a1/128
+2600:9000:201f:5000:b:5dfc:a1c0:93a1/128
+2600:9000:201f:6200:b:5dfc:a1c0:93a1/128
+2600:9000:201f:7800:b:5dfc:a1c0:93a1/128
+2600:9000:201f:8600:b:5dfc:a1c0:93a1/128
+2600:9000:201f:9800:b:5dfc:a1c0:93a1/128
+2600:9000:201f:b000:b:5dfc:a1c0:93a1/128
+2600:9000:201f:fc00:b:5dfc:a1c0:93a1/128
+2600:9000:201f:fe00:b:5dfc:a1c0:93a1/128
 
 # Microsoft — here.com
 # (no public DNS addresses found)
@@ -864,15 +861,12 @@
 # (no public DNS addresses found)
 
 # Microsoft — img-prod-cms-rt-microsoft-com.akamaized.net
-2600:1408:c400:5::17c7:3713/128
-2600:1408:c400:5::17c7:3721/128
+2600:141b:f000:1e::1737:f34b/128
+2600:141b:f000:1e::1737:f34f/128
 
 # Microsoft — img-s-msn-com.akamaized.net
-2600:1408:a:53::170f:349/128
-2600:1408:a:53::170f:34f/128
-2600:1408:a:53::170f:357/128
-2600:1408:a:53::170f:35c/128
-2600:1408:a:53::170f:35f/128
+2600:141b:f000:1e::1737:f349/128
+2600:141b:f000:1e::1737:f34f/128
 
 # Microsoft — ingads.com
 # (no public DNS addresses found)
@@ -893,13 +887,18 @@
 # (no public DNS addresses found)
 
 # Microsoft — itacademy.download.prss.microsoft.com
-2600:1408:a:200::212:43d9/128
+2600:1408:a:200::212:43c4/128
+2600:1408:a:200::212:43ca/128
 2600:1408:a:201::212:4313/128
-2600:1408:a:202::170f:3d9/128
-2600:1408:a:202::170f:3de/128
+2600:1408:a:202::170f:3cd/128
+2600:1408:a:203::170f:388/128
 
 # Microsoft — itacademyuat.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:1408:a:200::212:43c4/128
+2600:1408:a:200::212:43ca/128
+2600:1408:a:201::212:4313/128
+2600:1408:a:202::170f:3cd/128
+2600:1408:a:203::170f:388/128
 
 # Microsoft — joinms.com
 2600:1f18:4ae:c605:dd5d:b838:5816:d7fb/128
@@ -924,14 +923,12 @@
 # (no public DNS addresses found)
 
 # Microsoft — lex.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:141b:1c00:30::1739:5a69/128
+2600:141b:1c00:30::1739:5a6d/128
 
 # Microsoft — lexuat.download.prss.microsoft.com
-2600:1408:a:200::212:43c4/128
-2600:1408:a:201::212:4312/128
-2600:1408:a:201::212:4313/128
-2600:1408:a:202::170f:3de/128
-2600:1408:a:203::170f:388/128
+2600:141b:1c00:30::1739:5a69/128
+2600:141b:1c00:30::1739:5a6d/128
 
 # Microsoft — live.cn
 # (no public DNS addresses found)
@@ -952,11 +949,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — livetileedge.dsx.mp.microsoft.com.edgekey.net
-2600:1407:3c00:1a91::4106/128
-2600:1407:3c00:1a97::4106/128
-2600:1407:3c00:1a9c::4106/128
-2600:1407:3c00:1a9f::4106/128
-2600:1407:3c00:1aa1::4106/128
+2600:1408:a:197::4106/128
+2600:1408:a:19b::4106/128
 
 # Microsoft — livingyourambition.com
 # (no public DNS addresses found)
@@ -966,63 +960,63 @@
 
 # Microsoft — login-us.microsoftonline.com
 2603:1036:3000:138::3/128
-2603:1036:3000:138::4/128
 2603:1036:3000:138::5/128
-2603:1037:1:128::6/128
+2603:1036:3000:138::6/128
 2603:1037:1:128::8/128
 2603:1037:1:128::9/128
+2603:1037:1:130::3/128
 2603:1037:1:130::4/128
-2603:1037:1:130::6/128
+2603:1037:1:130::5/128
 
 # Microsoft — login.microsoft.com
 2603:1036:3000:e8::1/128
 2603:1036:3000:e8::3/128
-2603:1036:3000:e8::4/128
-2603:1036:3000:f0::1/128
+2603:1036:3000:f0::3/128
+2603:1036:3000:f0::4/128
 2603:1036:3000:f8::1/128
 2603:1036:3000:f8::2/128
 2603:1036:3000:f8::3/128
 2603:1036:3000:f8::4/128
 
 # Microsoft — login.microsoftonline.com
-2603:1036:3000:138::5/128
-2603:1036:3000:138::6/128
-2603:1037:1:128::7/128
-2603:1037:1:128::8/128
-2603:1037:1:130::3/128
-2603:1037:1:130::4/128
-2603:1037:1:130::5/128
-2603:1037:1:130::6/128
-
-# Microsoft — login.windows.net
-2603:1036:3000:138::3/128
-2603:1036:3000:138::6/128
-2603:1037:1:128::6/128
-2603:1037:1:128::7/128
-2603:1037:1:128::9/128
-2603:1037:1:130::4/128
-2603:1037:1:130::5/128
-2603:1037:1:130::6/128
-
-# Microsoft — logincert.microsoftonline.com
-2603:1036:3000:138::3/128
-2603:1036:3000:138::4/128
-2603:1036:3000:138::6/128
-2603:1037:1:128::8/128
-2603:1037:1:128::9/128
-2603:1037:1:130::3/128
-2603:1037:1:130::4/128
-2603:1037:1:130::6/128
-
-# Microsoft — loginex.microsoftonline.com
-2603:1036:3000:e8::1/128
 2603:1036:3000:e8::2/128
 2603:1036:3000:e8::3/128
 2603:1036:3000:e8::4/128
 2603:1036:3000:f0::1/128
 2603:1036:3000:f0::2/128
-2603:1036:3000:f0::4/128
+2603:1036:3000:f0::3/128
+2603:1036:3000:f8::1/128
 2603:1036:3000:f8::3/128
+
+# Microsoft — login.windows.net
+2603:1036:3000:138::3/128
+2603:1036:3000:138::5/128
+2603:1036:3000:138::6/128
+2603:1037:1:128::6/128
+2603:1037:1:128::8/128
+2603:1037:1:128::9/128
+2603:1037:1:130::3/128
+2603:1037:1:130::6/128
+
+# Microsoft — logincert.microsoftonline.com
+2603:1036:3000:138::3/128
+2603:1036:3000:138::4/128
+2603:1036:3000:138::5/128
+2603:1036:3000:138::6/128
+2603:1037:1:128::7/128
+2603:1037:1:128::9/128
+2603:1037:1:130::5/128
+2603:1037:1:130::6/128
+
+# Microsoft — loginex.microsoftonline.com
+2603:1036:3000:138::4/128
+2603:1036:3000:138::5/128
+2603:1037:1:128::6/128
+2603:1037:1:128::7/128
+2603:1037:1:128::9/128
+2603:1037:1:130::3/128
+2603:1037:1:130::4/128
+2603:1037:1:130::5/128
 
 # Microsoft — lync.cn
 # (no public DNS addresses found)
@@ -1061,7 +1055,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — mbs.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:1404:ec00:63::1735:7f1e/128
+2600:1404:ec00:63::1735:7f21/128
 
 # Microsoft — mcchcdn.com
 # (no public DNS addresses found)
@@ -1137,7 +1132,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — microsoft.com
-2603:1061:14:76::1/128
+2603:1061:14:47::1/128
 
 # Microsoft — microsoft.com.nsatc.net
 # (no public DNS addresses found)
@@ -1506,21 +1501,14 @@
 # (no public DNS addresses found)
 
 # Microsoft — mpnbenefits.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2a04:4e42:77::684/128
 
 # Microsoft — mpnbenefitsrtl.download.prss.microsoft.com
-2600:1408:a:200::212:43d2/128
-2600:1408:a:201::212:4309/128
-2600:1408:a:202::170f:3c5/128
-2600:1408:a:202::170f:3c6/128
-2600:1408:a:202::170f:3d7/128
+2a04:4e42:95::684/128
 
 # Microsoft — mpnbenefitsrtluat.download.prss.microsoft.com
-2600:1408:a:200::212:43d2/128
-2600:1408:a:201::212:4309/128
-2600:1408:a:202::170f:3c5/128
-2600:1408:a:202::170f:3c6/128
-2600:1408:a:202::170f:3d7/128
+2600:141b:e800:59::1735:7e07/128
+2600:141b:e800:59::1735:7e10/128
 
 # Microsoft — mpnevolution.com
 # (no public DNS addresses found)
@@ -1565,14 +1553,11 @@
 # (no public DNS addresses found)
 
 # Microsoft — msdn.download.prss.microsoft.com
-2600:1408:a:201::212:4309/128
-2600:1408:a:201::212:4312/128
-2600:1408:a:202::170f:3c5/128
-2600:1408:a:202::170f:3c6/128
-2600:1408:a:203::170f:388/128
+# (no public DNS addresses found)
 
 # Microsoft — msdprod-ad.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:141b:e800:59::1735:7e2f/128
+2600:141b:e800:59::1735:7e33/128
 
 # Microsoft — msecnd.net
 # (no public DNS addresses found)
@@ -1692,11 +1677,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — msproduct.download.prss.microsoft.com
-2600:1408:a:201::212:4309/128
-2600:1408:a:201::212:4312/128
-2600:1408:a:202::170f:3c5/128
-2600:1408:a:202::170f:3c6/128
-2600:1408:a:202::170f:3d1/128
+2a04:4e42:79::684/128
 
 # Microsoft — msra.cn
 # (no public DNS addresses found)
@@ -1738,11 +1719,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — myvs.download.prss.microsoft.com
-2600:1408:a:201::212:4309/128
-2600:1408:a:201::212:4312/128
-2600:1408:a:201::212:4313/128
-2600:1408:a:202::170f:3d1/128
-2600:1408:a:203::170f:388/128
+2a04:4e42:95::684/128
 
 # Microsoft — nextechafrica.net
 # (no public DNS addresses found)
@@ -1775,13 +1752,14 @@
 # (no public DNS addresses found)
 
 # Microsoft — oemsoc.download.prss.microsoft.com
-2600:1408:a:200::212:43d9/128
-2600:1408:a:201::212:4313/128
-2600:1408:a:202::170f:3d9/128
-2600:1408:a:202::170f:3de/128
+2600:141b:1c00:51::17d5:ca89/128
+2600:141b:1c00:51::17d5:caa7/128
+2600:141b:1c00:51::17d5:cac0/128
 
 # Microsoft — oemsocuat.download.prss.microsoft.com
-2a04:4e42:79::684/128
+2600:141b:1c00:51::17d5:ca89/128
+2600:141b:1c00:51::17d5:caa7/128
+2600:141b:1c00:51::17d5:cac0/128
 
 # Microsoft — office.com
 2620:1ec:a92::156/128
@@ -1809,28 +1787,29 @@
 # (no public DNS addresses found)
 
 # Microsoft — officeapps.live.com
-2603:1063:2000:2::12/128
-2603:1063:2000:3::12/128
+2603:1063:2000:1::12/128
+2603:1063:2000::12/128
 
 # Microsoft — officecdn-microsoft-com.akamaized.net
 2600:1408:a:200::212:43cf/128
 2600:1408:a:201::212:4318/128
 
 # Microsoft — officecdn.microsoft.com
-2a04:4e42:77::684/128
+2600:141b:1c00:10::172c:c9aa/128
+2600:141b:1c00:10::172c:c9ae/128
+2600:141b:1c00:51::17d5:cac2/128
 
 # Microsoft — officedev.cn
 # (no public DNS addresses found)
 
 # Microsoft — officemkt.download.prss.microsoft.com
-2a04:4e42:79::684/128
+2600:141b:e800:59::1735:7e07/128
+2600:141b:e800:59::1735:7e10/128
 
 # Microsoft — officemktuat.download.prss.microsoft.com
-2600:1408:a:201::212:4309/128
-2600:1408:a:201::212:4312/128
-2600:1408:a:201::212:4313/128
-2600:1408:a:202::170f:3d1/128
-2600:1408:a:203::170f:388/128
+2600:141b:1c00:10::172c:c9b3/128
+2600:141b:1c00:10::172c:c9b4/128
+2600:141b:1c00:51::17d5:cac0/128
 
 # Microsoft — officeplus.cn
 # (no public DNS addresses found)
@@ -1912,14 +1891,14 @@
 # (no public DNS addresses found)
 
 # Microsoft — outlook.office365.com
-2603:1036:302:505e::2/128
-2603:1036:303:4850::2/128
-2603:1036:304:801::2/128
-2603:1036:307:54ae::2/128
-2603:1036:309:800::2/128
-2603:1036:30c:90b::2/128
-2603:1036:5:450::2/128
-2603:1056:c04:894::2/128
+2603:1036:207:45a::2/128
+2603:1036:207:45c::2/128
+2603:1036:207:86c::2/128
+2603:1036:302:4158::2/128
+2603:1036:302:415e::2/128
+2603:1036:302:481e::2/128
+2603:1036:302:4835::2/128
+2603:1036:302:4843::2/128
 
 # Microsoft — outlookgroups.ms
 # (no public DNS addresses found)
@@ -2018,11 +1997,11 @@
 # (no public DNS addresses found)
 
 # Microsoft — rsm.download.prss.microsoft.com
-2600:1408:a:202::170f:3c5/128
-2600:1408:a:202::170f:3c6/128
-2600:1408:a:202::170f:3d1/128
-2600:1408:a:202::170f:3d7/128
-2600:1408:a:202::170f:3de/128
+2600:141b:f000:1e::1737:f348/128
+2600:141b:f000:1e::1737:f34a/128
+2600:141b:f000:4::17c8:8e/128
+2600:141b:f000:4::17c8:96/128
+2600:141b:f000:4::17c8:9a/128
 
 # Microsoft — s-microsoft.com
 # (no public DNS addresses found)
@@ -2040,11 +2019,11 @@
 # (no public DNS addresses found)
 
 # Microsoft — sclive.net
-2606:4700:9647::5eb7:29d0/128
-2606:4700:9765::a062:1802/128
-2606:4700:9ae9::84a:f291/128
-2606:4700:9b03::44e3:ffaa/128
-2606:4700:9c6b::4af:e432/128
+2606:4700:83b0::168f:7145/128
+2606:4700:83b2::b21d:d777/128
+2606:4700:83b4::4938:18b1/128
+2606:4700:83b6::b70:27c3/128
+2606:4700:8dd0::38a2:a376/128
 
 # Microsoft — sdx.microsoft.com
 # (no public DNS addresses found)
@@ -2071,8 +2050,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — shell.cdn.office.net
-2600:1407:3c00:1a83::4b36/128
-2600:1407:3c00:1a88::4b36/128
+2600:1408:a:185::4b36/128
+2600:1408:a:18d::4b36/128
 
 # Microsoft — signalr.net
 # (no public DNS addresses found)
@@ -2134,22 +2113,19 @@
 # (no public DNS addresses found)
 
 # Microsoft — statics.teams.cdn.office.net
-2600:1408:a:200::212:43d3/128
-2600:1408:a:201::212:4306/128
+2600:141b:e800:58::1735:7eb6/128
+2600:141b:e800:58::1735:7ebd/128
 
 # Microsoft — storecorefulfillment.download.prss.microsoft.com
-2a04:4e42:77::684/128
+2a04:4e42:79::684/128
 
 # Microsoft — storeedge.microsoft.com
-2600:1407:3c00:1a91::ae0/128
-2600:1407:3c00:1a9e::ae0/128
+2600:1407:3c00:1980::ae0/128
+2600:1407:3c00:199c::ae0/128
 
 # Microsoft — storeedgefd.dsx.mp.microsoft.com
-2600:1407:3c00:1a87::4106/128
-2600:1407:3c00:1a8d::4106/128
-2600:1407:3c00:1a8f::4106/128
-2600:1407:3c00:1a96::4106/128
-2600:1407:3c00:1a97::4106/128
+2600:1408:a:197::4106/128
+2600:1408:a:19b::4106/128
 
 # Microsoft — successwithteams.com
 # (no public DNS addresses found)
@@ -2158,7 +2134,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — surface.download.prss.microsoft.com
-2a04:4e42:95::684/128
+# (no public DNS addresses found)
 
 # Microsoft — surface.downloads.prss.microsoft.com
 2a04:4e42:77::684/128
@@ -2167,15 +2143,15 @@
 # (no public DNS addresses found)
 
 # Microsoft — sway-cdn.com
-2600:141b:1c00:2292::26ad/128
-2600:141b:1c00:22a5::26ad/128
+2600:141b:1c00:11a1::26ad/128
+2600:141b:1c00:11a2::26ad/128
 
 # Microsoft — sway-extensions.com
-2600:141b:1c00:2292::26ad/128
-2600:141b:1c00:22a5::26ad/128
+2600:141b:1c00:11a1::26ad/128
+2600:141b:1c00:11a2::26ad/128
 
 # Microsoft — sway.com
-2603:1036:2408::22/128
+2603:1036:2408::1e/128
 
 # Microsoft — syncshop.cn
 # (no public DNS addresses found)
@@ -2276,14 +2252,10 @@
 # (no public DNS addresses found)
 
 # Microsoft — vlportal.download.prss.microsoft.com
-2a04:4e42:77::684/128
+2a04:4e42:79::684/128
 
 # Microsoft — volic.download.prss.microsoft.com
-2600:1408:a:200::212:43c3/128
-2600:1408:a:200::212:43c4/128
-2600:1408:a:200::212:43ce/128
-2600:1408:a:202::170f:3c4/128
-2600:1408:a:202::170f:3cd/128
+2a04:4e42:79::684/128
 
 # Microsoft — vsallin.net
 # (no public DNS addresses found)
@@ -2307,11 +2279,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — vz.download.prss.microsoft.com
-2600:1408:a:201::212:4309/128
-2600:1408:a:201::212:430c/128
-2600:1408:a:201::212:430e/128
-2600:1408:a:203::170f:388/128
-2600:1408:a:203::170f:38c/128
+2600:141b:e800:58::1735:7e8e/128
+2600:141b:e800:58::1735:7eb3/128
 
 # Microsoft — wbd.ms
 # (no public DNS addresses found)
@@ -2320,7 +2289,10 @@
 # (no public DNS addresses found)
 
 # Microsoft — windbg.download.prss.microsoft.com
-2a04:4e42:95::684/128
+2600:141b:f000:1e::1737:f348/128
+2600:141b:f000:1e::1737:f34a/128
+2600:141b:f000:4::17c8:8e/128
+2600:141b:f000:4::17c8:9a/128
 
 # Microsoft — windows-int.net
 # (no public DNS addresses found)

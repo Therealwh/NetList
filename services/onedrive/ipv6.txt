@@ -11,10 +11,11 @@
 # (no public DNS addresses found)
 
 # OneDrive — oneclient.sfx.ms
-2600:1408:a:201::212:430d
-2600:1408:a:201::212:430e
-2600:1408:a:202::170f:3cd
-2600:1408:a:202::170f:3ce
+2600:141b:e800:59::1735:7e05
+2600:141b:e800:59::1735:7e39
+2600:141b:e800:59::1735:7e3d
+2600:141b:e800:59::1735:7e45
+2600:141b:e800:59::1735:7e46
 
 # OneDrive — onedrive.com
 # (no public DNS addresses found)

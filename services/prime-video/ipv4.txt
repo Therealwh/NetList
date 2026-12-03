@@ -20,8 +20,8 @@
 3.171.38.57
 
 # Prime Video — avodmp4s3ww-a.akamaihd.net
-23.15.3.81
-23.15.3.86
+23.219.36.100
+23.219.36.103
 
 # Prime Video — d1v5ir2lpwr8os.cloudfront.net
 18.160.37.178
@@ -54,14 +54,14 @@
 3.171.38.7
 
 # Prime Video — fls-na.amazon.com
-107.22.174.129
-23.21.198.108
-52.1.219.233
-52.2.89.24
-54.160.91.129
-54.234.44.142
-98.89.166.217
-98.95.24.22
+184.194.231.41
+32.198.189.210
+32.199.11.193
+34.206.225.233
+44.193.237.245
+52.20.129.166
+52.3.125.145
+52.91.121.158
 
 # Prime Video — media-amazon.com
 # (no public DNS addresses found)
@@ -76,4 +76,4 @@
 # (no public DNS addresses found)
 
 # Prime Video — www.amazon.com
-3.170.36.206
+23.221.242.147

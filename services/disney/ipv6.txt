@@ -29,8 +29,8 @@
 # (no public DNS addresses found)
 
 # Disney+ — babble.com
-2600:1408:5400:1c::173d:b38
-2600:1408:5400:1c::173d:b4c
+2600:141b:1c00:8::1728:b304
+2600:141b:1c00:8::1728:b33f
 
 # Disney+ — babyzone.com
 # (no public DNS addresses found)
@@ -209,8 +209,8 @@
 2600:1901:0:84f4::80
 
 # Disney+ — disneybaby.com
-2600:1408:5400:1c::173d:b38
-2600:1408:5400:1c::173d:b4c
+2600:141b:1c00:8::1728:b304
+2600:141b:1c00:8::1728:b33f
 
 # Disney+ — disneycareers.com
 # (no public DNS addresses found)
@@ -324,8 +324,8 @@
 2600:1901:0:84f4::80
 
 # Disney+ — disneystore.com
-2600:1408:c400:21::17d4:fb4a
-2600:1408:c400:21::17d4:fb5b
+2600:1408:c400:16::17d4:f808
+2600:1408:c400:16::17d4:f80e
 
 # Disney+ — disneystreaming.com
 2600:1901:0:84f4::80
@@ -358,7 +358,7 @@
 2620:138:301d:4:8000::25
 
 # Disney+ — dssott.com
-2620:138:300d:4:8000::a3
+2620:138:302f:4:8000::18
 
 # Disney+ — dtci.co
 # (no public DNS addresses found)
@@ -373,14 +373,14 @@
 # (no public DNS addresses found)
 
 # Disney+ — espn.com
-2600:9000:24f4:1000:d:ac18:e2c0:93a1
-2600:9000:24f4:2200:d:ac18:e2c0:93a1
-2600:9000:24f4:5200:d:ac18:e2c0:93a1
+2600:9000:24f4:2e00:d:ac18:e2c0:93a1
 2600:9000:24f4:600:d:ac18:e2c0:93a1
-2600:9000:24f4:9600:d:ac18:e2c0:93a1
-2600:9000:24f4:a00:d:ac18:e2c0:93a1
-2600:9000:24f4:b800:d:ac18:e2c0:93a1
-2600:9000:24f4:fa00:d:ac18:e2c0:93a1
+2600:9000:24f4:6a00:d:ac18:e2c0:93a1
+2600:9000:24f4:8000:d:ac18:e2c0:93a1
+2600:9000:24f4:9800:d:ac18:e2c0:93a1
+2600:9000:24f4:9c00:d:ac18:e2c0:93a1
+2600:9000:24f4:c00:d:ac18:e2c0:93a1
+2600:9000:24f4:e600:d:ac18:e2c0:93a1
 
 # Disney+ — espn.hb.omtrdc.net
 # (no public DNS addresses found)
@@ -395,14 +395,14 @@
 # (no public DNS addresses found)
 
 # Disney+ — espnqa.com
-2600:9000:286d:0:b:fd26:df00:93a1
-2600:9000:286d:1800:b:fd26:df00:93a1
+2600:9000:286d:1c00:b:fd26:df00:93a1
 2600:9000:286d:2e00:b:fd26:df00:93a1
-2600:9000:286d:5400:b:fd26:df00:93a1
-2600:9000:286d:6000:b:fd26:df00:93a1
-2600:9000:286d:a600:b:fd26:df00:93a1
-2600:9000:286d:c400:b:fd26:df00:93a1
-2600:9000:286d:dc00:b:fd26:df00:93a1
+2600:9000:286d:3000:b:fd26:df00:93a1
+2600:9000:286d:5c00:b:fd26:df00:93a1
+2600:9000:286d:800:b:fd26:df00:93a1
+2600:9000:286d:c00:b:fd26:df00:93a1
+2600:9000:286d:d800:b:fd26:df00:93a1
+2600:9000:286d:e000:b:fd26:df00:93a1
 
 # Disney+ — execute-api.us-east-1.amazonaws.com
 # (no public DNS addresses found)
@@ -426,8 +426,8 @@
 # (no public DNS addresses found)
 
 # Disney+ — hsprepack.akamaized.net
-2600:1408:c400:8::17cd:6832
-2600:1408:c400:8::17cd:6833
+2600:1408:ec00:1c::17d7:27
+2600:1408:ec00:1c::17d7:2b
 
 # Disney+ — js-agent.newrelic.com
 2602:816:5001::39
@@ -486,8 +486,8 @@
 2600:1901:0:84f4::80
 
 # Disney+ — shopdisney.com
-2600:141b:f000:36::1728:1287
-2600:141b:f000:36::1728:12a7
+2600:1408:a:21::212:4388
+2600:1408:a:21::212:439f
 
 # Disney+ — shops-disney.com
 # (no public DNS addresses found)
@@ -511,15 +511,16 @@
 2600:1901:0:84f4::80
 
 # Disney+ — starwars.com
-2600:141b:f000:36::1728:1289
-2600:141b:f000:36::1728:128f
+2600:1408:a:21::212:438b
+2600:1408:a:21::212:43a3
 
 # Disney+ — starwarsgalacticstarcruiser.com
 2600:1901:0:84f4::80
 
 # Disney+ — starwarskids.com
-2600:1408:a:53::170f:35b
-2600:1408:a:53::170f:35d
+2600:1408:c400:29::17da:da44
+2600:1408:c400:29::17da:da46
+2600:1408:c400:29::17da:da4c
 
 # Disney+ — streamingdisney.net
 # (no public DNS addresses found)

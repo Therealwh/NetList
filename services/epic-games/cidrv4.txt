@@ -2,7 +2,7 @@
 # Epic Games — battlebreakers.com
 3.212.246.211/32
 52.6.23.118/32
-54.237.176.18/32
+52.86.95.51/32
 
 # Epic Games — eac-cdn.com
 # (no public DNS addresses found)
@@ -38,22 +38,22 @@
 # Epic Games — paragon.com
 3.212.246.211/32
 52.6.23.118/32
-54.237.176.18/32
+52.86.95.51/32
 
 # Epic Games — playparagon.com
 3.212.246.211/32
 52.6.23.118/32
-54.237.176.18/32
+52.86.95.51/32
 
 # Epic Games — roborecall.com
 3.212.246.211/32
 52.6.23.118/32
-54.237.176.18/32
+52.86.95.51/32
 
 # Epic Games — shadowcomplex.com
 3.212.246.211/32
 52.6.23.118/32
-54.237.176.18/32
+52.86.95.51/32
 
 # Epic Games — spyjinx.com
 104.21.73.35/32
@@ -65,4 +65,5 @@
 
 # Epic Games — unrealtournament.com
 107.20.189.144/32
-52.6.244.202/32
+18.209.156.131/32
+32.192.167.172/32
