@@ -2,48 +2,48 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Roblox — d1unuk07s6td74.cloudfront.net
-108.138.82.106
-108.138.82.116
-108.138.82.47
-108.138.82.8
+3.175.29.219
+3.175.29.231
+3.175.29.3
+3.175.29.50
 
 # Roblox — d348twzf7a8p5.cloudfront.net
-3.162.130.103
-3.162.130.107
-3.162.130.164
-3.162.130.230
+18.161.3.10
+18.161.3.111
+18.161.3.167
+18.161.3.45
 
 # Roblox — devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
-3.5.105.51
-3.5.107.152
-3.5.132.200
-3.5.90.5
-3.5.91.121
-3.5.92.72
-52.219.110.98
-52.219.92.218
+3.5.106.126
+3.5.111.20
+3.5.130.247
+3.5.131.184
+3.5.132.198
+3.5.92.66
+52.219.108.146
+52.219.111.138
 
 # Roblox — doy2mn9upadnk.cloudfront.net
-18.154.230.121
-18.154.230.157
-18.154.230.7
-18.154.230.95
+3.169.167.145
+3.169.167.45
+3.169.167.46
+3.169.167.63
 
 # Roblox — roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
-3.5.104.55
-3.5.106.123
-3.5.110.19
-3.5.128.207
-3.5.133.223
-3.5.89.69
-52.219.178.2
-52.219.94.226
+3.5.108.166
+3.5.129.73
+3.5.130.229
+3.5.88.125
+3.5.88.97
+3.5.89.70
+3.5.90.37
+52.219.228.66
 
 # Roblox — roblox-poc.global.ssl.fastly.net
-146.75.29.194
+151.101.21.194
 
 # Roblox — roblox.com
-128.116.30.3
+128.116.95.3
 
 # Roblox — robloxcorp.s.llnwi.net
 # (no public DNS addresses found)

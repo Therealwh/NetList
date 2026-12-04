@@ -138,8 +138,8 @@
 # (no public DNS addresses found)
 
 # EA — ea.com
-2600:1408:c400:187::1127/128
-2600:1408:c400:18f::1127/128
+2600:140a:1000:184::1127/128
+2600:140a:1000:18f::1127/128
 
 # EA — ea.tt.omtrdc.net
 # (no public DNS addresses found)
