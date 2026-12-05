@@ -4,10 +4,10 @@
 104.18.87.42/32
 
 # Netflix — e13252.dscg.akamaiedge.net
-69.192.36.159/32
+184.29.175.95/32
 
 # Netflix — fast.com
-23.51.196.19/32
+184.29.161.185/32
 
 # Netflix — flxvpn.net
 # (no public DNS addresses found)

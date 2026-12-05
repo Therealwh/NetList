@@ -2,7 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Google Cloud — cloud.google.com
-142.250.73.110
+142.251.32.174
 
 # Google Cloud — googlecloud.com
-142.251.45.142
+142.251.40.110

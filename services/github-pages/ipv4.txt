@@ -2,32 +2,31 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # GitHub Pages — atom.io
-140.82.114.18
+140.82.113.17
 
 # GitHub Pages — dependabot.com
-140.82.114.18
+140.82.112.17
 
 # GitHub Pages — ghcr.io
-20.29.134.18
+140.82.112.33
 
 # GitHub Pages — git.io
-140.82.112.21
+140.82.113.22
 
 # GitHub Pages — github-atom-io-herokuapp-com.freetls.fastly.net
-146.75.42.79
+146.75.94.79
 
 # GitHub Pages — github-avatars.oss-cn-hongkong.aliyuncs.com
 47.79.66.76
 
 # GitHub Pages — github-cloud.s3.amazonaws.com
-16.15.228.76
-16.15.245.200
-16.182.38.234
-52.217.124.26
-52.217.203.106
-52.217.204.18
-52.217.234.242
-54.231.162.210
+16.15.244.129
+16.15.244.251
+16.15.253.111
+52.216.26.168
+52.216.40.226
+52.216.56.82
+52.217.126.194
 
 # GitHub Pages — github.blog
 185.199.108.105
@@ -36,10 +35,10 @@
 185.199.111.105
 
 # GitHub Pages — github.com
-57.166.80.144
+140.82.114.4
 
 # GitHub Pages — github.community
-140.82.114.18
+140.82.112.17
 
 # GitHub Pages — github.dev
 20.99.227.183
@@ -103,7 +102,7 @@
 185.199.111.153
 
 # GitHub Pages — npm.community
-140.82.113.17
+140.82.112.17
 
 # GitHub Pages — npmjs.com
 104.17.134.117
@@ -137,7 +136,7 @@
 # (no public DNS addresses found)
 
 # GitHub Pages — repo.new
-140.82.114.17
+140.82.113.17
 
 # GitHub Pages — thegithubshop.com
 23.227.38.65

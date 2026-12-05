@@ -110,39 +110,39 @@
 # (no public DNS addresses found)
 
 # Apple — a1.mzstatic.com
-2600:1409:9800:1a81::2a1
-2600:1409:9800:1a87::2a1
-2600:1409:9800:1a88::2a1
-2600:1409:9800:1a8e::2a1
-2600:1409:9800:1a8f::2a1
+2600:1405:8400:385::2a1
+2600:1405:8400:388::2a1
+2600:1405:8400:389::2a1
+2600:1405:8400:38f::2a1
+2600:1405:8400:397::2a1
 
 # Apple — a2.mzstatic.com
-2600:1409:9800:1a81::2a1
-2600:1409:9800:1a87::2a1
-2600:1409:9800:1a88::2a1
-2600:1409:9800:1a8e::2a1
-2600:1409:9800:1a8f::2a1
+2600:1405:8400:385::2a1
+2600:1405:8400:388::2a1
+2600:1405:8400:389::2a1
+2600:1405:8400:38f::2a1
+2600:1405:8400:397::2a1
 
 # Apple — a3.mzstatic.com
-2600:1409:9800:1a81::2a1
-2600:1409:9800:1a87::2a1
-2600:1409:9800:1a88::2a1
-2600:1409:9800:1a8e::2a1
-2600:1409:9800:1a8f::2a1
+2600:1405:8400:385::2a1
+2600:1405:8400:388::2a1
+2600:1405:8400:389::2a1
+2600:1405:8400:38f::2a1
+2600:1405:8400:397::2a1
 
 # Apple — a4.mzstatic.com
-2600:1409:9800:1a81::2a1
-2600:1409:9800:1a87::2a1
-2600:1409:9800:1a88::2a1
-2600:1409:9800:1a8e::2a1
-2600:1409:9800:1a8f::2a1
+2600:1405:8400:385::2a1
+2600:1405:8400:388::2a1
+2600:1405:8400:389::2a1
+2600:1405:8400:38f::2a1
+2600:1405:8400:397::2a1
 
 # Apple — a5.mzstatic.com
-2600:1409:9800:1a81::2a1
-2600:1409:9800:1a87::2a1
-2600:1409:9800:1a88::2a1
-2600:1409:9800:1a8e::2a1
-2600:1409:9800:1a8f::2a1
+2600:1405:8400:385::2a1
+2600:1405:8400:388::2a1
+2600:1405:8400:389::2a1
+2600:1405:8400:38f::2a1
+2600:1405:8400:397::2a1
 
 # Apple — aaagradeheadphones.com
 # (no public DNS addresses found)
@@ -163,8 +163,8 @@
 # (no public DNS addresses found)
 
 # Apple — adcdownload.apple.com
-2620:149:a06:f000::141
-2620:149:a06:f000::196
+2620:149:a00:f000::131
+2620:149:a00:f000::139
 
 # Apple — adcdownload.apple.com.akadns.net
 # (no public DNS addresses found)
@@ -211,19 +211,19 @@
 # (no public DNS addresses found)
 
 # Apple — amp-api-edge.apps.apple.com
-2a04:4e42:5::774
+2a04:4e42:11::774
 
 # Apple — amp-api-search-edge.apps.apple.com
-2a04:4e42:5::774
+2a04:4e42:11::774
 
 # Apple — amp-api-updates.apps.apple.com
-2a04:4e42:5::774
+2a04:4e42:11::774
 
 # Apple — amp-api.apps.apple.com
-2a04:4e42:5::774
+2a04:4e42:11::774
 
 # Apple — amp-api.media.apple.com
-2a04:4e42:5::774
+2a04:4e42:11::774
 
 # Apple — annstores.net
 # (no public DNS addresses found)
@@ -235,8 +235,8 @@
 # (no public DNS addresses found)
 
 # Apple — api-edge.apps.apple.com
-2600:1409:9800:e3::172e:e40b
-2600:1409:9800:e3::172e:e411
+2600:1405:8400:c::17dc:4930
+2600:1405:8400:c::17dc:4936
 
 # Apple — aple.com
 # (no public DNS addresses found)
@@ -251,14 +251,14 @@
 # (no public DNS addresses found)
 
 # Apple — app-site-association.cdn-apple.com
+2620:149:a00:0:17:253:253:5
 2620:149:a00:0:17:253:253:6
 2620:149:a00:0:17:253:253:7
-2620:149:a00:0:17:253:253:8
 2620:149:a00:0:17:253:253:9
-2620:149:a06:f000::133
-2620:149:a06:f000::136
-2620:149:a06:f000::197
-2620:149:a06:f000::198
+2620:149:a00:f000::137
+2620:149:a00:f000::142
+2620:149:a00:f000::154
+2620:149:a00:f000::161
 
 # Apple — app-store.wang
 # (no public DNS addresses found)
@@ -285,16 +285,16 @@
 # (no public DNS addresses found)
 
 # Apple — appldnld.apple.com
-2620:149:a06:f000::139
-2620:149:a06:f000::196
+2620:149:a00:f000::132
+2620:149:a00:f000::133
 
 # Apple — appldnld.apple.com.edgesuite.net
-2600:1406:2e00:4d::172e:d847
-2600:1406:2e00:4d::172e:d84d
+2600:1405:8400:e::173e:e2e6
+2600:1405:8400:e::173e:e2fd
 
 # Apple — appldnld.g.aaplimg.com
-2620:149:a06:f000::139
-2620:149:a06:f000::196
+2620:149:a00:f000::132
+2620:149:a00:f000::133
 
 # Apple — apple-appstore.cn
 # (no public DNS addresses found)
@@ -327,11 +327,11 @@
 # (no public DNS addresses found)
 
 # Apple — apple-events.akamaized.net
-2600:1406:2e00:4d::172e:d84f
-2600:1406:2e00:4d::172e:d850
-2600:1406:2e00:4d::172e:d851
-2600:1406:2e00:4d::172e:d852
-2600:1406:2e00:4d::172e:d853
+2600:1405:8400:e::173e:e2e4
+2600:1405:8400:e::173e:e2f4
+2600:1405:8400:e::173e:e2f5
+2600:1405:8400:e::173e:e2f7
+2600:1405:8400:e::173e:e2f8
 
 # Apple — apple-expo.com
 # (no public DNS addresses found)
@@ -367,14 +367,14 @@
 # (no public DNS addresses found)
 
 # Apple — apple-native-relay.apple.com
-2620:149:136b:2::f
-2620:149:a43:304::7
-2620:149:a43:305::12
-2620:149:a43:305::13
-2620:149:a43:308::12
-2620:149:a43:309::4
-2620:149:a43:309::6
-2620:149:a43:309::8
+2620:149:a42:1008::4
+2620:149:a42:1008::5
+2620:149:a42:1008::6
+2620:149:a42:1008::7
+2620:149:a42:1008::8
+2620:149:a42:1008::9
+2620:149:a42:1008::a
+2620:149:a42:1008::b
 
 # Apple — apple-online.com
 # (no public DNS addresses found)
@@ -632,8 +632,8 @@
 # (no public DNS addresses found)
 
 # Apple — apple.news
-2600:1406:35:3::1722:3ecb
-2600:1406:35:3::1722:3ece
+2600:1405:8400:3::17d1:540e
+2600:1405:8400:3::17d1:5443
 
 # Apple — apple.nl
 # (no public DNS addresses found)
@@ -879,8 +879,8 @@
 # (no public DNS addresses found)
 
 # Apple — appleid.cdn-apple.com
-2600:1406:2e00:4d::172e:d844
-2600:1406:2e00:4d::172e:d852
+2600:1405:8400:13::17de:3e6
+2600:1405:8400:13::17de:3e9
 
 # Apple — appleid.com
 # (no public DNS addresses found)
@@ -1321,10 +1321,10 @@
 # (no public DNS addresses found)
 
 # Apple — apps.mzstatic.com
-2620:149:a00:f000::156
-2620:149:a00:f000::157
-2620:149:a06:f000::138
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:4
+2620:149:a00:0:17:253:253:5
+2620:149:a00:f000::135
+2620:149:a00:f000::158
 
 # Apple — appsto.re
 # (no public DNS addresses found)
@@ -2377,17 +2377,17 @@
 # (no public DNS addresses found)
 
 # Apple — cds-cdn.v.aaplimg.com
-2620:149:a06:f000::133
+2620:149:a00:f000::151
 
 # Apple — cds.apple.com
-2620:149:a06:f000::133
+2620:149:a00:f000::151
 
 # Apple — cds.apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — cdsassets.apple.com
-2620:149:a06:f000::133
-2620:149:a06:f000::134
+2620:149:a00:f000::132
+2620:149:a00:f000::139
 
 # Apple — cheap-beats-by-dre.net
 # (no public DNS addresses found)
@@ -2561,69 +2561,69 @@
 # (no public DNS addresses found)
 
 # Apple — cl1-cdn.origin-apple.com.akadns.net
-2620:149:a06:f000::134
-2620:149:a06:f000::142
+2620:149:a00:f000::138
+2620:149:a00:f000::154
 
 # Apple — cl1.apple.com
-2620:149:a06:f000::134
-2620:149:a06:f000::142
+2620:149:a00:f000::138
+2620:149:a00:f000::154
 
 # Apple — cl2-cdn.origin-apple.com.akadns.net
 2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::135
-2620:149:a06:f000::196
+2620:149:a00:0:17:253:253:7
+2620:149:a00:f000::134
+2620:149:a00:f000::155
 
 # Apple — cl2-cn.apple.com
 # (no public DNS addresses found)
 
 # Apple — cl2.apple.com
 2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::135
-2620:149:a06:f000::196
+2620:149:a00:0:17:253:253:7
+2620:149:a00:f000::134
+2620:149:a00:f000::155
 
 # Apple — cl2.apple.com.edgekey.net.globalredir.akadns.net
 # (no public DNS addresses found)
 
 # Apple — cl3-cdn.origin-apple.com.akadns.net
-2620:149:a00:0:17:253:253:5
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::133
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:4
+2620:149:a00:0:17:253:253:9
+2620:149:a00:f000::147
+2620:149:a00:f000::160
 
 # Apple — cl3.apple.com
-2620:149:a00:0:17:253:253:7
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::137
-2620:149:a06:f000::138
+2620:149:a00:0:17:253:253:4
+2620:149:a00:0:17:253:253:9
+2620:149:a00:f000::147
+2620:149:a00:f000::160
 
 # Apple — cl4-cdn.origin-apple.com.akadns.net
-2620:149:a00:f000::144
+2620:149:a00:0:17:253:253:4
+2620:149:a00:0:17:253:253:6
 2620:149:a00:f000::156
-2620:149:a06:f000::137
-2620:149:a06:f000::138
+2620:149:a00:f000::158
 
 # Apple — cl4-cn.apple.com
 # (no public DNS addresses found)
 
 # Apple — cl4.apple.com
-2620:149:a00:f000::144
+2620:149:a00:0:17:253:253:4
+2620:149:a00:0:17:253:253:6
 2620:149:a00:f000::156
-2620:149:a06:f000::137
-2620:149:a06:f000::138
+2620:149:a00:f000::158
 
 # Apple — cl5-cdn.origin-apple.com.akadns.net
-2600:1406:2e00:4d::172e:d852
-2600:1406:2e00:4d::172e:d856
+2600:1405:8400:13::17de:3e4
+2600:1405:8400:13::17de:3e8
 
 # Apple — cl5.apple.com
-2600:1406:2e00:4d::172e:d852
-2600:1406:2e00:4d::172e:d856
+2600:1405:8400:13::17de:3e4
+2600:1405:8400:13::17de:3e8
 
 # Apple — clientflow.apple.com
-2620:149:a06:f000::138
-2620:149:a06:f000::196
+2620:149:a00:f000::138
+2620:149:a00:f000::148
 
 # Apple — clientflow.apple.com.akadns.net
 # (no public DNS addresses found)
@@ -2641,15 +2641,15 @@
 # (no public DNS addresses found)
 
 # Apple — configuration.apple.com
-2620:149:a06:f000::134
-2620:149:a06:f000::137
+2620:149:a00:f000::131
+2620:149:a00:f000::134
 
 # Apple — configuration.apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — configuration.ls.apple.com
-2620:149:a06:f000::138
-2620:149:a06:f000::142
+2620:149:a00:f000::152
+2620:149:a00:f000::158
 
 # Apple — cooliphonecasesstore.com
 # (no public DNS addresses found)
@@ -2670,12 +2670,12 @@
 # (no public DNS addresses found)
 
 # Apple — cstat.apple.com
-2620:149:a06:f000::140
-2620:149:a06:f000::196
+2600:1405:8400:5::17dc:499a
+2600:1405:8400:5::17dc:49c5
 
 # Apple — cstat.cdn-apple.com
-2620:149:a06:f000::140
-2620:149:a06:f000::196
+2600:1405:8400:5::17dc:499a
+2600:1405:8400:5::17dc:49c5
 
 # Apple — cuffiesaldi.com
 # (no public DNS addresses found)
@@ -2781,12 +2781,12 @@
 # (no public DNS addresses found)
 
 # Apple — devimages-cdn.apple.com
-2620:149:a06:f000::134
-2620:149:a06:f000::136
+2620:149:a00:f000::133
+2620:149:a00:f000::153
 
 # Apple — devstreaming-cdn.apple.com
-2620:149:a06:f000::138
-2620:149:a06:f000::140
+2620:149:a00:f000::131
+2620:149:a00:f000::132
 
 # Apple — digicert.com
 # (no public DNS addresses found)
@@ -2822,8 +2822,8 @@
 # (no public DNS addresses found)
 
 # Apple — download.developer.apple.com
-2620:149:a06:f000::134
-2620:149:a06:f000::196
+2620:149:a00:f000::131
+2620:149:a00:f000::151
 
 # Apple — downloadsforipod.com
 # (no public DNS addresses found)
@@ -3051,8 +3051,8 @@
 # (no public DNS addresses found)
 
 # Apple — experiments.apple.com
-2600:1409:9800:1a8c::f55
-2600:1409:9800:1a8f::f55
+2600:1405:8400:380::f55
+2600:1405:8400:387::f55
 
 # Apple — faceid99.com
 # (no public DNS addresses found)
@@ -3160,23 +3160,23 @@
 # (no public DNS addresses found)
 
 # Apple — gsp13-cn.ls.apple.com
-2600:1409:9800:17::1701:ffc8
-2600:1409:9800:17::1701:ffcc
+2600:1405:8400:12::173e:e282
+2600:1405:8400:12::173e:e283
 
 # Apple — gsp4-cn.ls.apple.com
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffce
+2600:1405:8400:12::173e:e286
+2600:1405:8400:12::173e:e287
 
 # Apple — gsp4-cn.ls.apple.com.edgekey.net
-2600:1409:9800:1a85::7be
-2600:1409:9800:1a8d::7be
+2600:1405:8400:383::7be
+2600:1405:8400:38c::7be
 
 # Apple — gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
 # (no public DNS addresses found)
 
 # Apple — gsp5-cn.ls.apple.com
-2600:1409:9800:17::1701:ffc6
-2600:1409:9800:17::1701:ffcc
+2600:1405:8400:12::173e:e286
+2600:1405:8400:12::173e:e28f
 
 # Apple — gsp85-cn-ssl.ls.apple.com
 # (no public DNS addresses found)
@@ -3204,18 +3204,19 @@
 240e:cf:8000:1001::7f
 
 # Apple — gspe21-ssl.ls.apple.com
-2620:149:a06:f000::133
-2620:149:a06:f000::141
+2620:149:a00:f000::138
+2620:149:a00:f000::139
 
 # Apple — gspe35-ssl.ls.apple.com
-2620:149:a06:f000::140
-2620:149:a06:f000::195
+2600:1405:8400:38d::124e
+2600:1405:8400:393::124e
 
 # Apple — gspe79-cn-ssl.ls.apple.com
 # (no public DNS addresses found)
 
 # Apple — gspe85-cn-ssl.ls.apple.com
-# (no public DNS addresses found)
+240e:968:1000:2::165
+240e:cf:8000:1001::7f
 
 # Apple — guzzoni-apple-com.v.aaplimg.com
 # (no public DNS addresses found)
@@ -3548,8 +3549,8 @@
 # (no public DNS addresses found)
 
 # Apple — images.apple.com.edgekey.net.globalredir.akadns.net
-2600:1409:9800:1a83::1aca
-2600:1409:9800:1a88::1aca
+2600:1405:8400:280::1aca
+2600:1405:8400:291::1aca
 
 # Apple — imessage.tv
 # (no public DNS addresses found)
@@ -3573,46 +3574,46 @@
 # (no public DNS addresses found)
 
 # Apple — init-kt.apple.com
-2600:1409:9800:17::1701:ffc6
-2600:1409:9800:17::1701:ffc8
+2600:1405:8400:12::173e:e28b
+2600:1405:8400:12::173e:e28d
 
 # Apple — init-p01md-lb.push-apple.com.akadns.net
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffce
+2600:1405:8400:b::17dc:4942
+2600:1405:8400:b::17dc:4946
 
 # Apple — init-p01md.apple.com
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffce
+2600:1405:8400:b::17dc:4942
+2600:1405:8400:b::17dc:4946
 
 # Apple — init-p01st-lb.push-apple.com.akadns.net
-2620:149:a06:f000::134
-2620:149:a06:f000::139
+2620:149:a00:f000::132
+2620:149:a00:f000::149
 
 # Apple — init-p01st.push.apple.com
-2620:149:a06:f000::134
-2620:149:a06:f000::139
+2620:149:a00:f000::145
+2620:149:a00:f000::148
 
 # Apple — init-s01st-lb.push-apple.com.akadns.net
-2620:149:a06:f000::140
-2620:149:a06:f000::195
+2620:149:a00:f000::144
+2620:149:a00:f000::145
 
 # Apple — init-s01st.push.apple.com
-2620:149:a06:f000::140
-2620:149:a06:f000::195
+2620:149:a00:f000::146
+2620:149:a00:f000::147
 
 # Apple — init.ess.apple.com
-2620:149:a06:f000::134
-2620:149:a06:f000::135
-2620:149:a06:f000::136
-2620:149:a06:f000::137
+2620:149:a00:f000::131
+2620:149:a00:f000::140
+2620:149:a00:f000::145
+2620:149:a00:f000::153
 
 # Apple — init.gc-lb.apple.com.akadns.net
-2600:1406:2e00:62::172e:d886
-2600:1406:2e00:62::172e:d89d
+2600:1405:8400:3::17d1:5404
+2600:1405:8400:3::17d1:5416
 
 # Apple — init.gc.apple.com
-2600:1406:2e00:62::172e:d886
-2600:1406:2e00:62::172e:d89d
+2600:1405:8400:3::17d1:541a
+2600:1405:8400:3::17d1:544f
 
 # Apple — insidear.cn
 # (no public DNS addresses found)
@@ -3690,8 +3691,8 @@
 # (no public DNS addresses found)
 
 # Apple — ipcdn.apple.com
-2620:149:a06:f000::133
-2620:149:a06:f000::137
+2620:149:a00:f000::149
+2620:149:a00:f000::156
 
 # Apple — iphine.com
 # (no public DNS addresses found)
@@ -3706,8 +3707,8 @@
 # (no public DNS addresses found)
 
 # Apple — iphone-ld.apple.com
-2620:149:a06:f000::138
-2620:149:a06:f000::141
+2620:149:a00:f000::146
+2620:149:a00:f000::160
 
 # Apple — iphone-ld.origin-apple.com.akadns.net
 # (no public DNS addresses found)
@@ -3974,54 +3975,54 @@
 # (no public DNS addresses found)
 
 # Apple — is1-ssl.mzstatic.com
-2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::195
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:6
+2620:149:a00:f000::146
+2620:149:a00:f000::153
 
 # Apple — is1.mzstatic.com
-2600:1406:35:3::1722:3ec8
-2600:1406:35:3::1722:3ecd
+2600:1405:8400:e::173e:e2e5
+2600:1405:8400:e::173e:e2f6
 
 # Apple — is2-ssl.mzstatic.com
-2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::195
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:6
+2620:149:a00:f000::146
+2620:149:a00:f000::153
 
 # Apple — is2.mzstatic.com
-2600:1406:35:3::1722:3ec8
-2600:1406:35:3::1722:3ecd
+2600:1405:8400:e::173e:e2e5
+2600:1405:8400:e::173e:e2f6
 
 # Apple — is3-ssl.mzstatic.com
-2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::195
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:6
+2620:149:a00:f000::146
+2620:149:a00:f000::153
 
 # Apple — is3.mzstatic.com
-2600:1406:35:3::1722:3ec8
-2600:1406:35:3::1722:3ecd
+2600:1405:8400:e::173e:e2e5
+2600:1405:8400:e::173e:e2f6
 
 # Apple — is4-ssl.mzstatic.com
-2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::195
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:6
+2620:149:a00:f000::150
+2620:149:a00:f000::155
 
 # Apple — is4.mzstatic.com
-2600:1406:35:3::1722:3ec8
-2600:1406:35:3::1722:3ecd
+2600:1405:8400:e::173e:e2e5
+2600:1405:8400:e::173e:e2f6
 
 # Apple — is5-ssl.mzstatic.com
-2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:8
-2620:149:a06:f000::195
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:6
+2620:149:a00:f000::146
+2620:149:a00:f000::153
 
 # Apple — is5.mzstatic.com
-2600:1406:35:3::1722:3ec8
-2600:1406:35:3::1722:3ecd
+2600:1405:8400:e::173e:e2e5
+2600:1405:8400:e::173e:e2f6
 
 # Apple — ischool.com
 # (no public DNS addresses found)
@@ -4162,8 +4163,8 @@
 # (no public DNS addresses found)
 
 # Apple — km.support.apple.com
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffca
+2600:1405:8400:b::17dc:4946
+2600:1405:8400:b::17dc:494f
 
 # Apple — kobbeatssbydredk.com
 # (no public DNS addresses found)
@@ -4367,31 +4368,34 @@
 # (no public DNS addresses found)
 
 # Apple — maps.apple.com
-2600:1409:9800:be::172e:e48a
-2600:1409:9800:be::172e:e48b
+2600:1405:8400:13::17de:3e8
+2600:1405:8400:13::17de:3eb
 
 # Apple — mask-api.icloud.com
-2620:149:a43:4ff::7
+2620:149:a42:1080::13
+2620:149:a42:1080::2:1
+2620:149:a42:1080::2:2
+2620:149:a42:1080::2:3
 
 # Apple — mask-h2.icloud.com
-2620:149:136b:2::f
-2620:149:a43:304::5
-2620:149:a43:304::6
-2620:149:a43:305::12
-2620:149:a43:305::13
-2620:149:a43:309::4
-2620:149:a43:309::6
-2620:149:a43:309::9
+2a02:26f7:144:1:ace0:ac43::
+2a02:26f7:144:1:ace0:ac44::
+2a02:26f7:144:1:ace0:ac46::
+2a02:26f7:144:1:ace0:ac48::
+2a02:26f7:144:1:ace0:ac49::
+2a02:26f7:144:1:ace0:ac4a::
+2a02:26f7:144:1:ace0:ac4b::
+2a02:26f7:144:1:ace0:ac4d::
 
 # Apple — mask.icloud.com
-2620:149:136b:2::f
-2620:149:a43:304::5
-2620:149:a43:304::6
-2620:149:a43:305::12
-2620:149:a43:305::13
-2620:149:a43:309::4
-2620:149:a43:309::6
-2620:149:a43:309::9
+2a02:26f7:144:1:ace0:ac43::
+2a02:26f7:144:1:ace0:ac44::
+2a02:26f7:144:1:ace0:ac46::
+2a02:26f7:144:1:ace0:ac48::
+2a02:26f7:144:1:ace0:ac49::
+2a02:26f7:144:1:ace0:ac4a::
+2a02:26f7:144:1:ace0:ac4b::
+2a02:26f7:144:1:ace0:ac4d::
 
 # Apple — mbeats-tech.com
 # (no public DNS addresses found)
@@ -4406,35 +4410,33 @@
 # (no public DNS addresses found)
 
 # Apple — mensura.cdn-apple.com
-2620:149:a06:f000::133
-2620:149:a06:f000::141
+2620:149:a00:f000::132
+2620:149:a00:f000::137
 
 # Apple — mesu-cdn.apple.com.akadns.net
-2620:149:a06:f000::141
-2620:149:a06:f000::198
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:9
 
 # Apple — mesu-china.apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — mesu.apple.com
-2620:149:a06:f000::141
-2620:149:a06:f000::198
+2620:149:a00:f000::131
+2620:149:a00:f000::135
 
 # Apple — metrics.icloud.com
-2620:149:a42:280::28
-2620:149:a42:280::30
-2620:149:a42:280::38
-2620:149:a42:280::4:2
-2620:149:a42:280::4:6
-2620:149:a42:280::4:9
-2620:149:a42:280::4:b
+2620:149:1360:101::10
+2620:149:1360:101::1a
+2620:149:1360:101::7
+2620:149:1360:101::b
+2620:149:a41:480::4:5
 
 # Apple — micstl.com
 # (no public DNS addresses found)
 
 # Apple — ml.cdn-apple.com
-2620:149:a06:f000::141
-2620:149:a06:f000::198
+2620:149:a00:f000::137
+2620:149:a00:f000::152
 
 # Apple — mmonsterheadphones.net
 # (no public DNS addresses found)
@@ -4758,8 +4760,8 @@
 # (no public DNS addresses found)
 
 # Apple — oscdn.apple.com
-2600:1406:35:3::1722:3ec4
-2600:1406:35:3::1722:3ec9
+2600:1405:8400:e::173e:e2f8
+2600:1405:8400:e::173e:e2f9
 
 # Apple — oscdn.origin-apple.com.akadns.net
 # (no public DNS addresses found)
@@ -4771,14 +4773,14 @@
 # (no public DNS addresses found)
 
 # Apple — p-events-delivery.akamaized.net
-2600:1406:35:3::1722:3ec8
-2600:1406:35:3::1722:3ecb
+2600:1405:8400:e::173e:e2ee
+2600:1405:8400:e::173e:e2f8
 
 # Apple — pancake.apple.com
-2620:149:a00:0:17:253:253:6
-2620:149:a00:0:17:253:253:7
-2620:149:a06:f000::138
-2620:149:a06:f000::195
+2620:149:a0d:f000::139
+2620:149:a0d:f000::196
+2620:149:a21:f000::153
+2620:149:a21:f000::196
 
 # Apple — pascherbeatsmonster.com
 # (no public DNS addresses found)
@@ -4787,8 +4789,8 @@
 # (no public DNS addresses found)
 
 # Apple — pba0.apple.com
-2620:149:a06:f000::135
-2620:149:a06:f000::136
+2620:149:a00:f000::132
+2620:149:a00:f000::144
 
 # Apple — perfectkickz.net
 # (no public DNS addresses found)
@@ -4809,11 +4811,14 @@
 # (no public DNS addresses found)
 
 # Apple — pong.icloud.com
-2a01:b740:a41:480:12::1
-2a01:b740:a41:480::4:3
-2a01:b740:a41:480::4:5
-2a01:b740:a41:480::4:6
-2a01:b740:a41:480::4:8
+2a02:26f7:12:0:ace0:305::
+2a02:26f7:12:0:ace0:306::
+2a02:26f7:12:0:ace0:307::
+2a02:26f7:12:2:ace0:386::
+2a02:26f7:12:2:ace0:387::
+2a02:26f7:12:2:ace0:388::
+2a02:26f7:12:2:ace0:389::
+2a02:26f7:12:2:ace0:38a::
 
 # Apple — powerbeats2wireless.com
 # (no public DNS addresses found)
@@ -4828,15 +4833,21 @@
 # (no public DNS addresses found)
 
 # Apple — probe.icloud.com
-2a01:b740:1366:3::7
-2a01:b740:a41:d04::4:1
+2a02:26f7:d2:2:ace0:b83::
+2a02:26f7:d2:2:ace0:b84::
+2a02:26f7:d2:2:ace0:b85::
+2a02:26f7:d2:2:ace0:b86::
+2a02:26f7:d2:2:ace0:b88::
+2a02:26f7:d2:2:ace0:b8a::
+2a02:26f7:d2:2:ace0:b8d::
+2a02:26f7:d2:2:ace0:b8e::
 
 # Apple — probe.siri.apple.com
 # (no public DNS addresses found)
 
 # Apple — prod-support.apple-support.akadns.net
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffca
+2600:1405:8400:b::17dc:4946
+2600:1405:8400:b::17dc:494f
 
 # Apple — promonsterbeatsbydre.com
 # (no public DNS addresses found)
@@ -4845,8 +4856,8 @@
 # (no public DNS addresses found)
 
 # Apple — publicassets.cdn-apple.com
-2620:149:a06:f000::134
-2620:149:a06:f000::140
+2620:149:a00:f000::131
+2620:149:a00:f000::141
 
 # Apple — pullstring.net
 # (no public DNS addresses found)
@@ -4912,43 +4923,43 @@
 # (no public DNS addresses found)
 
 # Apple — s.mzstatic.com
-2620:149:a06:f000::137
-2620:149:a06:f000::195
+2620:149:a00:f000::134
+2620:149:a00:f000::144
 
 # Apple — s1.mzstatic.com
-2600:1409:9800:1a80::2a1
-2600:1409:9800:1a82::2a1
-2600:1409:9800:1a83::2a1
-2600:1409:9800:1a84::2a1
-2600:1409:9800:1a85::2a1
+2600:1405:8400:38a::2a1
+2600:1405:8400:38d::2a1
+2600:1405:8400:38e::2a1
+2600:1405:8400:392::2a1
+2600:1405:8400:395::2a1
 
 # Apple — s2.mzstatic.com
-2600:1409:9800:1a80::2a1
-2600:1409:9800:1a82::2a1
-2600:1409:9800:1a83::2a1
-2600:1409:9800:1a84::2a1
-2600:1409:9800:1a85::2a1
+2600:1405:8400:38a::2a1
+2600:1405:8400:38d::2a1
+2600:1405:8400:38e::2a1
+2600:1405:8400:392::2a1
+2600:1405:8400:395::2a1
 
 # Apple — s3.mzstatic.com
-2600:1409:9800:1a80::2a1
-2600:1409:9800:1a82::2a1
-2600:1409:9800:1a83::2a1
-2600:1409:9800:1a84::2a1
-2600:1409:9800:1a85::2a1
+2600:1405:8400:381::2a1
+2600:1405:8400:383::2a1
+2600:1405:8400:384::2a1
+2600:1405:8400:387::2a1
+2600:1405:8400:390::2a1
 
 # Apple — s4.mzstatic.com
-2600:1409:9800:1a80::2a1
-2600:1409:9800:1a82::2a1
-2600:1409:9800:1a83::2a1
-2600:1409:9800:1a84::2a1
-2600:1409:9800:1a85::2a1
+2600:1405:8400:381::2a1
+2600:1405:8400:384::2a1
+2600:1405:8400:387::2a1
+2600:1405:8400:38c::2a1
+2600:1405:8400:390::2a1
 
 # Apple — s5.mzstatic.com
-2600:1409:9800:1a80::2a1
-2600:1409:9800:1a82::2a1
-2600:1409:9800:1a83::2a1
-2600:1409:9800:1a84::2a1
-2600:1409:9800:1a85::2a1
+2600:1405:8400:381::2a1
+2600:1405:8400:384::2a1
+2600:1405:8400:387::2a1
+2600:1405:8400:38c::2a1
+2600:1405:8400:390::2a1
 
 # Apple — safebrowsing.apple
 # (no public DNS addresses found)
@@ -4991,8 +5002,9 @@
 # (no public DNS addresses found)
 
 # Apple — setup.icloud.com
-2620:149:a43:4ff::2:1
-2620:149:a43:4ff::7
+2620:149:a42:1080::13
+2620:149:a42:1080::2:1
+2620:149:a42:1080::2:3
 
 # Apple — sh-pod1-smp-device.apple.com
 # (no public DNS addresses found)
@@ -5004,8 +5016,8 @@
 # (no public DNS addresses found)
 
 # Apple — shazam-insights.cdn-apple.com
-2620:149:a06:f000::136
-2620:149:a06:f000::141
+2620:149:a00:f000::132
+2620:149:a00:f000::134
 
 # Apple — shazam.com
 # (no public DNS addresses found)
@@ -5048,13 +5060,13 @@
 
 # Apple — smp-device-content.apple.com
 2620:149:a00:f000::132
-2620:149:a00:f000::137
-2620:149:a00:f000::143
-2620:149:a00:f000::150
-2620:149:a06:f000::135
-2620:149:a06:f000::139
-2620:149:a06:f000::141
-2620:149:a06:f000::142
+2620:149:a00:f000::135
+2620:149:a00:f000::144
+2620:149:a00:f000::154
+2620:149:a32:f000::133
+2620:149:a32:f000::140
+2620:149:a32:f000::146
+2620:149:a32:f000::148
 
 # Apple — sneaker666.com
 # (no public DNS addresses found)
@@ -5082,19 +5094,19 @@
 # (no public DNS addresses found)
 
 # Apple — static.gc.apple.com
-2600:1406:2e00:62::172e:d886
-2600:1406:2e00:62::172e:d89d
+2600:1405:8400:3::17d1:5404
+2600:1405:8400:3::17d1:5416
 
 # Apple — stocks-sparkline-lb.apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — stocks-sparkline.apple.com
-2600:1406:35:3::1722:3ec5
-2600:1406:35:3::1722:3ecd
+2600:1405:8400:3::17d1:5412
+2600:1405:8400:3::17d1:5423
 
 # Apple — store.apple.com
-2600:1409:9800:17::1701:ffc5
-2600:1409:9800:17::1701:ffc8
+2600:1405:8400:b::17dc:494b
+2600:1405:8400:b::17dc:494e
 
 # Apple — store.apple.com.edgekey.net
 # (no public DNS addresses found)
@@ -5103,12 +5115,12 @@
 # (no public DNS addresses found)
 
 # Apple — store.storeimages.apple.com.akadns.net
-2600:1406:35:3::1722:3ecb
-2600:1406:35:3::1722:3ece
+2600:1405:8400:e::173e:e2e4
+2600:1405:8400:e::173e:e2e9
 
 # Apple — store.storeimages.cdn-apple.com
-2600:1406:35:3::1722:3ecb
-2600:1406:35:3::1722:3ece
+2600:1405:8400:e::173e:e2e4
+2600:1405:8400:e::173e:e2e9
 
 # Apple — straightouttasomewhere.com
 # (no public DNS addresses found)
@@ -5129,12 +5141,12 @@
 # (no public DNS addresses found)
 
 # Apple — support-china.apple-support.akadns.net
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffca
+2600:1405:8400:b::17dc:4946
+2600:1405:8400:b::17dc:494f
 
 # Apple — support.apple.com
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffca
+2600:1405:8400:b::17dc:4946
+2600:1405:8400:b::17dc:494f
 
 # Apple — sustainthesound.com
 # (no public DNS addresses found)
@@ -5149,24 +5161,26 @@
 # (no public DNS addresses found)
 
 # Apple — swcatalog-cdn.apple.com.akadns.net
-2600:1409:9800:1a80::1759
-2600:1409:9800:1a8d::1759
+2600:1405:8400:384::1759
+2600:1405:8400:38c::1759
 
 # Apple — swcatalog.apple.com
-2600:1409:9800:1a80::1759
-2600:1409:9800:1a8d::1759
+2600:1405:8400:384::1759
+2600:1405:8400:38c::1759
 
 # Apple — swcdn.apple.com
-2620:149:a06:f000::136
-2620:149:a06:f000::195
+2620:149:a00:f000::141
+2620:149:a00:f000::144
 
 # Apple — swcdn.g.aaplimg.com
-2620:149:a06:f000::136
-2620:149:a06:f000::195
+2620:149:a00:f000::141
+2620:149:a00:f000::144
 
 # Apple — swdist.apple.com
-2600:1409:9800:1a80::1759
-2600:1409:9800:1a8d::1759
+2620:149:a00:0:17:253:253:4
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:6
+2620:149:a00:0:17:253:253:7
 
 # Apple — swdist.apple.com.akadns.net
 # (no public DNS addresses found)
@@ -5181,16 +5195,16 @@
 # (no public DNS addresses found)
 
 # Apple — swscan-cdn.apple.com.akadns.net
-2600:1409:9800:1a80::1759
-2600:1409:9800:1a8d::1759
+2600:1405:8400:384::1759
+2600:1405:8400:38c::1759
 
 # Apple — swscan.apple.com
-2600:1409:9800:1a80::1759
-2600:1409:9800:1a8d::1759
+2600:1405:8400:384::1759
+2600:1405:8400:38c::1759
 
 # Apple — sylvan.apple.com
-2620:149:a06:f000::133
-2620:149:a06:f000::134
+2620:149:a00:f000::136
+2620:149:a00:f000::148
 
 # Apple — szcheapmonsterheadphones.com
 # (no public DNS addresses found)
@@ -5274,16 +5288,16 @@
 # (no public DNS addresses found)
 
 # Apple — updates-http.cdn-apple.com
-2620:149:a06:f000::133
-2620:149:a06:f000::137
+2620:149:a00:f000::132
+2620:149:a00:f000::145
 
 # Apple — updates-http.cdn-apple.com.akadns.net
-2620:149:a06:f000::133
-2620:149:a06:f000::137
+2620:149:a00:f000::136
+2620:149:a00:f000::139
 
 # Apple — updates.cdn-apple.com
-2620:149:a06:f000::137
-2620:149:a06:f000::195
+2620:149:a00:f000::137
+2620:149:a00:f000::145
 
 # Apple — usa-beatsbydreheadphonesonsale.net
 # (no public DNS addresses found)
@@ -5313,33 +5327,33 @@
 # (no public DNS addresses found)
 
 # Apple — weather-data.apple.com
-2600:1409:9800:be::172e:e484
-2600:1409:9800:be::172e:e485
-2600:1409:9800:be::172e:e487
-2600:1409:9800:be::172e:e488
-2600:1409:9800:be::172e:e48b
+2600:1405:8400:13::17de:3e4
+2600:1405:8400:13::17de:3e7
+2600:1405:8400:13::17de:3e9
+2600:1405:8400:13::17de:3ea
+2600:1405:8400:13::17de:3eb
 
 # Apple — weather-data.apple.com.akadns.net
-2600:1409:9800:be::172e:e484
-2600:1409:9800:be::172e:e485
-2600:1409:9800:be::172e:e487
-2600:1409:9800:be::172e:e488
-2600:1409:9800:be::172e:e48b
+2600:1405:8400:13::17de:3e2
+2600:1405:8400:13::17de:3e5
+2600:1405:8400:13::17de:3e6
+2600:1405:8400:13::17de:3e7
+2600:1405:8400:13::17de:3e8
 
 # Apple — weather-map.apple.com
-2600:1409:9800:20::1735:7a45
-2600:1409:9800:20::1735:7a4d
+2600:1405:8400:5::17dc:49a7
+2600:1405:8400:5::17dc:49c4
 
 # Apple — weather-map2.apple.com
-2600:1409:9800:20::1735:7a45
-2600:1409:9800:20::1735:7a4d
+2600:1405:8400:5::17dc:49a7
+2600:1405:8400:5::17dc:49c4
 
 # Apple — weatherkit.apple.com
-2600:1409:9800:be::172e:e484
-2600:1409:9800:be::172e:e485
-2600:1409:9800:be::172e:e487
-2600:1409:9800:be::172e:e488
-2600:1409:9800:be::172e:e48b
+2600:1405:8400:13::17de:3e4
+2600:1405:8400:13::17de:3e7
+2600:1405:8400:13::17de:3e9
+2600:1405:8400:13::17de:3ea
+2600:1405:8400:13::17de:3eb
 
 # Apple — webkit.org
 # (no public DNS addresses found)
@@ -5390,20 +5404,20 @@
 # (no public DNS addresses found)
 
 # Apple — www.apple.com
-2600:1409:9800:1a83::1aca
-2600:1409:9800:1a88::1aca
+2600:1405:8400:387::1aca
+2600:1405:8400:396::1aca
 
 # Apple — www.apple.com.edgekey.net
-2600:1409:9800:1a83::1aca
-2600:1409:9800:1a88::1aca
+2600:1405:8400:387::1aca
+2600:1405:8400:397::1aca
 
 # Apple — www.apple.com.edgekey.net.globalredir.akadns.net
-2600:1409:9800:1a83::1aca
-2600:1409:9800:1a88::1aca
+2600:1405:8400:387::1aca
+2600:1405:8400:396::1aca
 
 # Apple — www.support.apple.com
-2600:1409:9800:17::1701:ffc7
-2600:1409:9800:17::1701:ffca
+2600:1405:8400:b::17dc:4946
+2600:1405:8400:b::17dc:494f
 
 # Apple — wwwapple.com
 # (no public DNS addresses found)
@@ -5460,10 +5474,10 @@
 # (no public DNS addresses found)
 
 # Apple — xp.apple.com
-2620:149:a00:0:17:253:253:4
-2620:149:a00:0:17:253:253:6
-2620:149:a06:f000::195
-2620:149:a06:f000::196
+2620:149:a00:0:17:253:253:5
+2620:149:a00:0:17:253:253:7
+2620:149:a00:f000::139
+2620:149:a00:f000::151
 
 # Apple — yourmonsterbeats.com
 # (no public DNS addresses found)

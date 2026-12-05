@@ -99,7 +99,7 @@
 # (no public DNS addresses found)
 
 # Discord — discordapp.page.link
-173.194.43.132
+142.251.214.97
 
 # Discord — discordcdn.com
 162.159.128.234
@@ -119,10 +119,10 @@
 172.64.153.7
 
 # Discord — discordstatus.com
-18.161.6.107
-18.161.6.72
-18.161.6.74
-18.161.6.78
+65.8.20.101
+65.8.20.105
+65.8.20.8
+65.8.20.87
 
 # Discord — hammerandchisel.ssl.zendesk.com
 216.198.53.11

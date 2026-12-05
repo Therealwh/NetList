@@ -18,16 +18,16 @@
 # (no public DNS addresses found)
 
 # Battle.net — blzddist1-a.akamaihd.net
-23.46.216.73
-23.46.216.77
+23.209.84.43
+23.209.84.44
 
 # Battle.net — blzddistkr1-a.akamaihd.net
-23.46.216.73
-23.46.216.77
+23.209.84.43
+23.209.84.9
 
 # Battle.net — bnetproduct-a.akamaihd.net
-23.46.216.145
-23.46.216.153
+23.62.226.194
+23.62.226.196
 
 # Battle.net — cdn.blz-contentstack.com
 104.18.35.174

@@ -34,8 +34,8 @@
 104.16.104.189/32
 
 # Riot Games — leagueoflegends.com
-184.35.115.57/32
-52.41.118.194/32
+32.190.160.195/32
+35.165.65.126/32
 
 # Riot Games — leagueoflegends.info
 3.33.139.32/32
@@ -86,8 +86,8 @@
 121.254.178.228/32
 
 # Riot Games — lolstatic-a.akamaihd.net
-23.46.216.72/32
-23.46.216.74/32
+23.209.84.42/32
+23.209.84.64/32
 
 # Riot Games — lolstatic.com
 # (no public DNS addresses found)
@@ -135,8 +135,8 @@
 # (no public DNS addresses found)
 
 # Riot Games — riotgames.com
-184.30.150.68/32
-184.30.150.87/32
+23.210.216.145/32
+23.210.216.167/32
 
 # Riot Games — riotgames.info
 3.33.139.32/32
