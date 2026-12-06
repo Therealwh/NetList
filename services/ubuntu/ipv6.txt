@@ -38,8 +38,7 @@
 # (no public DNS addresses found)
 
 # Ubuntu — iloveubuntu.net
-2a0b:1640:1:1:1010:1:1:1
-2a0b:1640:1:1:1:1:d38:c44d
+2400:52e0:1e00:2::1331:1
 
 # Ubuntu — omgubuntu.co.uk
 # (no public DNS addresses found)
