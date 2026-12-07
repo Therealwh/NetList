@@ -5,20 +5,20 @@
 # (no public DNS addresses found)
 
 # Steam — alibaba.cdn.steampipe.steamcontent.com
-13.226.49.118
-13.226.49.226
-13.226.49.37
-13.226.49.47
+18.67.38.189
+18.67.38.216
+18.67.38.56
+18.67.38.96
 
 # Steam — cdn-ali.content.steamchina.com
-123.129.244.10
-123.129.244.11
-123.129.244.12
-123.129.244.13
-123.129.244.14
-123.129.244.15
-123.129.244.8
-123.129.244.9
+171.43.200.45
+171.43.200.48
+171.43.200.49
+171.43.200.50
+171.43.200.51
+171.43.200.52
+171.43.200.53
+171.43.200.54
 
 # Steam — cdn-qc.content.steamchina.com
 113.56.212.91
@@ -29,8 +29,8 @@
 42.4.56.98
 
 # Steam — cdn-ws.content.steamchina.com
-157.185.179.218
-157.185.179.22
+138.113.158.124
+157.185.145.81
 
 # Steam — csgo.wmsj.cn
 # (no public DNS addresses found)
@@ -45,19 +45,19 @@
 # (no public DNS addresses found)
 
 # Steam — dota2.com
-23.64.114.200
-23.64.114.219
+23.195.81.11
+23.195.81.17
 
 # Steam — dota2.wmsj.cn
 # (no public DNS addresses found)
 
 # Steam — edge.steam-dns.top.comcast.net
-96.97.11.19
-96.97.11.50
-96.97.11.57
-96.97.11.74
-96.97.11.83
-96.99.203.198
+96.113.212.0
+96.113.212.10
+96.113.212.15
+96.113.212.29
+96.113.212.3
+96.113.212.30
 
 # Steam — f3b7q2p3.ssl.hwcdn.net
 # (no public DNS addresses found)
@@ -71,20 +71,16 @@
 172.64.148.24
 
 # Steam — lv.queniujq.cn
-222.73.33.17
-222.73.33.18
-222.73.33.19
-222.73.33.20
-222.73.33.49
-222.73.33.50
-222.73.33.51
-222.73.33.52
+124.203.225.100
+124.203.225.101
+124.203.225.84
+124.203.225.99
 
 # Steam — playartifact.com
 172.234.232.226
 
 # Steam — s.team
-23.2.95.19
+23.59.109.20
 
 # Steam — st.dl.bscstorage.net
 171.105.185.65
@@ -110,7 +106,7 @@
 # (no public DNS addresses found)
 
 # Steam — steam-chat.com
-23.200.224.216
+184.29.30.218
 
 # Steam — steam.apac.qtlglb.com
 # (no public DNS addresses found)
@@ -137,11 +133,11 @@
 # (no public DNS addresses found)
 
 # Steam — steam.tv
-23.14.140.217
+184.29.30.218
 
 # Steam — steambroadcast.akamaized.net
-2.21.9.103
-2.21.9.115
+23.219.87.109
+23.53.127.200
 
 # Steam — steamcdn-a.akamaihd.net
 23.54.76.12
@@ -153,19 +149,19 @@
 20.60.253.225
 
 # Steam — steamcommunity-a.akamaihd.net
-23.32.45.185
-23.32.45.196
+23.195.81.73
+23.195.81.96
 
 # Steam — steamcommunity-a.akamaihd.net.edgesuite.net
-104.88.206.69
-104.88.206.79
+23.195.81.73
+23.195.81.96
 
 # Steam — steamcommunity.com
-23.200.224.216
+184.29.30.218
 
 # Steam — steamconnecttest.com
-104.88.206.76
-104.88.206.86
+23.195.81.74
+23.195.81.75
 
 # Steam — steamcontent.com
 # (no public DNS addresses found)
@@ -174,30 +170,30 @@
 # (no public DNS addresses found)
 
 # Steam — steamdeck.com
-23.64.114.204
-23.64.114.215
+23.195.81.27
+23.195.81.8
 
 # Steam — steamgames.com
-23.2.95.19
+23.59.109.20
 
 # Steam — steammobile.akamaized.net
-23.1.254.213
-23.1.254.215
+23.220.162.133
+23.220.162.137
 
 # Steam — steampipe-kr.akamaized.net
-23.48.99.4
-23.48.99.5
+23.219.87.109
+23.53.127.200
 
 # Steam — steampipe-partner.akamaized.net
-184.25.119.12
-184.25.119.54
+23.205.110.202
+23.205.110.220
 
 # Steam — steampipe.akamaized.net
-184.25.119.40
-184.25.119.58
+23.205.110.202
+23.205.110.218
 
 # Steam — steampowered.com
-23.2.95.19
+23.59.109.20
 
 # Steam — steampowered.com.8686c.com
 # (no public DNS addresses found)
@@ -216,8 +212,8 @@
 # (no public DNS addresses found)
 
 # Steam — steamstore-a.akamaihd.net
-104.88.206.75
-104.88.206.79
+23.195.81.107
+23.195.81.75
 
 # Steam — steamugcquincy.blob.core.windows.net
 135.130.16.65
@@ -229,36 +225,36 @@
 172.67.206.131
 
 # Steam — steamusercontent-a.akamaihd.net
-104.88.206.71
-104.88.206.85
+23.195.81.105
+23.195.81.107
 
 # Steam — steamuserimages-a.akamaihd.net
-104.88.206.69
-104.88.206.83
+23.195.81.73
+23.195.81.88
 
 # Steam — steamvideo-a.akamaihd.net
 184.25.119.40
 184.25.119.58
 
 # Steam — underlords.com
-23.2.95.19
+23.59.109.20
 
 # Steam — valve.net
 # (no public DNS addresses found)
 
 # Steam — valvesoftware.com
-23.33.29.138
-23.33.29.141
+23.223.241.143
+23.223.241.153
 
 # Steam — wmsjsteam.com
 # (no public DNS addresses found)
 
 # Steam — xz.pphimalayanrt.com
-111.208.127.14
-111.208.127.15
-111.208.127.16
-111.208.127.17
-111.208.127.18
-111.208.127.19
-111.208.127.20
-111.208.127.35
+140.249.108.21
+140.249.108.22
+140.249.108.23
+140.249.108.24
+140.249.108.25
+140.249.108.26
+140.249.108.27
+140.249.108.28

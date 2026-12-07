@@ -5,14 +5,14 @@
 # (no public DNS addresses found)
 
 # Steam — alibaba.cdn.steampipe.steamcontent.com
-2600:9000:21f2:1800:13:8ee3:f9c0:21
-2600:9000:21f2:4600:13:8ee3:f9c0:21
-2600:9000:21f2:4a00:13:8ee3:f9c0:21
-2600:9000:21f2:7600:13:8ee3:f9c0:21
-2600:9000:21f2:9400:13:8ee3:f9c0:21
-2600:9000:21f2:c000:13:8ee3:f9c0:21
-2600:9000:21f2:d600:13:8ee3:f9c0:21
-2600:9000:21f2:ea00:13:8ee3:f9c0:21
+2600:9000:21f2:2000:13:8ee3:f9c0:21
+2600:9000:21f2:4c00:13:8ee3:f9c0:21
+2600:9000:21f2:5000:13:8ee3:f9c0:21
+2600:9000:21f2:7200:13:8ee3:f9c0:21
+2600:9000:21f2:9200:13:8ee3:f9c0:21
+2600:9000:21f2:9600:13:8ee3:f9c0:21
+2600:9000:21f2:b800:13:8ee3:f9c0:21
+2600:9000:21f2:f600:13:8ee3:f9c0:21
 
 # Steam — cdn-ali.content.steamchina.com
 # (no public DNS addresses found)
@@ -42,12 +42,12 @@
 # (no public DNS addresses found)
 
 # Steam — edge.steam-dns.top.comcast.net
-2001:558:fe04:18::13
-2001:558:fe04:18::32
-2001:558:fe04:18::39
-2001:558:fe04:18::4a
-2001:558:fe04:18::53
-2001:558:fe3d:e::6
+2001:558:fe24:4d::
+2001:558:fe24:4d::1d
+2001:558:fe24:4d::1e
+2001:558:fe24:4d::3
+2001:558:fe24:4d::a
+2001:558:fe24:4d::f
 
 # Steam — f3b7q2p3.ssl.hwcdn.net
 # (no public DNS addresses found)
@@ -132,8 +132,8 @@
 # (no public DNS addresses found)
 
 # Steam — steamconnecttest.com
-2600:1407:e800:15::17cd:5943
-2600:1407:e800:15::17cd:5948
+2600:1418:a000:9::1728:6306
+2600:1418:a000:9::1728:6315
 
 # Steam — steamcontent.com
 # (no public DNS addresses found)
@@ -148,20 +148,20 @@
 # (no public DNS addresses found)
 
 # Steam — steammobile.akamaized.net
-2600:1407:3c00:2e::17c8:9ccf
-2600:1407:3c00:2e::17c8:9cd5
+2600:1407:e800:44::215:904
+2600:1407:e800:44::215:912
 
 # Steam — steampipe-kr.akamaized.net
 2600:1407:e800:1902::17c0:dc92
 2600:1407:e800:1902::17c0:dc93
 
 # Steam — steampipe-partner.akamaized.net
-2600:1407:3c00:2c::1730:6350
-2600:1407:3c00:2c::1730:6359
+2600:1407:e800:1f::17dc:cec8
+2600:1407:e800:1f::17dc:cecb
 
 # Steam — steampipe.akamaized.net
-2600:1407:3c00:2c::1730:6352
-2600:1407:3c00:2c::1730:6356
+2600:1407:e800:1f::17dc:cec5
+2600:1407:e800:1f::17dc:ceca
 
 # Steam — steampowered.com
 # (no public DNS addresses found)
@@ -193,12 +193,12 @@
 2606:4700:3036::ac43:ce83
 
 # Steam — steamusercontent-a.akamaihd.net
-2600:1407:e800:15::17cd:594e
-2600:1407:e800:15::17cd:594f
+2600:1418:a000:9::1728:6316
+2600:1418:a000:9::1728:6317
 
 # Steam — steamuserimages-a.akamaihd.net
-2600:1407:e800:15::17cd:5942
-2600:1407:e800:15::17cd:5945
+2600:1418:a000:9::1728:630d
+2600:1418:a000:9::1728:6316
 
 # Steam — steamvideo-a.akamaihd.net
 # (no public DNS addresses found)

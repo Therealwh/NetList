@@ -2,8 +2,10 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # LINE — lin.ee
-147.92.240.249
-147.92.242.107
+43.223.23.76
+43.223.23.77
+43.223.80.165
+43.223.80.166
 
 # LINE — line-apps.com
 # (no public DNS addresses found)

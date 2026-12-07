@@ -2,11 +2,11 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Amazon Music — music.amazon.com
-2600:9000:2007:1200:1b:5d9a:8ad6:8f61
-2600:9000:2007:200:1b:5d9a:8ad6:8f61
-2600:9000:2007:3c00:1b:5d9a:8ad6:8f61
-2600:9000:2007:5800:1b:5d9a:8ad6:8f61
-2600:9000:2007:8000:1b:5d9a:8ad6:8f61
-2600:9000:2007:c800:1b:5d9a:8ad6:8f61
-2600:9000:2007:e00:1b:5d9a:8ad6:8f61
-2600:9000:2007:f000:1b:5d9a:8ad6:8f61
+2600:9000:27da:7200:1b:5d9a:8ad6:8f61
+2600:9000:27da:7e00:1b:5d9a:8ad6:8f61
+2600:9000:27da:8e00:1b:5d9a:8ad6:8f61
+2600:9000:27da:a000:1b:5d9a:8ad6:8f61
+2600:9000:27da:ac00:1b:5d9a:8ad6:8f61
+2600:9000:27da:c400:1b:5d9a:8ad6:8f61
+2600:9000:27da:d800:1b:5d9a:8ad6:8f61
+2600:9000:27da:f400:1b:5d9a:8ad6:8f61

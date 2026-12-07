@@ -1,0 +1,57 @@
+# Exact IPv4 host routes (/32); not service-owned ranges.
+# OneHop — api-cn.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — api-jp.onehop.ai
+167.253.156.21/32
+
+# OneHop — api.onehop.ai
+179.253.241.184/32
+
+# OneHop — api.test.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — cdn.onehop.ai
+104.21.28.24/32
+172.67.170.49/32
+
+# OneHop — console-o.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — console-o.test.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — docs-o.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — docs-o.test.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — onehop.ai
+104.21.28.24/32
+172.67.170.49/32
+
+# OneHop — plausible.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — sub.onehop.ai
+104.21.28.24/32
+172.67.170.49/32
+
+# OneHop — tracking.news.onehop.ai
+13.226.209.13/32
+13.226.209.16/32
+13.226.209.19/32
+13.226.209.44/32
+
+# OneHop — web-node.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — web-o.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — web-o.test.onehop.ai
+# (no public DNS addresses found)
+
+# OneHop — www.onehop.ai
+# (no public DNS addresses found)

@@ -1,0 +1,4 @@
+# Exact IPv6 host routes (/128); not service-owned ranges.
+# jsonl.co — jsonl.co
+2606:4700:3031::6815:372b/128
+2606:4700:3033::ac43:9084/128

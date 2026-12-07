@@ -4637,6 +4637,9 @@ jetbrains.team
 kotlinconf.com
 kotlinlang.org
 
+# Service — jsonl.co
+jsonl.co
+
 # Service — Kaspersky
 activate.activation-v2.kaspersky.com
 activation-v2.geo.kaspersky.com
@@ -7991,6 +7994,25 @@ spoprod-a.akamaihd.net
 storage.live.com
 storage.msn.com
 
+# Service — OneHop
+api-cn.onehop.ai
+api-jp.onehop.ai
+api.onehop.ai
+api.test.onehop.ai
+cdn.onehop.ai
+console-o.onehop.ai
+console-o.test.onehop.ai
+docs-o.onehop.ai
+docs-o.test.onehop.ai
+onehop.ai
+plausible.onehop.ai
+sub.onehop.ai
+tracking.news.onehop.ai
+web-node.onehop.ai
+web-o.onehop.ai
+web-o.test.onehop.ai
+www.onehop.ai
+
 # Service — OnlyFans
 onlyfans.com
 
@@ -8455,6 +8477,12 @@ roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 roblox-poc.global.ssl.fastly.net
 roblox.com
 robloxcorp.s.llnwi.net
+
+# Service — RouteMux
+api.routemux.com
+cdn.routemux.com
+links.marketing.routemux.com
+routemux.com
 
 # Service — Rumble
 rumble.com

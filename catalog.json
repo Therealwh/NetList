@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "dataset": "netlist",
-  "generated_at": "2026-12-01T20:36:09+00:00",
+  "generated_at": "2026-12-07T12:50:38+00:00",
   "notice": "Кандидаты для проверки: наличие домена в списке не подтверждает блокировку, доступность или принадлежность IP сервису.",
   "counts": {
-    "services": 277,
+    "services": 280,
     "categories": 28,
-    "domains": 24136
+    "domains": 24158
   },
   "categories": [
     {
@@ -16,8 +16,8 @@
     },
     {
       "id": "ai",
-      "services_count": 12,
-      "domains_count": 75
+      "services_count": 14,
+      "domains_count": 96
     },
     {
       "id": "banks_payments",
@@ -136,8 +136,8 @@
     },
     {
       "id": "user_collections",
-      "services_count": 1,
-      "domains_count": 1
+      "services_count": 2,
+      "domains_count": 2
     },
     {
       "id": "video_music_media",
@@ -6151,6 +6151,22 @@
       "seed_status": "candidate_unverified"
     },
     {
+      "name": "jsonl.co",
+      "slug": "jsonl-co",
+      "primary_domain": "jsonl.co",
+      "domains": [
+        "jsonl.co"
+      ],
+      "domain_count": 1,
+      "categories": [
+        "user_collections"
+      ],
+      "datasets": [
+        "user"
+      ],
+      "seed_status": "candidate_unverified"
+    },
+    {
       "name": "Kaspersky",
       "slug": "kaspersky",
       "primary_domain": "activate.activation-v2.kaspersky.com",
@@ -10320,6 +10336,39 @@
       "seed_status": "candidate_unverified"
     },
     {
+      "name": "OneHop",
+      "slug": "onehop",
+      "primary_domain": "api-cn.onehop.ai",
+      "domains": [
+        "api-cn.onehop.ai",
+        "api-jp.onehop.ai",
+        "api.onehop.ai",
+        "api.test.onehop.ai",
+        "cdn.onehop.ai",
+        "console-o.onehop.ai",
+        "console-o.test.onehop.ai",
+        "docs-o.onehop.ai",
+        "docs-o.test.onehop.ai",
+        "onehop.ai",
+        "plausible.onehop.ai",
+        "sub.onehop.ai",
+        "tracking.news.onehop.ai",
+        "web-node.onehop.ai",
+        "web-o.onehop.ai",
+        "web-o.test.onehop.ai",
+        "www.onehop.ai"
+      ],
+      "domain_count": 17,
+      "categories": [
+        "ai"
+      ],
+      "datasets": [
+        "crt.sh-certificate-transparency",
+        "user"
+      ],
+      "seed_status": "candidate_unverified"
+    },
+    {
       "name": "OnlyFans",
       "slug": "onlyfans",
       "primary_domain": "onlyfans.com",
@@ -11313,6 +11362,26 @@
       ],
       "datasets": [
         "russian"
+      ],
+      "seed_status": "candidate_unverified"
+    },
+    {
+      "name": "RouteMux",
+      "slug": "routemux",
+      "primary_domain": "api.routemux.com",
+      "domains": [
+        "api.routemux.com",
+        "cdn.routemux.com",
+        "links.marketing.routemux.com",
+        "routemux.com"
+      ],
+      "domain_count": 4,
+      "categories": [
+        "ai"
+      ],
+      "datasets": [
+        "crt.sh-certificate-transparency",
+        "user"
       ],
       "seed_status": "candidate_unverified"
     },

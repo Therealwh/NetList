@@ -1,0 +1,17 @@
+# Exact IPv4 host routes (/32); not service-owned ranges.
+# RouteMux — api.routemux.com
+31.97.65.83/32
+
+# RouteMux — cdn.routemux.com
+104.21.42.31/32
+172.67.199.185/32
+
+# RouteMux — links.marketing.routemux.com
+13.225.47.118/32
+13.225.47.16/32
+13.225.47.38/32
+13.225.47.89/32
+
+# RouteMux — routemux.com
+104.21.42.31/32
+172.67.199.185/32

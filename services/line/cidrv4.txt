@@ -1,7 +1,9 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # LINE — lin.ee
-147.92.240.249/32
-147.92.242.107/32
+43.223.23.76/32
+43.223.23.77/32
+43.223.80.165/32
+43.223.80.166/32
 
 # LINE — line-apps.com
 # (no public DNS addresses found)

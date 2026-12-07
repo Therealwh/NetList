@@ -1,0 +1,6 @@
+# DNS-derived IP snapshot for jsonl.co (jsonl-co)
+# Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
+# DNS answers change and do not prove exclusive service ownership.
+# jsonl.co — jsonl.co
+2606:4700:3031::6815:372b
+2606:4700:3033::ac43:9084

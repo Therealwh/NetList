@@ -1,0 +1,6 @@
+# NetList seed candidates: RouteMux
+# Кандидаты для проверки: наличие домена в списке не подтверждает блокировку, доступность или принадлежность IP сервису.
+api.routemux.com
+cdn.routemux.com
+links.marketing.routemux.com
+routemux.com

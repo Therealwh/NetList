@@ -2,20 +2,21 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # WhatsApp — bintray.com
+3.220.34.153
 3.226.6.15
 44.214.125.226
 
 # WhatsApp — graph.facebook.com
-157.240.241.17
+57.144.20.141
 
 # WhatsApp — wa.me
-57.144.173.32
+57.144.201.32
 
 # WhatsApp — whatsapp.biz
 # (no public DNS addresses found)
 
 # WhatsApp — whatsapp.com
-157.240.241.60
+57.144.21.32
 
 # WhatsApp — whatsapp.net
-157.240.241.60
+57.144.21.32

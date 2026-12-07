@@ -1,8 +1,8 @@
 {
   "counts": {
-    "services": 277,
+    "services": 280,
     "categories": 28,
-    "domains": 24136
+    "domains": 24158
   },
   "services": {
     "1337x": {
@@ -293,6 +293,9 @@
     "jetbrains": {
       "domain_count": 14
     },
+    "jsonl-co": {
+      "domain_count": 1
+    },
     "kaspersky": {
       "domain_count": 97
     },
@@ -458,6 +461,9 @@
     "onedrive": {
       "domain_count": 13
     },
+    "onehop": {
+      "domain_count": 17
+    },
     "onlyfans": {
       "domain_count": 1
     },
@@ -568,6 +574,9 @@
     },
     "rostelekom": {
       "domain_count": 2
+    },
+    "routemux": {
+      "domain_count": 4
     },
     "rumble": {
       "domain_count": 1

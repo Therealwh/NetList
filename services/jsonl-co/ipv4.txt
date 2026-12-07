@@ -1,0 +1,6 @@
+# DNS-derived IP snapshot for jsonl.co (jsonl-co)
+# Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
+# DNS answers change and do not prove exclusive service ownership.
+# jsonl.co — jsonl.co
+104.21.55.43
+172.67.144.132

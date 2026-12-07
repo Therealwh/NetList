@@ -1,0 +1,4 @@
+# Exact IPv4 host routes (/32); not service-owned ranges.
+# jsonl.co — jsonl.co
+104.21.55.43/32
+172.67.144.132/32
