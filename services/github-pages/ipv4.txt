@@ -2,32 +2,32 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # GitHub Pages — atom.io
-140.82.113.18
+140.82.112.18
 
 # GitHub Pages — dependabot.com
 140.82.113.18
 
 # GitHub Pages — ghcr.io
-140.82.114.33
+140.82.113.34
 
 # GitHub Pages — git.io
-140.82.114.22
+140.82.113.22
 
 # GitHub Pages — github-atom-io-herokuapp-com.freetls.fastly.net
-140.248.146.79
+199.232.154.79
 
 # GitHub Pages — github-avatars.oss-cn-hongkong.aliyuncs.com
-47.79.66.76
+47.79.66.73
 
 # GitHub Pages — github-cloud.s3.amazonaws.com
-16.15.166.123
-16.15.237.119
-16.15.238.195
-52.216.241.176
-52.216.29.32
-52.216.54.226
-52.217.173.154
-52.217.231.218
+16.15.160.249
+16.15.212.75
+16.15.228.126
+16.15.229.207
+16.15.245.195
+52.217.164.234
+52.217.172.2
+52.217.201.178
 
 # GitHub Pages — github.blog
 185.199.108.105
@@ -42,7 +42,7 @@
 140.82.112.18
 
 # GitHub Pages — github.dev
-52.224.38.193
+20.99.227.183
 
 # GitHub Pages — github.io
 185.199.108.153
@@ -70,7 +70,7 @@
 140.82.114.18
 
 # GitHub Pages — githubhackathon.com
-140.82.114.18
+140.82.112.18
 
 # GitHub Pages — githubnext.com
 185.199.108.153
@@ -137,7 +137,7 @@
 # (no public DNS addresses found)
 
 # GitHub Pages — repo.new
-140.82.113.18
+140.82.113.17
 
 # GitHub Pages — thegithubshop.com
 23.227.38.65

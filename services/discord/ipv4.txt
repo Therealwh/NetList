@@ -21,13 +21,15 @@
 # (no public DNS addresses found)
 
 # Discord — discord-attachments-uploads-prd.storage.googleapis.com
-192.178.129.207
-192.178.209.207
-192.179.16.207
-209.85.145.207
-74.125.132.207
-74.125.201.207
-74.125.69.207
+142.251.210.155
+142.251.214.123
+142.251.215.251
+142.251.218.27
+142.251.34.91
+142.251.35.91
+142.251.40.123
+142.251.41.27
+142.251.45.27
 
 # Discord — discord.co
 104.17.117.93
@@ -98,7 +100,7 @@
 # (no public DNS addresses found)
 
 # Discord — discordapp.page.link
-173.194.206.132
+142.251.32.161
 
 # Discord — discordcdn.com
 162.159.128.234
@@ -118,10 +120,10 @@
 172.64.153.7
 
 # Discord — discordstatus.com
-13.226.53.110
-13.226.53.47
-13.226.53.52
-13.226.53.74
+65.8.20.101
+65.8.20.105
+65.8.20.8
+65.8.20.87
 
 # Discord — hammerandchisel.ssl.zendesk.com
 216.198.53.11

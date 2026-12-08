@@ -1,21 +1,15 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Google Drive — docs.google.com
-2607:f8b0:4001:c62::64/128
-2607:f8b0:4001:c62::65/128
-2607:f8b0:4001:c62::71/128
-2607:f8b0:4001:c62::8b/128
+2607:f8b0:4007:803::200e/128
 
 # Google Drive — drive.google.com
-2607:f8b0:4001:c68::66/128
-2607:f8b0:4001:c68::71/128
-2607:f8b0:4001:c68::8a/128
-2607:f8b0:4001:c68::8b/128
+2607:f8b0:4007:80c::200e/128
 
 # Google Drive — googledrive.com
-2607:f8b0:4001:c64::84/128
+2607:f8b0:4007:805::2001/128
 
 # Google Drive — googleusercontent.com
-2607:f8b0:4001:c70::84/128
+2607:f8b0:4007:807::2001/128
 
 # Google Drive — www.googleapis.com
 2001:4860:4840:400::/128

@@ -2,7 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Hugging Face — huggingface.co
-18.172.134.124
-18.172.134.24
-18.172.134.4
-18.172.134.88
+52.85.132.22
+52.85.132.34
+52.85.132.54
+52.85.132.6

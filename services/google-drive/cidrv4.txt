@@ -1,25 +1,15 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Google Drive — docs.google.com
-172.253.155.100/32
-172.253.155.101/32
-172.253.155.102/32
-172.253.155.113/32
-172.253.155.138/32
-172.253.155.139/32
+142.251.40.110/32
 
 # Google Drive — drive.google.com
-74.125.132.100/32
-74.125.132.101/32
-74.125.132.102/32
-74.125.132.113/32
-74.125.132.138/32
-74.125.132.139/32
+142.251.41.14/32
 
 # Google Drive — googledrive.com
-192.178.209.132/32
+142.251.32.161/32
 
 # Google Drive — googleusercontent.com
-209.85.145.132/32
+142.251.32.161/32
 
 # Google Drive — www.googleapis.com
 172.217.112.4/32

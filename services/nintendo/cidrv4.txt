@@ -38,14 +38,14 @@
 192.159.190.35/32
 
 # Nintendo — drmario-world.com
-173.223.151.251/32
+23.6.181.173/32
 
 # Nintendo — excitebots.com
 192.159.190.35/32
 3.218.0.127/32
 
 # Nintendo — fire-emblem-heroes.com
-184.26.237.182/32
+23.6.177.64/32
 
 # Nintendo — fireemblemawakening.com
 192.159.190.32/32
@@ -105,8 +105,8 @@
 3.218.0.127/32
 
 # Nintendo — miitomo.com
-23.195.81.105/32
-23.195.81.107/32
+23.34.62.138/32
+23.34.62.141/32
 
 # Nintendo — miitomo.com.cn
 165.160.13.20/32
@@ -416,7 +416,7 @@
 3.218.0.127/32
 
 # Nintendo — supermariorun.com
-184.26.234.224/32
+23.36.141.196/32
 
 # Nintendo — superpapermario.com
 192.159.190.35/32

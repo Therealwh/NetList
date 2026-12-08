@@ -1,9 +1,15 @@
 {
   "schema_version": 1,
   "source": "Certificate Transparency via crt.sh",
-  "updated_at": "2026-12-07T12:50:38+00:00",
-  "roots_checked": 7,
-  "roots_failed": [],
+  "updated_at": "2026-12-08T14:02:24+00:00",
+  "roots_checked": 2,
+  "roots_failed": [
+    "CT lookup failed for jsonl.co: HTTP Error 502: Bad Gateway",
+    "CT lookup failed for kinogo.online: HTTP Error 502: Bad Gateway",
+    "CT lookup failed for routemux.com: The read operation timed out",
+    "CT lookup failed for shuffle.com: HTTP Error 502: Bad Gateway",
+    "CT lookup failed for zref.pro: The read operation timed out"
+  ],
   "domains": [
     {
       "root_domain": "kinogo.online",
@@ -15171,112 +15177,112 @@
       "root_domain": "onehop.ai",
       "domain": "api-cn.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "api-jp.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "api.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "api.test.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "cdn.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "console-o.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "console-o.test.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "docs-o.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "docs-o.test.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "plausible.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "sub.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "tracking.news.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "web-node.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "web-o.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "web-o.test.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {
       "root_domain": "onehop.ai",
       "domain": "www.onehop.ai",
       "source": "crt.sh",
-      "discovered_at": "2026-12-07T12:50:08+00:00",
+      "discovered_at": "2026-12-08T14:00:21+00:00",
       "status": "candidate_unverified"
     },
     {

@@ -1,6 +1,3 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Gmail — gmail.com
-64.233.179.17/32
-64.233.179.18/32
-64.233.179.19/32
-64.233.179.83/32
+142.251.35.69/32
