@@ -1,54 +1,54 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Apple Music — amp-api-edge.music.apple.com
-151.101.75.6/32
+151.101.23.6/32
 
 # Apple Music — amp-api.music.apple.com
-151.101.75.6/32
+151.101.23.6/32
 
 # Apple Music — aod-ssl.itunes.apple.com
-17.253.5.156/32
+17.253.5.155/32
 17.253.5.159/32
 
 # Apple Music — aod.itunes.apple.com
-17.253.5.135/32
-17.253.5.154/32
+17.253.5.132/32
+17.253.5.148/32
 
 # Apple Music — applemusic.com
 17.253.142.4/32
 
 # Apple Music — audio-ssl.itunes.apple.com
-17.253.5.156/32
+17.253.5.155/32
 17.253.5.160/32
 
 # Apple Music — audio.itunes.apple.com
-17.253.5.147/32
-17.253.5.149/32
+17.253.5.132/32
+17.253.5.151/32
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-23.34.62.198/32
-23.34.62.200/32
+23.46.228.140/32
+23.46.228.141/32
 
 # Apple Music — music.apple.com
-23.36.20.32/32
+23.45.136.27/32
 
 # Apple Music — musicstatus.music.apple.com
-23.34.62.195/32
-23.34.62.201/32
+23.1.255.198/32
+23.1.255.208/32
 
 # Apple Music — mvod.itunes.apple.com
-17.253.5.131/32
-17.253.5.140/32
+17.253.5.137/32
+17.253.5.152/32
 
 # Apple Music — play.music.apple.com
-23.34.62.198/32
-23.34.62.205/32
+23.219.78.201/32
+23.219.78.209/32
 
 # Apple Music — speedysub.music.apple.com
-146.75.95.6/32
+151.101.23.6/32
 
 # Apple Music — streamingaudio.itunes.apple.com
-17.253.5.136/32
-17.253.5.138/32
+17.253.5.135/32
+17.253.5.145/32

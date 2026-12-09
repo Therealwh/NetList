@@ -2,59 +2,59 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:66::774
+2a04:4e42:5::774
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:66::774
+2a04:4e42:5::774
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a00:f000::159
+2620:149:a00:f000::158
 2620:149:a00:f000::161
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a00:f000::134
-2620:149:a00:f000::136
+2620:149:a00:f000::142
+2620:149:a00:f000::146
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
+2620:149:a00:f000::157
 2620:149:a00:f000::158
-2620:149:a00:f000::160
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a00:f000::136
-2620:149:a00:f000::142
+2620:149:a00:f000::131
+2620:149:a00:f000::144
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1405:8400:12::173e:e288
-2600:1405:8400:12::173e:e28b
+2600:1409:9800:be::172e:e48c
+2600:1409:9800:be::172e:e48d
 
 # Apple Music — music.apple.com
-2600:1405:8400:480::2a1
-2600:1405:8400:484::2a1
-2600:1405:8400:485::2a1
-2600:1405:8400:486::2a1
-2600:1405:8400:488::2a1
+2600:1409:9800:1a81::2a1
+2600:1409:9800:1a87::2a1
+2600:1409:9800:1a8a::2a1
+2600:1409:9800:1a8e::2a1
+2600:1409:9800:1a8f::2a1
 
 # Apple Music — musicstatus.music.apple.com
-2600:1405:8400:13::17de:3e9
-2600:1405:8400:13::17de:3eb
+2600:1405:1000:7::17d6:1649
+2600:1405:1000:7::17d6:164f
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a00:f000::136
-2620:149:a00:f000::148
+2620:149:a00:f000::131
+2620:149:a00:f000::133
 
 # Apple Music — play.music.apple.com
-2600:1405:8400:5::17dc:49c5
-2600:1405:8400:5::17dc:49cf
+2600:1405:1000:c::1722:accd
+2600:1405:1000:c::1722:acda
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:87::774
+2a04:4e42:5::774
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a00:f000::139
-2620:149:a00:f000::150
+2600:1409:3c00:3::17db:4ec7
+2600:1409:3c00:3::17db:4eca

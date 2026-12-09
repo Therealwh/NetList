@@ -2,4 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Gmail — gmail.com
-142.251.35.69
+108.177.98.17
+108.177.98.18
+108.177.98.19
+108.177.98.83

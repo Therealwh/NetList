@@ -2,13 +2,13 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Gemini — ai.google.dev
-142.251.210.142
+142.251.45.142
 
 # Gemini — alkalimakersuite-pa.clients6.google.com
-142.251.215.74
+142.251.46.74
 
 # Gemini — apis.google.com
-142.251.215.78
+142.251.46.78
 
 # Gemini — bard.google.com
 142.251.150.2
@@ -46,7 +46,12 @@
 216.239.32.29
 
 # Gemini — makersuite.google.com
-142.251.210.142
+142.250.107.100
+142.250.107.101
+142.250.107.102
+142.250.107.113
+142.250.107.138
+142.250.107.139
 
 # Gemini — proactivebackend-pa.googleapis.com
 142.251.150.1

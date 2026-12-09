@@ -29,12 +29,14 @@
 # (no public DNS addresses found)
 
 # Яндекс — informer.yandex.ru
+2a02:6b8:24::78
 2a02:6b8::1:119
 
 # Яндекс — log.strm.yandex.ru
 2a02:6b8:24::71
 
 # Яндекс — mc.yandex.com
+2a02:6b8:24::78
 2a02:6b8::1:119
 
 # Яндекс — mc.yandex.net

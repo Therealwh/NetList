@@ -1,12 +1,12 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Gemini — ai.google.dev
-142.251.210.142/32
+142.251.45.142/32
 
 # Gemini — alkalimakersuite-pa.clients6.google.com
-142.251.215.74/32
+142.251.46.74/32
 
 # Gemini — apis.google.com
-142.251.215.78/32
+142.251.46.78/32
 
 # Gemini — bard.google.com
 142.251.150.2/32
@@ -44,7 +44,12 @@
 216.239.32.29/32
 
 # Gemini — makersuite.google.com
-142.251.210.142/32
+142.250.107.100/32
+142.250.107.101/32
+142.250.107.102/32
+142.250.107.113/32
+142.250.107.138/32
+142.250.107.139/32
 
 # Gemini — proactivebackend-pa.googleapis.com
 142.251.150.1/32

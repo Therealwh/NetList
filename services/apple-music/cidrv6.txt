@@ -1,58 +1,58 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:66::774/128
+2a04:4e42:5::774/128
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:66::774/128
+2a04:4e42:5::774/128
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a00:f000::159/128
+2620:149:a00:f000::158/128
 2620:149:a00:f000::161/128
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a00:f000::134/128
-2620:149:a00:f000::136/128
+2620:149:a00:f000::142/128
+2620:149:a00:f000::146/128
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
+2620:149:a00:f000::157/128
 2620:149:a00:f000::158/128
-2620:149:a00:f000::160/128
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a00:f000::136/128
-2620:149:a00:f000::142/128
+2620:149:a00:f000::131/128
+2620:149:a00:f000::144/128
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1405:8400:12::173e:e288/128
-2600:1405:8400:12::173e:e28b/128
+2600:1409:9800:be::172e:e48c/128
+2600:1409:9800:be::172e:e48d/128
 
 # Apple Music — music.apple.com
-2600:1405:8400:480::2a1/128
-2600:1405:8400:484::2a1/128
-2600:1405:8400:485::2a1/128
-2600:1405:8400:486::2a1/128
-2600:1405:8400:488::2a1/128
+2600:1409:9800:1a81::2a1/128
+2600:1409:9800:1a87::2a1/128
+2600:1409:9800:1a8a::2a1/128
+2600:1409:9800:1a8e::2a1/128
+2600:1409:9800:1a8f::2a1/128
 
 # Apple Music — musicstatus.music.apple.com
-2600:1405:8400:13::17de:3e9/128
-2600:1405:8400:13::17de:3eb/128
+2600:1405:1000:7::17d6:1649/128
+2600:1405:1000:7::17d6:164f/128
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a00:f000::136/128
-2620:149:a00:f000::148/128
+2620:149:a00:f000::131/128
+2620:149:a00:f000::133/128
 
 # Apple Music — play.music.apple.com
-2600:1405:8400:5::17dc:49c5/128
-2600:1405:8400:5::17dc:49cf/128
+2600:1405:1000:c::1722:accd/128
+2600:1405:1000:c::1722:acda/128
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:87::774/128
+2a04:4e42:5::774/128
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a00:f000::139/128
-2620:149:a00:f000::150/128
+2600:1409:3c00:3::17db:4ec7/128
+2600:1409:3c00:3::17db:4eca/128

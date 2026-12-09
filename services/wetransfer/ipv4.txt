@@ -2,7 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # WeTransfer — wetransfer.com
-52.85.132.101
-52.85.132.114
-52.85.132.116
-52.85.132.61
+143.204.1.105
+143.204.1.115
+143.204.1.54
+143.204.1.68

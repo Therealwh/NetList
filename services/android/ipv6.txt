@@ -12,7 +12,7 @@
 2001:4860:4847:400::
 
 # Android — android.com
-2607:f8b0:4007:813::2004
+2607:f8b0:400a:80d::2004
 
 # Android — android.googleapis.com
 2001:4860:4840:400::
@@ -25,4 +25,4 @@
 2001:4860:4847:400::
 
 # Android — android.googlesource.com
-2607:f8b0:4023:c0b::52
+2607:f8b0:400e:c05::52

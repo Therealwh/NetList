@@ -2,26 +2,26 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Tidal — tidal-cms.s3.amazonaws.com
-16.15.156.196
-16.15.212.138
-16.15.238.47
-52.216.38.226
-52.217.170.42
-52.217.75.194
-54.231.196.186
-54.231.224.234
+16.15.228.239
+16.15.229.18
+16.15.230.160
+16.15.230.229
+16.182.25.106
+16.182.72.202
+52.216.209.26
+52.217.233.10
 
 # Tidal — tidal.com
-52.85.132.36
-52.85.132.57
-52.85.132.75
-52.85.132.96
+143.204.1.16
+143.204.1.39
+143.204.1.8
+143.204.1.84
 
 # Tidal — tidalhifi.com
-65.8.20.64
-65.8.20.75
-65.8.20.8
-65.8.20.87
+3.175.34.101
+3.175.34.108
+3.175.34.25
+3.175.34.76
 
 # Tidal — wimpmusic.com
 # (no public DNS addresses found)
