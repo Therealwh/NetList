@@ -1,23 +1,23 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # BBC — aod-dash-uk-live.akamaized.net
-23.214.95.204/32
-23.214.95.218/32
+23.64.114.198/32
+23.64.114.204/32
 
 # BBC — aod-hls-uk-live.akamaized.net
-23.61.246.198/32
-23.61.246.201/32
+23.64.114.202/32
+23.64.114.208/32
 
 # BBC — aod-pod-uk-live.akamaized.net
-23.1.255.198/32
-23.1.255.199/32
+23.64.114.202/32
+23.64.114.203/32
 
 # BBC — as-dash-uk-live.akamaized.net
-23.61.246.199/32
-23.61.246.213/32
+23.64.114.210/32
+23.64.114.220/32
 
 # BBC — as-hls-uk-live.akamaized.net
-23.61.246.216/32
-23.61.246.223/32
+23.64.114.201/32
+23.64.114.206/32
 
 # BBC — bbc.co
 165.160.13.20/32
@@ -67,8 +67,8 @@
 # (no public DNS addresses found)
 
 # BBC — bbcpersian.com
-23.216.147.131/32
-23.216.147.144/32
+23.212.250.134/32
+23.212.250.139/32
 
 # BBC — bbcverticals.com
 # (no public DNS addresses found)
@@ -77,49 +77,49 @@
 # (no public DNS addresses found)
 
 # BBC — ve-dash-uk-live.akamaized.net
-23.46.228.68/32
-23.46.228.71/32
+23.66.127.12/32
+23.66.127.39/32
 
 # BBC — ve-uhd-push-uk-live.akamaized.net
-23.46.228.75/32
-23.46.228.80/32
+23.66.127.15/32
+23.66.127.43/32
 
 # BBC — vod-dash-uk-live.akamaized.net
-23.219.78.68/32
-23.219.78.69/32
+23.47.72.182/32
+23.47.72.206/32
 
 # BBC — vod-dash-ww-live.akamaized.net
-23.219.78.68/32
-23.219.78.76/32
+23.47.72.149/32
+23.47.72.151/32
 
 # BBC — vod-hls-uk-live.akamaized.net
-23.219.78.78/32
-23.219.78.81/32
+23.47.72.155/32
+23.47.72.168/32
 
 # BBC — vod-sub-uk-live.akamaized.net
-23.53.122.135/32
-23.53.122.137/32
+23.210.244.10/32
+23.210.244.28/32
 
 # BBC — vod-thumb-uk-live.akamaized.net
-23.53.122.137/32
-23.53.122.141/32
+23.210.244.26/32
+23.210.244.27/32
 
 # BBC — vod-thumb-ww-live.akamaized.net
-23.219.78.68/32
-23.219.78.76/32
+23.47.72.169/32
+23.47.72.188/32
 
 # BBC — vs-cmaf-push-uk-live.akamaized.net
-23.46.228.75/32
-23.46.228.78/32
+23.66.127.50/32
+23.66.127.7/32
 
 # BBC — vs-cmaf-pushb-ww-live.akamaized.net
-23.219.78.202/32
-23.219.78.214/32
+23.200.156.137/32
+23.200.156.141/32
 
 # BBC — vs-hls-push-uk-live.akamaized.net
-23.46.228.74/32
-23.46.228.77/32
+23.66.127.23/32
+23.66.127.49/32
 
 # BBC — vs-hls-pushb-uk-live.akamaized.net
-23.46.228.70/32
-23.46.228.77/32
+23.66.127.10/32
+23.66.127.13/32

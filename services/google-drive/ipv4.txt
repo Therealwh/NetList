@@ -2,21 +2,26 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Google Drive — docs.google.com
-108.177.98.100
-108.177.98.101
-108.177.98.102
-108.177.98.113
-108.177.98.138
-108.177.98.139
+172.217.71.100
+172.217.71.101
+172.217.71.102
+172.217.71.113
+172.217.71.138
+172.217.71.139
 
 # Google Drive — drive.google.com
-142.251.34.206
+192.179.38.100
+192.179.38.101
+192.179.38.102
+192.179.38.113
+192.179.38.138
+192.179.38.139
 
 # Google Drive — googledrive.com
-142.250.107.132
+142.250.189.97
 
 # Google Drive — googleusercontent.com
-173.194.203.132
+142.251.41.129
 
 # Google Drive — www.googleapis.com
 172.217.112.4

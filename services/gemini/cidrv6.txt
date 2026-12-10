@@ -1,12 +1,15 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Gemini — ai.google.dev
-2607:f8b0:400a:800::200e/128
+2607:f8b0:4023:141d::65/128
+2607:f8b0:4023:141d::66/128
+2607:f8b0:4023:141d::71/128
+2607:f8b0:4023:141d::8b/128
 
 # Gemini — alkalimakersuite-pa.clients6.google.com
-2607:f8b0:400e:c20::5f/128
+2607:f8b0:4009:815::200a/128
 
 # Gemini — apis.google.com
-2607:f8b0:400a:80d::200e/128
+2607:f8b0:4009:80c::200e/128
 
 # Gemini — bard.google.com
 2001:4860:4826:200::/128
@@ -44,7 +47,10 @@
 2001:4860:4802:32::1d/128
 
 # Gemini — makersuite.google.com
-2607:f8b0:400a:800::200e/128
+2607:f8b0:4023:1404::65/128
+2607:f8b0:4023:1404::66/128
+2607:f8b0:4023:1404::71/128
+2607:f8b0:4023:1404::8a/128
 
 # Gemini — proactivebackend-pa.googleapis.com
 2001:4860:4826:100::/128

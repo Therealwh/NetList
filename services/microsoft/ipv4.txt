@@ -20,23 +20,16 @@
 # (no public DNS addresses found)
 
 # Microsoft — a1158.g.akamai.net
-23.53.122.134
-23.53.122.148
+23.64.112.156
+23.64.112.182
 
 # Microsoft — a122.dscg3.akamai.net
-23.11.232.12
-23.11.232.17
-23.11.232.174
-23.11.232.179
-23.11.232.23
-23.11.232.28
-23.11.232.36
-23.11.232.48
-23.11.232.54
+23.200.3.93
+23.200.3.94
 
 # Microsoft — a767.dscg3.akamai.net
-23.11.232.113
-23.11.232.173
+23.200.3.82
+23.200.3.94
 
 # Microsoft — aadrm.cn
 # (no public DNS addresses found)
@@ -45,23 +38,23 @@
 # (no public DNS addresses found)
 
 # Microsoft — account.activedirectory.windowsazure.com
-20.190.154.140
-20.190.154.141
-40.126.26.130
-40.126.26.131
-40.126.26.17
-40.126.26.18
-40.126.26.19
+20.190.135.11
+20.190.156.64
+20.190.156.65
+20.190.156.66
+20.190.156.67
+20.190.156.68
+40.126.28.15
 
 # Microsoft — account.live.com
-20.190.190.131
-20.190.190.132
-20.190.190.194
-20.190.190.195
-20.190.190.196
-40.126.62.129
-40.126.62.130
-40.126.62.131
+20.190.157.1
+20.190.157.12
+20.190.157.13
+20.190.157.14
+20.190.157.4
+40.126.29.10
+40.126.29.5
+40.126.29.9
 
 # Microsoft — acompli.com
 23.102.191.170
@@ -73,8 +66,8 @@
 52.173.249.137
 
 # Microsoft — adminwebservice.microsoftonline.com
-40.126.26.136
-40.126.26.16
+40.126.28.16
+40.126.28.17
 
 # Microsoft — aggresmart.com
 # (no public DNS addresses found)
@@ -83,7 +76,7 @@
 47.238.69.144
 
 # Microsoft — aka.ms
-23.220.200.9
+23.61.93.234
 
 # Microsoft — akadns.net
 # (no public DNS addresses found)
@@ -98,13 +91,13 @@
 185.199.111.153
 
 # Microsoft — api.passwordreset.microsoftonline.com
-20.190.154.140
-20.190.154.141
-40.126.26.130
-40.126.26.131
-40.126.26.17
-40.126.26.18
-40.126.26.19
+20.190.135.11
+20.190.156.64
+20.190.156.65
+20.190.156.66
+20.190.156.67
+20.190.156.68
+40.126.28.15
 
 # Microsoft — apihub-internal.cn
 # (no public DNS addresses found)
@@ -113,7 +106,7 @@
 20.118.138.129
 
 # Microsoft — appcenter.ms
-150.171.110.151
+150.171.110.212
 
 # Microsoft — applicationinsights.io
 # (no public DNS addresses found)
@@ -141,23 +134,23 @@
 # (no public DNS addresses found)
 
 # Microsoft — aurora-customization-usw2.lithium.com
-52.84.158.113
-52.84.158.123
-52.84.158.18
-52.84.158.19
+18.64.183.111
+18.64.183.116
+18.64.183.42
+18.64.183.5
 
 # Microsoft — auth.microsoft.com
 # (no public DNS addresses found)
 
 # Microsoft — autologon.microsoftazuread-sso.com
-20.190.151.132
-20.190.151.133
-20.190.151.134
-20.190.151.6
-20.190.151.67
-20.190.151.7
-20.190.151.70
-20.190.151.8
+20.190.135.16
+20.190.135.4
+20.190.135.6
+40.126.28.14
+40.126.28.18
+40.126.28.19
+40.126.28.21
+40.126.28.23
 
 # Microsoft — azcrmc-test.cn
 # (no public DNS addresses found)
@@ -361,26 +354,13 @@
 20.76.201.171
 
 # Microsoft — azuremigrate.download.prss.microsoft.com
-23.11.232.115
-23.11.232.13
-23.11.232.14
-23.11.232.165
-23.11.232.17
-23.11.232.180
-23.11.232.4
-23.11.232.45
-23.11.232.52
+23.210.73.238
+23.210.73.44
+23.210.92.230
 
 # Microsoft — azuremigratetest.download.prss.microsoft.com
-23.11.232.106
-23.11.232.115
-23.11.232.14
-23.11.232.165
-23.11.232.17
-23.11.232.18
-23.11.232.180
-23.11.232.4
-23.11.232.45
+23.57.90.68
+23.57.90.76
 
 # Microsoft — azuremresolver.cn
 # (no public DNS addresses found)
@@ -423,18 +403,10 @@
 # (no public DNS addresses found)
 
 # Microsoft — azurestackhub.download.prss.microsoft.com
-23.11.232.10
-23.11.232.106
-23.11.232.11
-23.11.232.14
-23.11.232.17
-23.11.232.170
-23.11.232.181
-23.11.232.19
+140.248.146.172
 
 # Microsoft — azurestackhubuat.download.prss.microsoft.com
-23.214.95.217
-23.214.95.220
+140.248.146.172
 
 # Microsoft — azurestackvalidation.com
 20.119.16.23
@@ -446,7 +418,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — b.c2r.ts.cdn.office.net
-151.101.22.172
+23.44.201.138
+23.44.201.151
 
 # Microsoft — b2clogin.cn
 # (no public DNS addresses found)
@@ -466,16 +439,16 @@
 67.199.248.13
 
 # Microsoft — bethesda.net
-143.204.1.111
-143.204.1.122
-143.204.1.66
-143.204.1.81
+3.168.51.112
+3.168.51.12
+3.168.51.44
+3.168.51.58
 
 # Microsoft — bethesdagamestudios.com
-52.85.129.10
-52.85.129.104
-52.85.129.20
-52.85.129.91
+13.226.53.70
+13.226.53.74
+13.226.53.81
+13.226.53.99
 
 # Microsoft — bethsoft.com
 52.2.16.236
@@ -650,20 +623,19 @@
 # (no public DNS addresses found)
 
 # Microsoft — callersbane.com
-150.171.110.153
+150.171.110.210
 
 # Microsoft — cbdstest.download.prss.microsoft.com
-23.11.232.106
-23.11.232.13
-23.11.232.17
-23.11.232.4
-23.11.232.45
+23.200.0.13
+23.200.0.6
+23.49.251.236
+23.49.251.249
 
 # Microsoft — ccs.login.microsoftonline.com
-52.96.164.114
-52.96.164.210
-52.96.164.66
-52.96.166.82
+52.96.157.162
+52.96.164.146
+52.96.191.194
+52.98.187.210
 
 # Microsoft — cegid-cloud.cn
 # (no public DNS addresses found)
@@ -711,22 +683,23 @@
 # (no public DNS addresses found)
 
 # Microsoft — codethemicrobit.com
-150.171.110.152
+150.171.110.210
 
 # Microsoft — collaborate.download.prss.microsoft.com
-151.101.22.172
+23.200.0.142
+23.200.0.154
 
 # Microsoft — collaborateppe.download.prss.microsoft.com
 # (no public DNS addresses found)
 
 # Microsoft — companymanager.microsoftonline.com
-20.190.154.140
-20.190.154.141
-40.126.26.130
-40.126.26.131
-40.126.26.17
-40.126.26.18
-40.126.26.19
+20.190.135.11
+20.190.156.64
+20.190.156.65
+20.190.156.66
+20.190.156.67
+20.190.156.68
+40.126.28.15
 
 # Microsoft — cortana.ai
 # (no public DNS addresses found)
@@ -767,20 +740,21 @@
 # (no public DNS addresses found)
 
 # Microsoft — ctldl.windowsupdate.com
-151.101.22.172
+23.54.78.25
+23.54.78.56
 
 # Microsoft — developer.microsoft.com
-2.18.200.120
+23.8.66.56
 
 # Microsoft — device.login.microsoftonline.com
-20.190.190.129
-20.190.190.130
-20.190.190.132
-20.190.190.193
-20.190.190.195
-20.190.190.196
-40.126.62.129
-40.126.62.132
+20.190.157.1
+20.190.157.11
+20.190.157.12
+20.190.157.2
+20.190.157.4
+40.126.29.14
+40.126.29.6
+40.126.29.9
 
 # Microsoft — devopsassessment.net
 104.45.231.79
@@ -814,20 +788,18 @@
 20.76.201.171
 
 # Microsoft — download.microsoft.com
-184.28.149.199
+204.79.197.219
 
 # Microsoft — dreamspark.download.prss.microsoft.com
-23.11.232.115
-23.11.232.14
-23.11.232.180
-23.11.232.45
-23.11.232.52
+23.200.0.16
+23.200.0.21
+23.200.0.29
+23.200.0.36
+23.200.0.43
+23.200.0.6
 
 # Microsoft — dreamsparkuat.download.prss.microsoft.com
-23.11.232.106
-23.11.232.118
-23.11.232.165
-23.11.232.52
+140.248.146.172
 
 # Microsoft — dwh5.com
 # (no public DNS addresses found)
@@ -863,13 +835,13 @@
 42.159.132.179
 
 # Microsoft — enterpriseregistration.windows.net
-20.190.154.140
-20.190.154.141
-40.126.26.130
-40.126.26.131
-40.126.26.17
-40.126.26.18
-40.126.26.19
+20.190.135.11
+20.190.156.64
+20.190.156.65
+20.190.156.66
+20.190.156.67
+20.190.156.68
+40.126.28.15
 
 # Microsoft — evoke-windowsservices-tas.msedge
 # (no public DNS addresses found)
@@ -881,7 +853,7 @@
 204.79.197.200
 
 # Microsoft — f.c2r.ts.cdn.office.net
-151.101.22.172
+140.248.146.172
 
 # Microsoft — fabric.io
 216.239.32.29
@@ -901,7 +873,7 @@
 52.164.206.56
 
 # Microsoft — fluidpreview.com
-150.171.110.149
+150.171.110.211
 
 # Microsoft — footprintdns.com
 # (no public DNS addresses found)
@@ -987,14 +959,12 @@
 20.76.201.171
 
 # Microsoft — graph.microsoft.com
-20.190.154.110
-20.190.154.160
-20.190.154.161
-20.190.154.24
-40.126.26.160
-40.126.26.161
-40.126.26.32
-40.126.5.45
+20.190.135.42
+20.190.135.43
+20.190.135.44
+20.190.135.45
+20.190.135.46
+20.190.135.47
 
 # Microsoft — graphengine.io
 20.112.250.133
@@ -1004,19 +974,19 @@
 20.76.201.171
 
 # Microsoft — groupme.com
-143.204.1.43
-143.204.1.74
-143.204.1.79
-143.204.1.87
+52.85.40.33
+52.85.40.69
+52.85.40.91
+52.85.40.98
 
 # Microsoft — hdinsightservices.cn
 # (no public DNS addresses found)
 
 # Microsoft — helpshift.com
-3.163.24.106
-3.163.24.13
-3.163.24.58
-3.163.24.88
+18.160.249.15
+18.160.249.47
+18.160.249.48
+18.160.249.67
 
 # Microsoft — here.com
 13.248.132.24
@@ -1100,18 +1070,13 @@
 20.76.201.171
 
 # Microsoft — img-prod-cms-rt-microsoft-com.akamaized.net
-23.53.122.145
-23.53.122.150
+23.33.22.155
+23.33.22.156
 
 # Microsoft — img-s-msn-com.akamaized.net
-23.53.122.134
-23.53.122.138
-23.53.122.139
-23.53.122.141
-23.53.122.143
-23.53.122.144
-23.53.122.146
-23.53.122.153
+23.33.22.133
+23.33.22.140
+23.33.22.146
 
 # Microsoft — ingads.com
 20.112.250.133
@@ -1138,24 +1103,17 @@
 20.76.201.171
 
 # Microsoft — intunewiki.com
-150.171.110.149
+150.171.110.209
 
 # Microsoft — iotinactionevents.com
 52.246.248.88
 
 # Microsoft — itacademy.download.prss.microsoft.com
-23.11.232.115
-23.11.232.14
-23.11.232.180
-23.11.232.45
-23.11.232.52
+140.248.146.172
 
 # Microsoft — itacademyuat.download.prss.microsoft.com
-23.11.232.10
-23.11.232.165
-23.11.232.27
-23.11.232.42
-23.11.232.52
+23.33.85.210
+23.33.85.211
 
 # Microsoft — joinms.com
 13.223.25.84
@@ -1188,11 +1146,11 @@
 20.76.201.171
 
 # Microsoft — lex.download.prss.microsoft.com
-23.212.62.85
-23.212.62.93
+140.248.146.172
 
 # Microsoft — lexuat.download.prss.microsoft.com
-151.101.22.172
+23.200.0.142
+23.200.0.154
 
 # Microsoft — live.cn
 204.79.197.212
@@ -1217,7 +1175,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — livetileedge.dsx.mp.microsoft.com.edgekey.net
-184.28.150.23
+23.194.175.135
 
 # Microsoft — livingyourambition.com
 # (no public DNS addresses found)
@@ -1226,64 +1184,64 @@
 216.150.1.1
 
 # Microsoft — login-us.microsoftonline.com
-20.190.190.129
-20.190.190.130
-20.190.190.131
-20.190.190.132
-20.190.190.194
-20.190.190.195
-40.126.62.130
-40.126.62.131
+20.190.135.16
+20.190.135.18
+20.190.135.19
+20.190.135.3
+20.190.135.6
+40.126.28.11
+40.126.28.12
+40.126.7.35
 
 # Microsoft — login.microsoft.com
-20.190.190.129
-20.190.190.130
-20.190.190.132
-20.190.190.193
-20.190.190.195
-20.190.190.196
-40.126.62.129
-40.126.62.131
+20.190.157.0
+20.190.157.3
+20.190.157.9
+40.126.29.10
+40.126.29.14
+40.126.29.5
+40.126.29.6
+40.126.29.9
 
 # Microsoft — login.microsoftonline.com
-20.190.151.132
-20.190.151.133
-20.190.151.134
-20.190.151.6
-20.190.151.67
-20.190.151.69
-20.190.151.7
-20.190.151.8
+20.190.157.1
+20.190.157.13
+20.190.157.15
+20.190.157.4
+40.126.29.12
+40.126.29.13
+40.126.29.15
+40.126.29.6
 
 # Microsoft — login.windows.net
-20.190.151.133
-20.190.151.134
-20.190.151.6
-20.190.151.67
-20.190.151.68
-20.190.151.7
-20.190.151.70
-20.190.151.9
+20.190.157.0
+20.190.157.12
+20.190.157.13
+20.190.157.2
+40.126.29.10
+40.126.29.11
+40.126.29.14
+40.126.29.7
 
 # Microsoft — logincert.microsoftonline.com
-20.190.151.132
-20.190.151.133
-20.190.151.134
-20.190.151.6
-20.190.151.67
-20.190.151.69
-20.190.151.7
-20.190.151.8
+20.190.157.0
+20.190.157.11
+20.190.157.15
+20.190.157.2
+40.126.29.11
+40.126.29.12
+40.126.29.14
+40.126.29.5
 
 # Microsoft — loginex.microsoftonline.com
-20.190.190.129
-20.190.190.130
-20.190.190.132
-20.190.190.193
-20.190.190.195
-20.190.190.196
-40.126.62.129
-40.126.62.132
+20.190.157.1
+20.190.157.13
+20.190.157.14
+20.190.157.2
+20.190.157.3
+20.190.157.9
+40.126.29.10
+40.126.29.11
 
 # Microsoft — lync.cn
 42.159.34.45
@@ -1335,7 +1293,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — mbs.download.prss.microsoft.com
-151.101.22.172
+23.200.0.142
+23.200.0.154
 
 # Microsoft — mcchcdn.com
 # (no public DNS addresses found)
@@ -1365,10 +1324,10 @@
 # (no public DNS addresses found)
 
 # Microsoft — microbit.org
-143.204.1.2
-143.204.1.33
-143.204.1.44
-143.204.1.61
+52.85.40.129
+52.85.40.23
+52.85.40.33
+52.85.40.70
 
 # Microsoft — microsoft-falcon.io
 # (no public DNS addresses found)
@@ -1451,7 +1410,7 @@
 20.76.201.171
 
 # Microsoft — microsoft.com
-150.171.110.148
+150.171.110.211
 
 # Microsoft — microsoft.com.nsatc.net
 # (no public DNS addresses found)
@@ -2006,7 +1965,7 @@
 119.3.255.99
 
 # Microsoft — minecraft.net
-150.171.110.152
+150.171.110.210
 
 # Microsoft — minecraftshop.com
 23.227.38.65
@@ -2025,7 +1984,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — mojang.com
-150.171.110.153
+150.171.109.178
 
 # Microsoft — momentumms.com
 20.112.250.133
@@ -2044,20 +2003,15 @@
 13.93.141.10
 
 # Microsoft — mpnbenefits.download.prss.microsoft.com
-23.11.232.106
-23.11.232.13
-23.11.232.14
-23.11.232.165
-23.11.232.4
+140.248.146.172
 
 # Microsoft — mpnbenefitsrtl.download.prss.microsoft.com
-23.11.232.106
-23.11.232.17
-23.11.232.4
+23.200.0.142
+23.200.0.154
 
 # Microsoft — mpnbenefitsrtluat.download.prss.microsoft.com
-23.212.62.85
-23.212.62.93
+23.200.0.142
+23.200.0.154
 
 # Microsoft — mpnevolution.com
 20.112.250.133
@@ -2113,7 +2067,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — msdprod-ad.download.prss.microsoft.com
-151.101.22.172
+140.248.146.172
 
 # Microsoft — msecnd.net
 # (no public DNS addresses found)
@@ -2263,7 +2217,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — msproduct.download.prss.microsoft.com
-151.101.22.172
+140.248.146.172
 
 # Microsoft — msra.cn
 40.125.203.57
@@ -2305,8 +2259,8 @@
 156.250.24.208
 
 # Microsoft — mwf-service.akamaized.net
-23.53.122.145
-23.53.122.152
+23.33.22.144
+23.33.22.152
 
 # Microsoft — myhomemsn.com
 20.112.250.133
@@ -2323,7 +2277,8 @@
 20.76.201.171
 
 # Microsoft — myvs.download.prss.microsoft.com
-151.101.22.172
+23.200.0.142
+23.200.0.154
 
 # Microsoft — nextechafrica.net
 20.112.250.133
@@ -2365,16 +2320,12 @@
 # (no public DNS addresses found)
 
 # Microsoft — oemsoc.download.prss.microsoft.com
-23.11.232.106
-23.11.232.17
-23.11.232.4
+23.200.3.81
+23.200.3.84
 
 # Microsoft — oemsocuat.download.prss.microsoft.com
-23.11.232.106
-23.11.232.13
-23.11.232.14
-23.11.232.165
-23.11.232.4
+23.200.0.142
+23.200.0.154
 
 # Microsoft — office.com
 13.107.6.156
@@ -2407,26 +2358,21 @@
 52.108.9.12
 
 # Microsoft — officecdn-microsoft-com.akamaized.net
-23.219.78.73
-23.219.78.76
+23.54.78.20
+23.54.78.56
 
 # Microsoft — officecdn.microsoft.com
-23.11.232.164
-23.11.232.59
+140.248.146.172
 
 # Microsoft — officedev.cn
 47.77.197.181
 
 # Microsoft — officemkt.download.prss.microsoft.com
-23.11.232.106
-23.11.232.13
-23.11.232.14
-23.11.232.165
-23.11.232.4
+23.200.0.142
+23.200.0.154
 
 # Microsoft — officemktuat.download.prss.microsoft.com
-23.212.62.85
-23.212.62.93
+140.248.146.172
 
 # Microsoft — officeplus.cn
 159.27.20.1
@@ -2462,7 +2408,7 @@
 20.76.201.171
 
 # Microsoft — onedrive.com
-52.182.212.209
+20.241.67.65
 
 # Microsoft — onedrive.eu
 20.112.250.133
@@ -2486,7 +2432,7 @@
 20.76.201.171
 
 # Microsoft — onenote.com
-2.18.200.54
+23.61.92.56
 
 # Microsoft — onenote.net
 20.112.250.133
@@ -2528,7 +2474,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — osrelease.download.prss.microsoft.com
-151.101.22.172
+140.248.146.172
 
 # Microsoft — outingsapp.com
 104.210.152.76
@@ -2548,10 +2494,10 @@
 52.96.91.34
 
 # Microsoft — outlook.office365.com
-52.96.113.130
-52.96.113.226
-52.96.165.18
-52.96.91.34
+40.105.112.114
+52.96.191.226
+52.96.222.210
+52.98.187.210
 
 # Microsoft — outlookgroups.ms
 # (no public DNS addresses found)
@@ -2567,13 +2513,13 @@
 52.164.206.56
 
 # Microsoft — passwordreset.microsoftonline.com
-20.190.154.140
-20.190.154.141
-40.126.26.130
-40.126.26.131
-40.126.26.17
-40.126.26.18
-40.126.26.19
+20.190.135.11
+20.190.156.64
+20.190.156.65
+20.190.156.66
+20.190.156.67
+20.190.156.68
+40.126.28.15
 
 # Microsoft — pbiwebcontent.cn
 # (no public DNS addresses found)
@@ -2628,7 +2574,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — powerbi.com
-150.171.115.2
+150.171.114.35
 
 # Microsoft — powershellgallery.com
 20.112.250.133
@@ -2638,8 +2584,8 @@
 20.76.201.171
 
 # Microsoft — prod-video-cms-rt-microsoft-com.akamaized.net
-23.53.122.136
-23.53.122.151
+23.33.22.137
+23.33.22.156
 
 # Microsoft — projectmurphy.net
 20.112.250.133
@@ -2665,7 +2611,7 @@
 20.118.138.147
 
 # Microsoft — pxt.io
-150.171.110.151
+150.171.110.210
 
 # Microsoft — reactorms.com.cn
 20.112.250.133
@@ -2689,7 +2635,7 @@
 20.76.201.171
 
 # Microsoft — rsm.download.prss.microsoft.com
-151.101.22.172
+140.248.146.172
 
 # Microsoft — s-microsoft.com
 # (no public DNS addresses found)
@@ -2707,14 +2653,14 @@
 # (no public DNS addresses found)
 
 # Microsoft — sclive.net
-104.18.37.3
-104.18.40.106
-104.18.43.190
-104.18.45.53
-104.18.46.143
+104.18.37.249
+104.18.47.144
+172.64.144.72
+172.64.153.98
+172.64.154.109
 
 # Microsoft — sdx.microsoft.com
-23.6.254.58
+2.22.163.67
 
 # Microsoft — serverlesslibrary.net
 13.75.89.224
@@ -2740,7 +2686,7 @@
 65.55.93.60
 
 # Microsoft — shell.cdn.office.net
-184.29.187.84
+23.213.123.84
 
 # Microsoft — signalr.net
 20.112.250.133
@@ -2777,11 +2723,11 @@
 20.76.201.171
 
 # Microsoft — software.download.prss.microsoft.com
-151.101.22.172
+140.248.146.172
 
 # Microsoft — spoprod-a.akamaihd.net
-23.53.122.136
-23.53.122.148
+23.33.22.142
+23.33.22.150
 
 # Microsoft — sprinklesapp.com
 40.118.255.59
@@ -2807,33 +2753,36 @@
 # (no public DNS addresses found)
 
 # Microsoft — statics-marketingsites-eas-ms-com.akamaized.net
-23.53.122.135
-23.53.122.141
+23.33.22.146
+23.33.22.155
 
 # Microsoft — statics-marketingsites-eus-ms-com.akamaized.net
-23.53.122.149
-23.53.122.154
+23.33.22.138
+23.33.22.149
 
 # Microsoft — statics-marketingsites-neu-ms-com.akamaized.net
-23.53.122.135
-23.53.122.137
+23.33.22.139
+23.33.22.141
 
 # Microsoft — statics-marketingsites-wcus-ms-com.akamaized.net
-23.53.122.134
-23.53.122.141
+23.33.22.134
+23.33.22.137
 
 # Microsoft — statics.teams.cdn.office.net
-23.212.62.78
-23.212.62.92
+23.33.85.12
+23.33.85.29
+23.33.85.52
 
 # Microsoft — storecorefulfillment.download.prss.microsoft.com
-151.101.22.172
+23.58.127.114
+23.58.127.82
+23.58.127.96
 
 # Microsoft — storeedge.microsoft.com
-184.28.148.237
+23.194.106.33
 
 # Microsoft — storeedgefd.dsx.mp.microsoft.com
-184.28.150.23
+23.194.175.135
 
 # Microsoft — successwithteams.com
 20.112.250.133
@@ -2853,19 +2802,21 @@
 # (no public DNS addresses found)
 
 # Microsoft — surface.downloads.prss.microsoft.com
-151.101.22.172
+2.21.9.20
+2.21.9.5
+23.54.76.13
 
 # Microsoft — svc.ms
 # (no public DNS addresses found)
 
 # Microsoft — sway-cdn.com
-104.103.183.121
+23.60.141.47
 
 # Microsoft — sway-extensions.com
-104.103.183.121
+23.60.141.47
 
 # Microsoft — sway.com
-52.109.24.154
+52.109.136.121
 
 # Microsoft — syncshop.cn
 # (no public DNS addresses found)
@@ -2881,8 +2832,8 @@
 # (no public DNS addresses found)
 
 # Microsoft — teams.microsoft.com
-52.123.130.14
-52.123.131.14
+52.123.128.14
+52.123.129.14
 
 # Microsoft — techhub.ms
 40.83.145.50
@@ -2924,7 +2875,7 @@
 # (no public DNS addresses found)
 
 # Microsoft — userpxt.io
-150.171.110.145
+150.171.110.210
 
 # Microsoft — uservoice.com
 198.202.211.1
@@ -2994,19 +2945,14 @@
 20.76.201.171
 
 # Microsoft — vlportal.download.prss.microsoft.com
-23.214.95.217
-23.214.95.220
+23.33.85.2
+23.33.85.28
+23.33.85.46
 
 # Microsoft — volic.download.prss.microsoft.com
-23.11.232.106
-23.11.232.13
-23.11.232.14
-23.11.232.165
-23.11.232.17
-23.11.232.18
-23.11.232.180
-23.11.232.4
-23.11.232.52
+23.58.127.114
+23.58.127.82
+23.58.127.96
 
 # Microsoft — vsallin.net
 157.56.49.253
@@ -3024,19 +2970,15 @@
 # (no public DNS addresses found)
 
 # Microsoft — vscode.dev
-150.171.109.152
+150.171.110.211
 
 # Microsoft — vsmarketplacebadge.apphb.com
 184.72.232.223
 
 # Microsoft — vz.download.prss.microsoft.com
-23.11.232.106
-23.11.232.14
-23.11.232.165
-23.11.232.17
-23.11.232.176
-23.11.232.18
-23.11.232.4
+23.58.127.114
+23.58.127.82
+23.58.127.96
 
 # Microsoft — wbd.ms
 130.213.78.120
@@ -3049,15 +2991,8 @@
 20.76.201.171
 
 # Microsoft — windbg.download.prss.microsoft.com
-23.11.232.14
-23.11.232.165
-23.11.232.170
-23.11.232.176
-23.11.232.18
-23.11.232.180
-23.11.232.4
-23.11.232.45
-23.11.232.52
+23.200.0.13
+23.200.0.6
 
 # Microsoft — windows-int.net
 # (no public DNS addresses found)
