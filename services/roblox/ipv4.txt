@@ -14,14 +14,14 @@
 3.168.32.212
 
 # Roblox — devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
-3.5.107.201
-3.5.107.69
-3.5.132.66
-3.5.88.154
-3.5.88.59
-3.5.91.31
-3.5.93.57
-52.219.233.154
+3.5.101.27
+3.5.106.122
+3.5.106.55
+3.5.106.70
+3.5.128.101
+3.5.128.207
+3.5.128.80
+52.219.178.50
 
 # Roblox — doy2mn9upadnk.cloudfront.net
 99.86.78.207
@@ -30,20 +30,20 @@
 99.86.78.86
 
 # Roblox — roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
-3.5.106.55
-3.5.130.238
-3.5.131.240
+3.5.102.199
+3.5.103.145
+3.5.104.154
+3.5.104.41
 3.5.132.186
-3.5.89.103
-3.5.89.96
-3.5.91.81
-52.219.109.146
+3.5.88.97
+3.5.92.65
+52.219.178.2
 
 # Roblox — roblox-poc.global.ssl.fastly.net
-140.248.145.194
+151.101.161.194
 
 # Roblox — roblox.com
-128.116.102.3
+128.116.30.3
 
 # Roblox — robloxcorp.s.llnwi.net
 # (no public DNS addresses found)

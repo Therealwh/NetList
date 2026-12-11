@@ -2,24 +2,24 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # BBC — aod-dash-uk-live.akamaized.net
-23.64.114.198
-23.64.114.204
+23.205.110.212
+23.205.110.214
 
 # BBC — aod-hls-uk-live.akamaized.net
-23.64.114.202
-23.64.114.208
+23.211.176.159
+23.211.176.160
 
 # BBC — aod-pod-uk-live.akamaized.net
-23.64.114.202
-23.64.114.203
+23.211.176.153
+23.211.176.183
 
 # BBC — as-dash-uk-live.akamaized.net
-23.64.114.210
-23.64.114.220
+23.205.110.210
+23.205.110.217
 
 # BBC — as-hls-uk-live.akamaized.net
-23.64.114.201
-23.64.114.206
+23.211.176.155
+23.211.176.183
 
 # BBC — bbc.co
 165.160.13.20
@@ -69,8 +69,9 @@
 # (no public DNS addresses found)
 
 # BBC — bbcpersian.com
-23.212.250.134
-23.212.250.139
+23.38.111.144
+23.38.111.163
+23.38.111.168
 
 # BBC — bbcverticals.com
 # (no public DNS addresses found)
@@ -79,49 +80,49 @@
 # (no public DNS addresses found)
 
 # BBC — ve-dash-uk-live.akamaized.net
-23.66.127.12
-23.66.127.39
+2.21.9.108
+2.21.9.119
 
 # BBC — ve-uhd-push-uk-live.akamaized.net
-23.66.127.15
-23.66.127.43
+23.220.162.208
+23.220.162.209
 
 # BBC — vod-dash-uk-live.akamaized.net
 23.47.72.182
 23.47.72.206
 
 # BBC — vod-dash-ww-live.akamaized.net
-23.47.72.149
-23.47.72.151
+23.196.4.130
+23.196.4.131
 
 # BBC — vod-hls-uk-live.akamaized.net
-23.47.72.155
-23.47.72.168
+23.196.4.146
+23.196.4.153
 
 # BBC — vod-sub-uk-live.akamaized.net
-23.210.244.10
-23.210.244.28
+23.220.97.185
+23.220.97.199
 
 # BBC — vod-thumb-uk-live.akamaized.net
-23.210.244.26
-23.210.244.27
+23.220.97.187
+23.220.97.191
 
 # BBC — vod-thumb-ww-live.akamaized.net
-23.47.72.169
-23.47.72.188
+23.196.4.133
+23.196.4.136
 
 # BBC — vs-cmaf-push-uk-live.akamaized.net
-23.66.127.50
-23.66.127.7
+2.21.9.102
+2.21.9.111
 
 # BBC — vs-cmaf-pushb-ww-live.akamaized.net
 23.200.156.137
 23.200.156.141
 
 # BBC — vs-hls-push-uk-live.akamaized.net
-23.66.127.23
-23.66.127.49
+2.21.9.109
+2.21.9.119
 
 # BBC — vs-hls-pushb-uk-live.akamaized.net
-23.66.127.10
-23.66.127.13
+23.220.162.205
+23.220.162.213

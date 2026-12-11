@@ -9,7 +9,7 @@
 185.20.209.52/32
 
 # Zoho — zoho.in
-169.148.148.97/32
+103.103.196.97/32
 
 # Zoho — zohocdn.com
 # (no public DNS addresses found)
@@ -24,14 +24,14 @@
 136.143.191.215/32
 
 # Zoho — zohoschools.com
-169.148.148.139/32
+103.103.196.139/32
 
 # Zoho — zohostatic.com
 204.141.42.123/32
 
 # Zoho — zohostatic.in
+103.103.196.98/32
 103.89.74.86/32
-169.148.148.98/32
 
 # Zoho — zohouniversity.com
 136.143.189.12/32

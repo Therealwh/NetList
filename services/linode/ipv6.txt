@@ -2,5 +2,5 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Linode — linode.com
-2600:1407:e800:5d::215:9ef
-2600:1407:e800:5d::215:9f0
+2600:1418:a000:15::1726:6db5
+2600:1418:a000:15::1726:6dbf

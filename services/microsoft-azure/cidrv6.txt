@@ -3,5 +3,5 @@
 # (no public DNS addresses found)
 
 # Microsoft Azure — azure.microsoft.com
-2600:1407:e800:689::439b/128
-2600:1407:e800:68b::439b/128
+2600:1407:e800:781::439b/128
+2600:1407:e800:783::439b/128

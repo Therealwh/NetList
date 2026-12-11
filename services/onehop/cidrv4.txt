@@ -6,7 +6,7 @@
 167.253.156.21/32
 
 # OneHop — api.onehop.ai
-179.253.241.184/32
+31.97.65.83/32
 
 # OneHop — api.test.onehop.ai
 # (no public DNS addresses found)

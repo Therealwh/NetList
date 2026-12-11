@@ -1,4 +1,4 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Linode — linode.com
-184.30.42.13/32
-184.30.42.28/32
+23.220.161.69/32
+23.220.161.71/32

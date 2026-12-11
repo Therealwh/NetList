@@ -6,14 +6,14 @@
 # (no public DNS addresses found)
 
 # Binance — binance.com
-18.176.109.13/32
-3.114.146.17/32
-54.250.42.15/32
+13.197.15.248/32
+13.231.8.112/32
+35.76.128.126/32
 
 # Binance — binance.me
-18.176.109.13/32
-3.114.146.17/32
-54.250.42.15/32
+13.197.15.248/32
+13.231.8.112/32
+35.76.128.126/32
 
 # Binance — binancecnt.com
 # (no public DNS addresses found)
@@ -28,7 +28,7 @@
 # (no public DNS addresses found)
 
 # Binance — bnbzh.ac
-47.243.74.33/32
+54.215.31.113/32
 
 # Binance — bntrace.com
 # (no public DNS addresses found)

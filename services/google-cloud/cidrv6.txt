@@ -1,6 +1,12 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Google Cloud — cloud.google.com
-2607:f8b0:4009:816::200e/128
+2607:f8b0:4001:c6c::64/128
+2607:f8b0:4001:c6c::65/128
+2607:f8b0:4001:c6c::71/128
+2607:f8b0:4001:c6c::8b/128
 
 # Google Cloud — googlecloud.com
-2607:f8b0:4009:811::200e/128
+2607:f8b0:4001:c0e::64/128
+2607:f8b0:4001:c0e::65/128
+2607:f8b0:4001:c0e::71/128
+2607:f8b0:4001:c0e::8b/128

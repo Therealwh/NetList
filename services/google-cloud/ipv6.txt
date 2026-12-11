@@ -2,7 +2,13 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Google Cloud — cloud.google.com
-2607:f8b0:4009:816::200e
+2607:f8b0:4001:c6c::64
+2607:f8b0:4001:c6c::65
+2607:f8b0:4001:c6c::71
+2607:f8b0:4001:c6c::8b
 
 # Google Cloud — googlecloud.com
-2607:f8b0:4009:811::200e
+2607:f8b0:4001:c0e::64
+2607:f8b0:4001:c0e::65
+2607:f8b0:4001:c0e::71
+2607:f8b0:4001:c0e::8b
