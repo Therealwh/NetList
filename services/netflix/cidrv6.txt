@@ -8,8 +8,8 @@
 2600:1407:e800:791::33c4/128
 
 # Netflix — fast.com
-2600:1407:e800:c80::24fe/128
-2600:1407:e800:c82::24fe/128
+2600:141b:e800:984::24fe/128
+2600:141b:e800:988::24fe/128
 
 # Netflix — flxvpn.net
 # (no public DNS addresses found)

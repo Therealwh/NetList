@@ -2,62 +2,63 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # EA — anthemgame.com
-23.64.5.235
+184.24.65.133
 
 # EA — anthemthegame.com
-23.62.65.112
+184.24.65.133
 
 # EA — apexlegends.com
-23.64.138.56
+184.24.66.169
 
 # EA — awayoutgame.com
-23.64.5.235
+184.24.65.133
 
 # EA — battlefield.com
-23.62.95.80
+184.25.47.113
 
 # EA — battlefield1943.com
-23.64.5.237
+184.25.47.113
 
 # EA — battlefield3.com
 54.86.134.235
 
 # EA — battlefield4.com
-23.64.5.235
+184.24.65.133
 
 # EA — battlefield5.com
-23.64.5.237
+184.25.47.113
 
 # EA — battlefieldbadcompany2.com
-23.62.95.80
+184.25.47.113
 
 # EA — battlefieldheroes.com
 # (no public DNS addresses found)
 
 # EA — battlefieldv.com
-23.64.5.237
+184.25.47.113
 
 # EA — battlefront2.com
-23.64.5.235
+184.24.65.133
 
 # EA — battlefrontii.com
-23.64.5.235
+184.24.65.133
 
 # EA — battlelog.com
-13.249.141.56
-13.249.141.62
-13.249.141.74
-13.249.141.83
+3.162.112.118
+3.162.112.5
+3.162.112.62
+3.162.112.76
 
 # EA — bejeweledstars.com
-23.204.181.29
+184.25.142.169
 
 # EA — bejewled-stars.com
-23.204.181.29
+23.194.146.114
 
 # EA — bioware.com
-23.220.161.15
-23.220.161.7
+23.15.3.70
+23.15.3.81
+23.15.3.86
 
 # EA — biowarestore.com
 23.227.38.65
@@ -82,26 +83,26 @@
 54.86.134.235
 
 # EA — cloudsync-prod.s3.amazonaws.com
-16.15.165.253
-16.15.167.68
-16.15.212.25
-16.15.213.135
-16.15.230.160
-16.15.236.127
-16.15.239.14
-16.15.255.11
+16.15.162.146
+16.15.207.209
+16.15.207.241
+16.15.245.111
+16.15.252.194
+52.216.204.6
+52.216.60.178
+52.217.115.130
 
 # EA — cncrivals.com
-23.62.95.80
+184.25.47.113
 
 # EA — commandandconquer.com
-23.204.181.29
+23.194.146.114
 
 # EA — conquerwithcharacter.com
-23.64.5.235
+184.24.65.133
 
 # EA — crysis.jp
-23.64.5.235
+184.24.65.133
 
 # EA — daoc.net
 # (no public DNS addresses found)
@@ -114,13 +115,13 @@
 # (no public DNS addresses found)
 
 # EA — dawngate.com
-23.62.65.112
+184.24.65.133
 
 # EA — dawngatechronicles.com
-23.64.5.235
+184.24.65.133
 
 # EA — deadspacegame.com
-23.64.138.56
+184.24.66.169
 
 # EA — dice.se
 198.185.159.144
@@ -129,16 +130,16 @@
 198.49.23.145
 
 # EA — dicela.com
-23.64.138.56
+184.24.66.169
 
 # EA — dicela.net
-23.64.138.56
+184.24.66.169
 
 # EA — dragonage.com
-23.64.5.235
+184.24.65.133
 
 # EA — dragonagekeep.com
-184.29.30.190
+184.24.64.197
 
 # EA — dragonagemovie.com
 54.86.194.166
@@ -156,41 +157,45 @@
 94.198.82.4
 
 # EA — ea.com
-184.29.30.190
+23.192.52.164
 
 # EA — ea.tt.omtrdc.net
-66.117.20.101
-66.117.20.131
-66.117.20.168
-66.117.20.178
-66.117.20.212
-66.117.20.252
+63.140.38.116
+63.140.38.38
+63.140.38.59
+63.140.38.61
+63.140.39.145
+63.140.39.146
+63.140.39.214
+63.140.39.25
+63.140.39.254
+63.140.39.87
 
 # EA — eaaccess.com
-23.64.4.25
+23.8.72.148
 
 # EA — eaasserts-a.akamaihd.net
 # (no public DNS addresses found)
 
 # EA — eaassets-a.akamaihd.net
-23.220.162.134
-23.220.162.149
+23.223.247.213
+23.223.247.223
 
 # EA — eablackbox.com
 54.86.134.235
 
 # EA — eacashcard.com
-23.64.5.235
+184.24.65.133
 
 # EA — eacodigos.com
 # (no public DNS addresses found)
 
 # EA — eafootballworld.com
-23.220.161.10
-23.220.161.7
+23.15.3.74
+23.15.3.88
 
 # EA — eakorea.co.kr
-23.64.5.237
+184.25.47.113
 
 # EA — eamirrorsedge.com
 54.86.134.235
@@ -199,24 +204,24 @@
 174.143.124.181
 
 # EA — eamythic.com
+3.209.178.102
 3.213.88.184
-34.199.76.45
 
 # EA — eamythic.net
+3.209.178.102
 3.213.88.184
-34.199.76.45
 
 # EA — eanordic.com
 194.169.225.56
 
 # EA — eaplay.com
-23.64.138.56
+184.24.66.169
 
 # EA — easports.com
-23.64.5.235
+184.24.65.133
 
 # EA — easports.jp
-23.64.5.235
+184.24.65.133
 
 # EA — easportsactive.com
 159.153.20.7
@@ -237,14 +242,14 @@
 159.153.20.9
 
 # EA — eastore.com
-23.220.161.18
-23.220.161.4
+23.15.3.78
+23.15.3.80
 
 # EA — electronicarts.com
-23.64.5.235
+184.24.65.133
 
 # EA — electronicarts.fr
-23.64.5.235
+184.24.65.133
 
 # EA — fifastreet.com
 159.153.20.8
@@ -253,58 +258,58 @@
 159.153.20.8
 
 # EA — frostbite.com
-23.64.5.237
+184.25.142.171
 
 # EA — futpromos.com
-23.64.5.235
+184.24.65.133
 
 # EA — futunited.com
 # (no public DNS addresses found)
 
 # EA — ghostgames.com
-23.62.95.80
+184.25.47.113
 
 # EA — heroesofdragonage.com
 # (no public DNS addresses found)
 
 # EA — hutpromos.com
-23.64.5.235
+184.24.65.133
 
 # EA — industrialtoys.com
 # (no public DNS addresses found)
 
 # EA — lordofultima.com
-23.64.5.235
+184.24.65.133
 
 # EA — maddenchampionship.com
-23.64.5.235
+184.24.65.133
 
 # EA — maddenrewards.com
-23.64.5.237
+184.25.47.113
 
 # EA — maddenseason.info
-23.64.5.235
+184.24.65.133
 
 # EA — maddenseason.net
-23.64.5.235
+184.24.65.133
 
 # EA — maddenseason.org
-23.62.65.112
+184.24.65.133
 
 # EA — masseffect.com
-23.64.5.235
+184.24.65.133
 
 # EA — masseffectarchives.com
-108.156.107.117
-108.156.107.129
-108.156.107.39
-108.156.107.81
+13.227.65.110
+13.227.65.45
+13.227.65.84
+13.227.65.97
 
 # EA — maxis.com
-23.64.5.235
+184.24.65.133
 
 # EA — mirrorsedge.com
-23.61.46.171
+184.25.142.171
 
 # EA — mirrorsedge.jp
 # (no public DNS addresses found)
@@ -319,25 +324,25 @@
 # (no public DNS addresses found)
 
 # EA — mysims.com
-23.64.5.235
+184.24.65.133
 
 # EA — mysimsracing.com
 206.225.87.26
 
 # EA — mythicentertainment.com
+3.209.178.102
 3.213.88.184
-34.199.76.45
 
 # EA — mythicentertainment.net
+3.209.178.102
 3.213.88.184
-34.199.76.45
 
 # EA — mythicgames.com
+3.209.178.102
 3.213.88.184
-34.199.76.45
 
 # EA — needforspeed.com
-23.64.5.237
+184.25.142.171
 
 # EA — needforspeedboost.com
 54.86.134.235
@@ -383,11 +388,11 @@
 3.33.152.147
 
 # EA — origin-a.akamaihd.net
-23.205.110.208
-23.205.110.210
+23.55.243.71
+23.55.243.85
 
 # EA — origin.com
-23.203.88.106
+184.25.33.85
 
 # EA — origin.tv
 54.86.134.235
@@ -396,7 +401,7 @@
 # (no public DNS addresses found)
 
 # EA — plantsvszombies2.com
-23.64.5.235
+184.24.65.133
 
 # EA — play4free.com
 23.207.202.26
@@ -405,40 +410,40 @@
 23.216.147.35
 
 # EA — playapex.com
-23.62.65.112
+184.24.65.133
 
 # EA — pogo.com
-23.204.181.29
+23.194.146.114
 
 # EA — pogobeta.com
-23.204.181.29
+184.25.142.169
 
 # EA — popcap.com
 23.198.168.41
 
 # EA — projectapex.com
-23.64.5.235
+184.24.65.133
 
 # EA — pvzgw2.com
 54.86.134.235
 
 # EA — pvzheroes.com
-23.204.181.29
+23.194.146.114
 
 # EA — seaofsolitude.com
 217.160.0.46
 
 # EA — simcity-buildit.com
-23.64.5.235
+184.24.65.133
 
 # EA — simcity.com
-23.64.5.237
+184.25.47.113
 
 # EA — skate2.com
-23.62.65.112
+184.24.65.133
 
 # EA — spearhead.kr
-23.64.5.235
+184.24.65.133
 
 # EA — speedhunters.com
 54.86.134.235
@@ -448,49 +453,49 @@
 52.0.190.220
 
 # EA — ssx3.com
-23.62.65.112
+184.24.65.133
 
 # EA — starwarsbattlefront.com
 34.110.155.89
 
 # EA — starwarsbattlefront2.com
-23.64.5.235
+184.24.65.133
 
 # EA — starwarsfallenorder.com
-23.64.5.237
+184.25.47.113
 
 # EA — starwarsjedifallenorder.com
-23.62.95.80
+184.25.47.113
 
 # EA — starwarstheoldrepublic.com
 159.153.92.41
 
 # EA — swjedifallenorder.com
-23.62.95.80
+184.25.47.113
 
 # EA — swjfo.com
-23.64.5.237
+184.25.47.113
 
 # EA — swtor.com
-18.172.122.109
-18.172.122.11
-18.172.122.66
-18.172.122.77
+3.170.19.118
+3.170.19.27
+3.170.19.33
+3.170.19.64
 
 # EA — swtor.net
-13.32.164.11
-13.32.164.48
-13.32.164.55
-13.32.164.67
+13.227.65.123
+13.227.65.127
+13.227.65.38
+13.227.65.77
 
 # EA — teamneedforspeed.com
 54.86.134.235
 
 # EA — thedreadwolfrises.com
-23.64.5.237
+184.25.47.113
 
 # EA — thesims.com
-23.64.5.237
+184.25.142.171
 
 # EA — thesims3.com
 13.216.15.216
@@ -498,16 +503,16 @@
 52.73.201.18
 
 # EA — thesims4.com
-23.62.65.112
+184.24.65.133
 
 # EA — thesimssocial.com
 54.86.134.235
 
 # EA — tiberiumalliances.com
-23.62.95.80
+184.25.47.113
 
 # EA — tiburon.com
-23.64.138.56
+184.24.66.169
 
 # EA — titanfall.com
 54.86.134.235
@@ -523,10 +528,10 @@
 54.144.183.199
 
 # EA — unravel2.com
-23.64.5.237
+184.25.47.113
 
 # EA — unraveltwo.com
-23.64.5.237
+184.25.47.113
 
 # EA — uo.com
 34.233.0.227
@@ -536,7 +541,7 @@
 # (no public DNS addresses found)
 
 # EA — visceralgames.com
-23.64.5.235
+184.24.65.133
 
 # EA — xdsummit.com
 192.124.249.5

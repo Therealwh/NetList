@@ -2,5 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Гисметео — gismeteo.ru
+31.172.76.54
+31.172.76.55
 31.172.76.57
 31.172.76.59
