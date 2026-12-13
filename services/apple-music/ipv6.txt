@@ -8,53 +8,53 @@
 2a04:4e42:95::774
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a10:f000::151
+2620:149:a10:f000::155
 2620:149:a10:f000::156
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a10:f000::136
 2620:149:a10:f000::144
+2620:149:a10:f000::145
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
+2620:149:a10:f000::151
 2620:149:a10:f000::153
-2620:149:a10:f000::156
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a10:f000::133
-2620:149:a10:f000::138
+2620:149:a10:f000::142
+2620:149:a10:f000::148
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1408:10::1703:d78
-2600:1408:10::1703:d98
+2600:1408:a:54::170f:306
+2600:1408:a:54::170f:30a
 
 # Apple Music — music.apple.com
-2600:1408:c400:1282::2a1
-2600:1408:c400:128c::2a1
-2600:1408:c400:128d::2a1
-2600:1408:c400:1293::2a1
-2600:1408:c400:1297::2a1
+2600:141b:f000:1682::2a1
+2600:141b:f000:168c::2a1
+2600:141b:f000:168e::2a1
+2600:141b:f000:1693::2a1
+2600:141b:f000:169b::2a1
 
 # Apple Music — musicstatus.music.apple.com
-2600:1408:c400:58::17d5:9e4c
 2600:1408:c400:58::17d5:9e4e
+2600:1408:c400:58::17d5:9e59
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a10:f000::142
-2620:149:a10:f000::143
+2620:149:a10:f000::131
+2620:149:a10:f000::135
 
 # Apple Music — play.music.apple.com
-2600:1408:a:53::170f:344
+2600:1408:a:53::170f:354
 2600:1408:a:53::170f:35a
 
 # Apple Music — speedysub.music.apple.com
 2a04:4e42:95::774
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a10:f000::141
-2620:149:a10:f000::145
+2620:149:a10:f000::135
+2620:149:a10:f000::139

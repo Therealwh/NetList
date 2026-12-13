@@ -9,14 +9,14 @@
 13.35.87.54/32
 
 # Steam — cdn-ali.content.steamchina.com
-103.158.16.140/32
-103.158.16.141/32
-103.158.16.142/32
-103.158.16.143/32
-103.158.16.144/32
-103.158.16.145/32
-103.158.16.146/32
-103.158.16.147/32
+61.241.15.152/32
+61.241.15.153/32
+61.241.15.154/32
+61.241.15.155/32
+61.241.15.156/32
+61.241.15.157/32
+61.241.15.158/32
+61.241.15.159/32
 
 # Steam — cdn-qc.content.steamchina.com
 113.56.212.91/32
@@ -28,7 +28,7 @@
 
 # Steam — cdn-ws.content.steamchina.com
 138.113.128.105/32
-157.185.157.224/32
+157.185.177.236/32
 
 # Steam — csgo.wmsj.cn
 # (no public DNS addresses found)
@@ -43,8 +43,8 @@
 # (no public DNS addresses found)
 
 # Steam — dota2.com
-2.18.67.71/32
-2.18.67.72/32
+23.199.55.15/32
+23.199.55.6/32
 
 # Steam — dota2.wmsj.cn
 # (no public DNS addresses found)
@@ -69,20 +69,20 @@
 172.64.148.24/32
 
 # Steam — lv.queniujq.cn
-220.113.153.154/32
-220.113.153.155/32
-220.113.153.156/32
-220.113.153.158/32
-220.113.153.159/32
-220.113.153.160/32
-220.113.153.161/32
-220.113.153.162/32
+103.158.16.140/32
+103.158.16.141/32
+103.158.16.142/32
+103.158.16.143/32
+103.158.16.144/32
+103.158.16.145/32
+103.158.16.146/32
+103.158.16.147/32
 
 # Steam — playartifact.com
 172.234.232.226/32
 
 # Steam — s.team
-184.31.66.9/32
+23.200.171.93/32
 
 # Steam — st.dl.bscstorage.net
 171.105.185.65/32
@@ -107,7 +107,7 @@
 # (no public DNS addresses found)
 
 # Steam — steam-chat.com
-23.217.45.20/32
+2.23.136.4/32
 
 # Steam — steam.apac.qtlglb.com
 # (no public DNS addresses found)
@@ -134,11 +134,11 @@
 # (no public DNS addresses found)
 
 # Steam — steam.tv
-23.217.45.20/32
+2.23.136.4/32
 
 # Steam — steambroadcast.akamaized.net
-23.218.218.74/32
-23.218.218.77/32
+23.204.152.217/32
+23.204.152.229/32
 
 # Steam — steamcdn-a.akamaihd.net
 23.15.3.90/32
@@ -150,19 +150,19 @@
 20.60.253.225/32
 
 # Steam — steamcommunity-a.akamaihd.net
-23.62.230.111/32
-23.62.230.74/32
+23.202.230.131/32
+23.202.230.151/32
 
 # Steam — steamcommunity-a.akamaihd.net.edgesuite.net
-23.207.202.58/32
-23.207.202.81/32
+23.207.202.31/32
+23.207.202.9/32
 
 # Steam — steamcommunity.com
-23.217.45.20/32
+2.23.136.4/32
 
 # Steam — steamconnecttest.com
-23.207.202.48/32
-23.207.202.55/32
+23.207.202.18/32
+23.207.202.7/32
 
 # Steam — steamcontent.com
 # (no public DNS addresses found)
@@ -171,30 +171,30 @@
 # (no public DNS addresses found)
 
 # Steam — steamdeck.com
-2.18.67.83/32
-2.18.67.84/32
+173.223.163.200/32
+173.223.163.213/32
 
 # Steam — steamgames.com
-184.31.66.9/32
+23.200.171.93/32
 
 # Steam — steammobile.akamaized.net
-23.218.217.150/32
-23.218.217.181/32
+23.223.247.210/32
+23.223.247.212/32
 
 # Steam — steampipe-kr.akamaized.net
 23.15.3.139/32
 23.15.3.146/32
 
 # Steam — steampipe-partner.akamaized.net
-23.55.243.81/32
-23.55.243.84/32
+23.54.127.79/32
+23.54.127.81/32
 
 # Steam — steampipe.akamaized.net
 23.55.243.68/32
 23.55.243.71/32
 
 # Steam — steampowered.com
-184.31.66.9/32
+23.200.171.93/32
 
 # Steam — steampowered.com.8686c.com
 # (no public DNS addresses found)
@@ -213,8 +213,8 @@
 # (no public DNS addresses found)
 
 # Steam — steamstore-a.akamaihd.net
-23.207.202.6/32
-23.207.202.8/32
+23.223.247.202/32
+23.223.247.217/32
 
 # Steam — steamugcquincy.blob.core.windows.net
 135.130.16.65/32
@@ -226,36 +226,36 @@
 172.67.206.131/32
 
 # Steam — steamusercontent-a.akamaihd.net
-23.207.202.55/32
-23.207.202.62/32
+23.202.230.140/32
+23.202.230.151/32
 
 # Steam — steamuserimages-a.akamaihd.net
-23.218.217.35/32
-23.218.217.44/32
+23.223.247.198/32
+23.223.247.225/32
 
 # Steam — steamvideo-a.akamaihd.net
 23.204.152.217/32
 23.204.152.229/32
 
 # Steam — underlords.com
-184.31.66.9/32
+23.200.171.93/32
 
 # Steam — valve.net
 # (no public DNS addresses found)
 
 # Steam — valvesoftware.com
-23.58.157.16/32
-23.58.157.9/32
+23.44.131.197/32
+23.44.131.209/32
 
 # Steam — wmsjsteam.com
 # (no public DNS addresses found)
 
 # Steam — xz.pphimalayanrt.com
-1.194.220.10/32
-1.194.220.11/32
-1.194.220.4/32
-1.194.220.5/32
-1.194.220.6/32
-1.194.220.7/32
-1.194.220.8/32
-1.194.220.9/32
+120.201.41.20/32
+120.201.41.53/32
+120.201.41.54/32
+120.201.41.55/32
+120.201.41.56/32
+120.201.41.57/32
+120.201.41.58/32
+120.201.41.59/32

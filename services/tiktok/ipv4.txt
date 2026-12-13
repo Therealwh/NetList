@@ -14,8 +14,8 @@
 # (no public DNS addresses found)
 
 # TikTok — capcut.com
-23.39.174.150
-23.39.174.155
+23.48.104.143
+23.48.104.150
 
 # TikTok — capcutapi.com
 # (no public DNS addresses found)
@@ -43,13 +43,12 @@
 23.202.230.163
 
 # TikTok — lf16-pkgcdn.pitaya-clientai.com
-23.46.156.177
-23.46.156.180
+23.15.3.74
+23.15.3.84
 
 # TikTok — marscode.com
 2.18.67.6
 23.15.3.141
-23.15.3.217
 
 # TikTok — muscdn.com
 # (no public DNS addresses found)
@@ -58,18 +57,18 @@
 # (no public DNS addresses found)
 
 # TikTok — p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
-23.207.202.70
-23.207.202.71
+23.223.247.219
+23.223.247.225
 
 # TikTok — p16-tiktokcdn-com.akamaized.net
-23.46.156.142
-23.46.156.169
+23.15.3.69
+23.15.3.85
 
 # TikTok — roovza-launches.appsflyersdk.com
-18.160.0.120
-18.160.0.218
-18.160.0.93
-18.160.0.96
+3.167.64.12
+3.167.64.137
+3.167.64.223
+3.167.64.56
 
 # TikTok — roovza.inapps.appsflyersdk.com
 13.226.209.114
@@ -93,17 +92,20 @@
 # (no public DNS addresses found)
 
 # TikTok — snssdk.com
-122.14.229.127
+122.14.229.128
 
 # TikTok — tik-tokapi.com
 # (no public DNS addresses found)
 
 # TikTok — tiktok.com
-23.39.174.149
-23.39.174.156
-23.48.203.166
-23.48.203.171
-23.48.203.181
+23.48.104.37
+23.48.104.42
+23.48.104.44
+23.48.104.51
+23.55.176.199
+23.55.176.202
+23.55.176.203
+23.55.176.204
 
 # TikTok — tiktok.org
 104.21.0.123
@@ -125,15 +127,15 @@
 # (no public DNS addresses found)
 
 # TikTok — tiktokv.com
-23.58.157.15
-23.58.157.17
-23.58.157.19
-23.58.157.23
-23.58.157.25
-23.58.157.4
-23.58.157.6
-23.58.157.7
-23.58.157.8
+104.77.178.136
+104.77.178.139
+104.77.178.147
+104.77.178.155
+104.77.178.157
+104.77.178.168
+104.77.178.175
+104.77.178.182
+104.77.178.183
 
 # TikTok — tiktokv.us
 # (no public DNS addresses found)

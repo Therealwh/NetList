@@ -1,7 +1,7 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # PlayStation — playstation.com
-50.18.100.144/32
-54.177.118.83/32
+13.52.106.240/32
+54.177.181.147/32
 
 # PlayStation — playstation.net
 # (no public DNS addresses found)

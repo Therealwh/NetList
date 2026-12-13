@@ -1,4 +1,4 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Viber — viber.com
 2600:1f18:2092:1a04:7416:5a46:d241:2f27/128
-2600:1f18:2092:1a05:5e85:a0a2:1dc:e3c2/128
+2600:1f18:2092:1a05:c5f0:58a8:13fd:882a/128

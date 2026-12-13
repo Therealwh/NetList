@@ -3,17 +3,17 @@
 35.186.224.24/32
 
 # Spotify — adstudio-assets.scdn.co
-140.248.150.248/32
+146.75.38.248/32
 
 # Spotify — audio-ak-spotify-com.akamaized.net
-2.18.67.4/32
+2.18.67.25/32
 23.15.3.132/32
-23.15.3.136/32
-23.15.3.155/32
 
 # Spotify — audio4-ak-spotify-com.akamaized.net
 2.18.67.25/32
+2.18.67.4/32
 23.15.3.132/32
+23.15.3.155/32
 
 # Spotify — bloodhound.spotify.com
 35.186.224.24/32
