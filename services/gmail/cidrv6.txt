@@ -1,6 +1,3 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Gmail — gmail.com
-2607:f8b0:4004:c21::11/128
-2607:f8b0:4004:c21::12/128
-2607:f8b0:4004:c21::13/128
-2607:f8b0:4004:c21::53/128
+2607:f8b0:4007:806::2005/128

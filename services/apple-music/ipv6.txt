@@ -2,59 +2,59 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:95::774
+2a04:4e42:11::774
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:95::774
+2a04:4e42:11::774
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a10:f000::155
-2620:149:a10:f000::156
+2620:149:a00:f000::156
+2620:149:a00:f000::157
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a10:f000::144
-2620:149:a10:f000::145
+2620:149:a00:f000::133
+2620:149:a00:f000::144
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
-2620:149:a10:f000::151
-2620:149:a10:f000::153
+2620:149:a00:f000::161
+2620:149:a00:f000::162
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a10:f000::142
-2620:149:a10:f000::148
+2620:149:a00:f000::133
+2620:149:a00:f000::137
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1408:a:54::170f:306
-2600:1408:a:54::170f:30a
+2600:1405:8400:12::173e:e288
+2600:1405:8400:12::173e:e28b
 
 # Apple Music — music.apple.com
-2600:141b:f000:1682::2a1
-2600:141b:f000:168c::2a1
-2600:141b:f000:168e::2a1
-2600:141b:f000:1693::2a1
-2600:141b:f000:169b::2a1
+2600:1406:3a00:981::2a1
+2600:1406:3a00:985::2a1
+2600:1406:3a00:98a::2a1
+2600:1406:3a00:98e::2a1
+2600:1406:3a00:98f::2a1
 
 # Apple Music — musicstatus.music.apple.com
-2600:1408:c400:58::17d5:9e4e
-2600:1408:c400:58::17d5:9e59
+2600:1405:8400:13::17de:3e9
+2600:1405:8400:13::17de:3eb
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a10:f000::131
-2620:149:a10:f000::135
+2620:149:a00:f000::137
+2620:149:a00:f000::144
 
 # Apple Music — play.music.apple.com
-2600:1408:a:53::170f:354
-2600:1408:a:53::170f:35a
+2600:1405:8400:5::17dc:49c5
+2600:1405:8400:5::17dc:49cf
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:95::774
+2a04:4e42:11::774
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a10:f000::135
-2620:149:a10:f000::139
+2620:149:a00:f000::134
+2620:149:a00:f000::142

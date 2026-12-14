@@ -381,8 +381,8 @@
 # (no public DNS addresses found)
 
 # Baidu — dulightapp.com
-2606:4700:3030::6815:3f6/128
-2606:4700:3030::ac43:835f/128
+2606:4700:3030::6815:1001/128
+2606:4700:3030::6815:2001/128
 
 # Baidu — dumall.com
 # (no public DNS addresses found)

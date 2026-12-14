@@ -1,4 +1,4 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Viber — viber.com
-18.214.190.233/32
+52.6.144.240/32
 54.85.95.237/32

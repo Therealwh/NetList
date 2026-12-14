@@ -1,4 +1,3 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # МегаФон — megafon.ru
 178.177.13.149/32
-188.162.60.210/32
