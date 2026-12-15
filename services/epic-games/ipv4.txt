@@ -2,9 +2,9 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Epic Games — battlebreakers.com
+184.195.32.41
 3.223.241.67
 34.225.116.135
-52.206.25.78
 
 # Epic Games — eac-cdn.com
 # (no public DNS addresses found)
@@ -31,30 +31,30 @@
 32.194.186.49
 
 # Epic Games — helpshift.com
-65.8.20.119
-65.8.20.13
-65.8.20.60
-65.8.20.94
+13.226.238.36
+13.226.238.46
+13.226.238.73
+13.226.238.92
 
 # Epic Games — paragon.com
+184.195.32.41
 3.223.241.67
 34.225.116.135
-52.206.25.78
 
 # Epic Games — playparagon.com
+184.195.32.41
 3.223.241.67
 34.225.116.135
-52.206.25.78
 
 # Epic Games — roborecall.com
+184.195.32.41
 3.223.241.67
 34.225.116.135
-52.206.25.78
 
 # Epic Games — shadowcomplex.com
+184.195.32.41
 3.223.241.67
 34.225.116.135
-52.206.25.78
 
 # Epic Games — spyjinx.com
 104.21.73.35

@@ -1,8 +1,8 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Epic Games — battlebreakers.com
+184.195.32.41/32
 3.223.241.67/32
 34.225.116.135/32
-52.206.25.78/32
 
 # Epic Games — eac-cdn.com
 # (no public DNS addresses found)
@@ -29,30 +29,30 @@
 32.194.186.49/32
 
 # Epic Games — helpshift.com
-65.8.20.119/32
-65.8.20.13/32
-65.8.20.60/32
-65.8.20.94/32
+13.226.238.36/32
+13.226.238.46/32
+13.226.238.73/32
+13.226.238.92/32
 
 # Epic Games — paragon.com
+184.195.32.41/32
 3.223.241.67/32
 34.225.116.135/32
-52.206.25.78/32
 
 # Epic Games — playparagon.com
+184.195.32.41/32
 3.223.241.67/32
 34.225.116.135/32
-52.206.25.78/32
 
 # Epic Games — roborecall.com
+184.195.32.41/32
 3.223.241.67/32
 34.225.116.135/32
-52.206.25.78/32
 
 # Epic Games — shadowcomplex.com
+184.195.32.41/32
 3.223.241.67/32
 34.225.116.135/32
-52.206.25.78/32
 
 # Epic Games — spyjinx.com
 104.21.73.35/32

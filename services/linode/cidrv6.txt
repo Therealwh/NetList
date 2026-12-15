@@ -1,4 +1,4 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Linode — linode.com
-2600:1405:8400:f::173e:e275/128
-2600:1405:8400:f::173e:e277/128
+2600:1408:ec00:a::1727:ae85/128
+2600:1408:ec00:a::1730:cbd8/128
