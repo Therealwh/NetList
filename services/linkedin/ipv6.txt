@@ -5,8 +5,8 @@
 # (no public DNS addresses found)
 
 # LinkedIn — e122475.dscg.akamaiedge.net
-2600:1402:b800:51::1701:2129
-2600:1402:b800:51::1701:2132
+2600:1409:9800:ef::17d8:9386
+2600:1409:9800:ef::17d8:938a
 
 # LinkedIn — l-0005.dc-msedge.net
 2620:1ec:22::14

@@ -2,59 +2,55 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:79::774
+2a04:4e42:7a::774
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:79::774
+2a04:4e42:7a::774
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a10:f000::156
-2620:149:a10:f000::158
+2620:149:a06:f000::197
+2620:149:a06:f000::198
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a10:f000::134
-2620:149:a10:f000::144
+2620:149:a06:f000::134
+2620:149:a06:f000::139
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
-2620:149:a10:f000::154
-2620:149:a10:f000::156
+2620:149:a06:f000::197
+2620:149:a06:f000::198
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a10:f000::135
-2620:149:a10:f000::143
+2620:149:a06:f000::134
+2620:149:a06:f000::136
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1408:5400:19::173e:e625
-2600:1408:5400:19::173e:e629
+2600:1409:9800:be::172e:e48c
+2600:1409:9800:be::172e:e48d
 
 # Apple Music — music.apple.com
-2600:1408:c400:383::2a1
-2600:1408:c400:387::2a1
-2600:1408:c400:38a::2a1
-2600:1408:c400:38f::2a1
-2600:1408:c400:391::2a1
+2a04:4e42:7a::774
 
 # Apple Music — musicstatus.music.apple.com
-2600:1408:a:5d::17df:f7c8
-2600:1408:a:5d::17df:f7ce
+2600:1409:9800:e1::172e:e44b
+2600:1409:9800:e1::172e:e44e
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a10:f000::143
-2620:149:a10:f000::149
+2620:149:a06:f000::131
+2620:149:a06:f000::141
 
 # Apple Music — play.music.apple.com
-2600:1408:a:53::170f:344
-2600:1408:a:53::170f:35a
+2600:1409:9800:1f::1735:7a84
+2600:1409:9800:1f::1735:7a85
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:95::774
+2a04:4e42:7a::774
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a10:f000::134
-2620:149:a10:f000::148
+2620:149:a06:f000::140
+2620:149:a06:f000::142

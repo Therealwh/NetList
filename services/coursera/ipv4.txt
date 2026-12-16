@@ -2,7 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Coursera — coursera.org
-3.170.3.13
-3.170.3.28
-3.170.3.62
-3.170.3.91
+3.169.173.24
+3.169.173.36
+3.169.173.64
+3.169.173.91

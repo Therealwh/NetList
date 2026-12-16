@@ -2,7 +2,6 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Т2 — t2.ru
-212.193.152.80
 37.220.161.251
 37.220.161.64
 37.220.163.23
@@ -10,7 +9,6 @@
 
 # Т2 — tele2.ru
 212.193.152.137
-212.193.152.85
 37.220.161.200
 37.220.161.212
 78.41.111.154

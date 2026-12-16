@@ -8,7 +8,7 @@
 # (no public DNS addresses found)
 
 # WeChat — dldir1.qq.com
-123.234.2.70
+42.59.25.174
 
 # WeChat — iot-tencent.com
 # (no public DNS addresses found)
@@ -132,7 +132,6 @@
 # WeChat — wx.gtimg.com
 101.72.192.121
 101.72.192.67
-112.95.5.228
 116.162.172.68
 119.167.147.51
 121.29.3.105
