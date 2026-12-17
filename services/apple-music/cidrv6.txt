@@ -1,54 +1,58 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:7a::774/128
+2a04:4e42:95::774/128
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:7a::774/128
+2a04:4e42:95::774/128
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a06:f000::197/128
-2620:149:a06:f000::198/128
+2620:149:a10:f000::151/128
+2620:149:a10:f000::155/128
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a06:f000::134/128
-2620:149:a06:f000::139/128
+2620:149:a10:f000::139/128
+2620:149:a10:f000::140/128
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
-2620:149:a06:f000::197/128
-2620:149:a06:f000::198/128
+2620:149:a10:f000::153/128
+2620:149:a10:f000::154/128
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a06:f000::134/128
-2620:149:a06:f000::136/128
+2620:149:a10:f000::137/128
+2620:149:a10:f000::148/128
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1409:9800:be::172e:e48c/128
-2600:1409:9800:be::172e:e48d/128
+2600:1408:c400:24::17da:d806/128
+2600:1408:c400:24::17da:d827/128
 
 # Apple Music — music.apple.com
-2a04:4e42:7a::774/128
+2600:141b:f000:178d::2a1/128
+2600:141b:f000:178f::2a1/128
+2600:141b:f000:1790::2a1/128
+2600:141b:f000:17a1::2a1/128
+2600:141b:f000:17a2::2a1/128
 
 # Apple Music — musicstatus.music.apple.com
-2600:1409:9800:e1::172e:e44b/128
-2600:1409:9800:e1::172e:e44e/128
+2600:1408:c400:5a::addf:a3c9/128
+2600:1408:c400:5a::addf:a3ce/128
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a06:f000::131/128
-2620:149:a06:f000::141/128
+2620:149:a10:f000::134/128
+2620:149:a10:f000::144/128
 
 # Apple Music — play.music.apple.com
-2600:1409:9800:1f::1735:7a84/128
-2600:1409:9800:1f::1735:7a85/128
+2600:1408:c400:28::17da:d894/128
+2600:1408:c400:28::17da:d895/128
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:7a::774/128
+2a04:4e42:79::774/128
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a06:f000::140/128
-2620:149:a06:f000::142/128
+2620:149:a10:f000::131/128
+2620:149:a10:f000::145/128

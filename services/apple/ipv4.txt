@@ -111,19 +111,19 @@
 17.178.96.7
 
 # Apple — a1.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — a2.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — a3.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — a4.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — a5.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — aaagradeheadphones.com
 # (no public DNS addresses found)
@@ -144,8 +144,8 @@
 # (no public DNS addresses found)
 
 # Apple — adcdownload.apple.com
-17.253.31.135
-17.253.31.138
+17.253.21.140
+17.253.21.147
 
 # Apple — adcdownload.apple.com.akadns.net
 # (no public DNS addresses found)
@@ -192,19 +192,19 @@
 17.253.142.4
 
 # Apple — amp-api-edge.apps.apple.com
-146.75.43.6
+146.75.39.6
 
 # Apple — amp-api-search-edge.apps.apple.com
-146.75.43.6
+146.75.39.6
 
 # Apple — amp-api-updates.apps.apple.com
-151.101.23.6
+146.75.31.6
 
 # Apple — amp-api.apps.apple.com
-146.75.43.6
+146.75.39.6
 
 # Apple — amp-api.media.apple.com
-146.75.43.6
+146.75.31.6
 
 # Apple — annstores.net
 # (no public DNS addresses found)
@@ -216,8 +216,8 @@
 # (no public DNS addresses found)
 
 # Apple — api-edge.apps.apple.com
-23.53.122.68
-23.53.122.80
+23.3.75.204
+23.3.75.208
 
 # Apple — aple.com
 17.253.142.4
@@ -232,7 +232,14 @@
 17.253.142.4
 
 # Apple — app-site-association.cdn-apple.com
-151.101.23.6
+17.253.21.133
+17.253.21.136
+17.253.21.141
+17.253.21.142
+17.253.251.4
+17.253.251.5
+17.253.251.6
+17.253.251.7
 
 # Apple — app-store.wang
 # (no public DNS addresses found)
@@ -259,16 +266,16 @@
 17.253.142.4
 
 # Apple — appldnld.apple.com
-17.253.31.131
-17.253.31.136
+17.253.21.139
+17.253.21.148
 
 # Apple — appldnld.apple.com.edgesuite.net
-23.192.228.10
-23.192.228.9
+2.18.67.198
+23.15.3.218
 
 # Apple — appldnld.g.aaplimg.com
-17.253.31.132
-17.253.31.133
+17.253.21.139
+17.253.21.148
 
 # Apple — apple-appstore.cn
 # (no public DNS addresses found)
@@ -301,15 +308,15 @@
 17.253.142.4
 
 # Apple — apple-events.akamaized.net
-23.11.232.101
-23.11.232.102
-23.11.232.164
-23.11.232.165
-23.11.232.166
-23.11.232.167
-23.11.232.168
-23.11.232.53
-23.11.232.54
+2.18.67.215
+2.18.67.216
+2.18.67.218
+23.15.3.215
+23.15.3.216
+23.15.3.218
+23.15.3.219
+23.15.3.220
+23.15.3.221
 
 # Apple — apple-expo.com
 17.253.142.4
@@ -345,14 +352,14 @@
 # (no public DNS addresses found)
 
 # Apple — apple-native-relay.apple.com
-17.248.242.104
-17.248.242.18
-17.248.242.19
-17.248.242.50
-17.248.242.51
-17.248.242.69
-17.248.242.70
-17.250.48.44
+17.248.169.134
+17.248.169.197
+17.248.169.198
+17.250.96.106
+17.250.96.107
+17.250.96.109
+17.250.96.113
+17.250.96.98
 
 # Apple — apple-online.com
 17.253.142.4
@@ -471,6 +478,9 @@
 17.253.142.4
 
 # Apple — apple.com.do
+17.142.160.7
+17.172.224.29
+17.178.96.7
 17.253.144.10
 
 # Apple — apple.com.gr
@@ -617,8 +627,8 @@
 17.253.142.4
 
 # Apple — apple.news
-23.46.228.136
-23.46.228.137
+23.218.218.133
+23.218.218.182
 
 # Apple — apple.nl
 17.253.144.10
@@ -870,8 +880,8 @@
 17.253.142.4
 
 # Apple — appleid.cdn-apple.com
-23.11.207.132
-23.11.207.141
+23.218.216.15
+23.218.216.44
 
 # Apple — appleid.com
 17.253.142.4
@@ -1289,28 +1299,28 @@
 17.253.142.4
 
 # Apple — appleworldwidedeveloper.hb-api.omtrdc.net
-63.140.36.144
-63.140.36.154
-63.140.36.212
-63.140.36.253
-63.140.36.67
-63.140.37.172
-63.140.37.191
-63.140.37.254
-63.140.37.45
-63.140.37.53
+63.140.38.204
+63.140.38.38
+63.140.38.59
+63.140.38.61
+63.140.39.145
+63.140.39.146
+63.140.39.214
+63.140.39.227
+63.140.39.25
+63.140.39.87
 
 # Apple — appleworldwidedeveloper.sc.omtrdc.net
-63.140.36.107
-63.140.36.165
-63.140.36.210
-63.140.36.26
-63.140.36.86
-63.140.37.103
-63.140.37.142
-63.140.37.149
-63.140.37.201
-63.140.37.237
+63.140.38.130
+63.140.38.204
+63.140.38.248
+63.140.38.77
+63.140.39.114
+63.140.39.154
+63.140.39.210
+63.140.39.227
+63.140.39.68
+63.140.39.78
 
 # Apple — applexpo.net
 17.253.142.4
@@ -1334,10 +1344,10 @@
 17.253.142.4
 
 # Apple — apps.mzstatic.com
-17.253.253.6
-17.253.253.9
-17.253.31.195
-17.253.31.198
+17.253.21.139
+17.253.21.147
+17.253.251.5
+17.253.251.6
 
 # Apple — appsto.re
 # (no public DNS addresses found)
@@ -1400,7 +1410,7 @@
 # (no public DNS addresses found)
 
 # Apple — axm-servicediscovery.apple.com
-17.33.202.237
+17.33.200.85
 
 # Apple — bag-glasses1.com
 # (no public DNS addresses found)
@@ -2028,16 +2038,16 @@
 # (no public DNS addresses found)
 
 # Apple — beatselectronicsllc.tt.omtrdc.net
-63.140.36.131
-63.140.36.165
-63.140.36.210
-63.140.36.26
-63.140.36.86
-63.140.37.103
-63.140.37.142
-63.140.37.151
-63.140.37.238
-63.140.37.246
+63.140.38.204
+63.140.38.248
+63.140.38.38
+63.140.38.59
+63.140.38.77
+63.140.39.145
+63.140.39.227
+63.140.39.25
+63.140.39.68
+63.140.39.78
 
 # Apple — beatsep.cn
 # (no public DNS addresses found)
@@ -2406,17 +2416,17 @@
 # (no public DNS addresses found)
 
 # Apple — cds-cdn.v.aaplimg.com
-17.253.31.133
+17.253.21.142
 
 # Apple — cds.apple.com
-17.253.31.140
+17.253.21.138
 
 # Apple — cds.apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — cdsassets.apple.com
-17.253.31.137
-17.253.31.142
+17.253.21.138
+17.253.21.141
 
 # Apple — cheap-beats-by-dre.net
 # (no public DNS addresses found)
@@ -2590,77 +2600,83 @@
 # (no public DNS addresses found)
 
 # Apple — cl1-cdn.origin-apple.com.akadns.net
-17.253.31.141
-17.253.31.195
+17.253.21.137
+17.253.21.144
 
 # Apple — cl1.apple.com
-17.253.31.136
-17.253.31.138
+17.253.21.136
+17.253.21.145
 
 # Apple — cl2-cdn.origin-apple.com.akadns.net
-17.253.253.5
-17.253.253.6
-17.253.31.131
-17.253.31.134
+17.253.21.133
+17.253.21.156
+17.253.251.4
+17.253.251.5
 
 # Apple — cl2-cn.apple.com
-218.244.8.21
-218.244.8.22
-218.244.8.23
-218.244.8.24
-218.244.8.25
-218.244.8.26
-218.244.8.27
-218.244.8.28
+125.72.143.80
+125.72.143.81
+125.72.143.82
+125.72.143.83
+125.72.143.84
+125.72.143.85
+125.72.143.86
+125.72.143.87
 
 # Apple — cl2.apple.com
-17.253.31.134
-17.253.31.140
-17.253.5.142
-17.253.5.155
+17.253.21.136
+17.253.21.138
+17.253.251.4
+17.253.251.5
 
 # Apple — cl2.apple.com.edgekey.net.globalredir.akadns.net
-23.42.200.79
+104.110.137.81
 
 # Apple — cl3-cdn.origin-apple.com.akadns.net
-17.253.253.6
-17.253.253.8
-17.253.31.134
-17.253.31.136
+17.253.21.146
+17.253.21.155
+17.253.251.4
+17.253.251.6
 
 # Apple — cl3.apple.com
-17.253.31.139
-17.253.31.198
-17.253.5.140
-17.253.5.159
+17.253.21.131
+17.253.21.158
+17.253.251.4
+17.253.251.6
 
 # Apple — cl4-cdn.origin-apple.com.akadns.net
-17.253.253.8
-17.253.253.9
-17.253.31.138
-17.253.31.195
+17.253.21.134
+17.253.21.154
+17.253.251.4
+17.253.251.6
 
 # Apple — cl4-cn.apple.com
-106.225.246.26
-220.164.107.69
+124.239.227.73
+124.239.227.74
+124.239.227.75
+124.239.227.76
+124.239.227.77
+124.239.227.78
+124.239.227.79
+124.239.227.80
 
 # Apple — cl4.apple.com
-17.253.31.136
-17.253.31.142
-17.253.5.148
-17.253.5.156
+17.253.21.141
+17.253.21.149
+17.253.251.4
+17.253.251.5
 
 # Apple — cl5-cdn.origin-apple.com.akadns.net
-23.11.232.100
-23.11.232.121
+23.209.72.166
+23.210.73.157
 
 # Apple — cl5.apple.com
-23.11.232.100
-23.11.232.121
+23.218.216.24
+23.218.216.45
 
 # Apple — clientflow.apple.com
-17.253.31.135
-17.253.31.140
+17.253.21.140
+17.253.21.141
 
 # Apple — clientflow.apple.com.akadns.net
 # (no public DNS addresses found)
@@ -2669,24 +2685,25 @@
 # (no public DNS addresses found)
 
 # Apple — cn-smp-paymentservices.apple.com
-101.230.204.224
+101.230.204.226
 
 # Apple — cnshopin.com
 # (no public DNS addresses found)
 
 # Apple — communities.apple.com
-23.46.228.135
-23.46.228.141
+23.62.230.10
+23.62.230.48
 
 # Apple — configuration.apple.com
-23.45.136.27
+17.253.21.143
+17.253.21.150
 
 # Apple — configuration.apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — configuration.ls.apple.com
-17.253.31.133
-17.253.31.135
+17.253.251.5
+17.253.251.7
 
 # Apple — cooliphonecasesstore.com
 # (no public DNS addresses found)
@@ -2707,12 +2724,12 @@
 216.239.32.29
 
 # Apple — cstat.apple.com
-17.253.31.132
-17.253.31.138
+17.253.21.131
+17.253.21.135
 
 # Apple — cstat.cdn-apple.com
-17.253.31.132
-17.253.31.133
+17.253.21.138
+17.253.21.144
 
 # Apple — cuffiesaldi.com
 # (no public DNS addresses found)
@@ -2782,7 +2799,7 @@
 # (no public DNS addresses found)
 
 # Apple — dejavu.apple.com
-54.71.177.201
+34.225.66.6
 
 # Apple — designeriphonescases.com
 # (no public DNS addresses found)
@@ -2818,12 +2835,12 @@
 17.32.214.189
 
 # Apple — devimages-cdn.apple.com
-17.253.31.134
-17.253.31.136
+17.253.21.132
+17.253.21.141
 
 # Apple — devstreaming-cdn.apple.com
-17.253.31.133
-17.253.31.135
+17.253.21.135
+17.253.21.137
 
 # Apple — digicert.com
 45.60.121.229
@@ -2842,11 +2859,11 @@
 17.179.192.127
 
 # Apple — discussionschinese.apple.com
-23.219.78.39
-23.219.78.41
+23.62.230.32
+23.62.230.36
 
 # Apple — dispatcher.is.autonavi.com
-59.82.14.171
+106.11.15.5
 
 # Apple — dkbeatsbydre.com
 # (no public DNS addresses found)
@@ -2861,8 +2878,8 @@
 17.253.142.4
 
 # Apple — download.developer.apple.com
-17.253.31.134
-17.253.31.141
+17.253.21.131
+17.253.21.150
 
 # Apple — downloadsforipod.com
 # (no public DNS addresses found)
@@ -3043,7 +3060,7 @@
 17.253.142.4
 
 # Apple — e16991.b.akamaiedge.net
-69.192.33.78
+184.30.71.140
 
 # Apple — earphonescheapest.com
 # (no public DNS addresses found)
@@ -3091,7 +3108,7 @@
 17.253.142.4
 
 # Apple — experiments.apple.com
-184.28.2.172
+23.56.212.161
 
 # Apple — faceid99.com
 # (no public DNS addresses found)
@@ -3164,7 +3181,7 @@
 17.155.4.0
 
 # Apple — gdmf.apple.com
-17.23.18.34
+17.171.47.23
 
 # Apple — geoport.com
 17.253.142.4
@@ -3185,12 +3202,10 @@
 # (no public DNS addresses found)
 
 # Apple — gs-loc-cn.apple.com
-140.205.31.96
+59.82.17.33
 
 # Apple — gs-loc.apple.com
-17.57.12.16
-17.57.12.242
-17.57.12.243
+17.36.206.13
 
 # Apple — gsp10-ssl-cn.ls.apple.com
 140.205.31.97
@@ -3205,116 +3220,111 @@
 220.185.165.68
 
 # Apple — gsp12-cn.ls.apple.com
-23.46.228.136
-23.46.228.145
+23.205.104.22
+23.205.104.37
+23.205.104.38
+23.205.104.51
 
 # Apple — gsp13-cn.ls.apple.com
-23.46.228.133
-23.46.228.139
+23.15.3.76
+23.15.3.78
 
 # Apple — gsp4-cn.ls.apple.com
-23.46.228.143
-23.46.228.144
+23.62.230.30
+23.62.230.45
 
 # Apple — gsp4-cn.ls.apple.com.edgekey.net
-184.85.229.89
+23.221.4.97
 
 # Apple — gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
-23.6.248.193
+104.94.123.172
 
 # Apple — gsp5-cn.ls.apple.com
-23.46.228.137
-23.46.228.141
+23.62.230.48
+23.62.230.52
 
 # Apple — gsp85-cn-ssl.ls.apple.com
-59.82.17.35
+140.205.31.101
 
 # Apple — gspe11-2-cn-ssl.ls.apple.com
-101.73.101.60
-101.73.101.61
-101.73.101.62
-101.73.101.63
-101.73.101.64
-101.73.101.65
-101.73.101.66
-101.73.101.67
+106.225.246.26
+220.164.107.69
 
 # Apple — gspe12-cn-ssl.ls.apple.com
-36.104.142.53
-36.104.142.54
-36.104.142.55
-36.104.142.56
-36.104.142.57
-36.104.142.58
-36.104.142.59
-36.104.142.60
+112.92.61.2
+125.89.169.197
+220.185.165.44
+223.109.243.4
+58.240.12.152
+61.241.125.193
 
 # Apple — gspe19-2-cn-ssl.ls-apple.com.akadns.net
-140.249.108.21
-140.249.108.22
-140.249.108.23
-140.249.108.24
-140.249.108.25
-140.249.108.26
-140.249.108.27
-140.249.108.28
+117.187.26.224
+117.187.26.225
+117.187.26.226
+117.187.26.227
+117.187.26.228
+117.187.26.229
+117.187.26.230
+117.187.26.231
 
 # Apple — gspe19-2-cn-ssl.ls.apple.com
-27.159.86.14
-27.159.86.15
-27.159.86.16
-27.159.86.17
-27.159.86.18
-27.159.86.19
-27.159.86.20
-27.159.86.21
+106.227.101.13
+106.227.101.14
+106.227.101.15
+106.227.101.16
+106.227.101.17
+106.227.101.18
+106.227.101.19
+106.227.101.20
 
 # Apple — gspe19-cn-ssl.ls.apple.com
-125.89.169.3
-125.89.170.1
-125.89.170.130
-218.92.226.7
-58.240.12.151
+43.248.231.20
+43.248.231.25
+43.248.231.26
+43.248.231.27
+43.248.231.28
+43.248.231.29
+43.248.231.30
+43.248.231.31
 
 # Apple — gspe19-cn.ls-apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — gspe19-cn.ls.apple.com
-103.236.83.129
-112.92.61.5
-115.231.148.68
-125.89.169.197
-223.109.243.9
-58.240.12.152
+106.225.246.26
+220.164.107.69
 
 # Apple — gspe21-ssl.ls.apple.com
-17.253.31.135
-17.253.31.141
+17.253.21.139
+17.253.21.148
 
 # Apple — gspe35-ssl.ls.apple.com
-17.253.31.136
-17.253.31.195
+17.253.21.140
+17.253.21.146
 
 # Apple — gspe79-cn-ssl.ls.apple.com
 125.89.169.195
 125.89.170.2
 218.92.226.9
+220.185.165.45
 
 # Apple — gspe85-cn-ssl.ls.apple.com
 112.92.61.2
 125.89.169.197
+220.185.165.44
 223.109.243.4
 58.240.12.152
 61.241.125.193
 
 # Apple — guzzoni-apple-com.v.aaplimg.com
-54.71.177.201
+34.225.66.6
 
 # Apple — guzzoni.apple.com
-54.71.177.201
+34.225.66.6
 
 # Apple — guzzoni.smoot.apple.com
-54.203.140.83
+54.157.244.47
 
 # Apple — headphonepubs.com
 # (no public DNS addresses found)
@@ -3580,10 +3590,10 @@
 # (no public DNS addresses found)
 
 # Apple — icons.axm-usercontent-apple.com
-17.33.201.240
+17.33.200.85
 
 # Apple — identity.apple.com
-17.32.194.67
+17.179.244.134
 
 # Apple — ids-apple.com
 17.179.192.127
@@ -3649,7 +3659,7 @@
 17.253.142.4
 
 # Apple — images.apple.com.edgekey.net.globalredir.akadns.net
-23.5.10.18
+23.62.105.53
 
 # Apple — imessage.tv
 # (no public DNS addresses found)
@@ -3673,46 +3683,50 @@
 17.253.142.4
 
 # Apple — init-kt.apple.com
-23.46.228.136
-23.46.228.140
+23.15.3.71
+23.15.3.96
 
 # Apple — init-p01md-lb.push-apple.com.akadns.net
-23.46.228.143
-23.46.228.144
+23.205.104.18
+23.205.104.29
+23.205.104.33
+23.205.104.42
+23.205.104.51
+23.205.104.52
 
 # Apple — init-p01md.apple.com
-23.46.228.143
-23.46.228.144
+23.223.247.209
+23.223.247.216
 
 # Apple — init-p01st-lb.push-apple.com.akadns.net
-17.253.31.134
-17.253.31.138
+17.253.21.141
+17.253.21.146
 
 # Apple — init-p01st.push.apple.com
-17.253.31.136
-17.253.31.138
+17.253.21.133
+17.253.21.142
 
 # Apple — init-s01st-lb.push-apple.com.akadns.net
-17.253.31.131
-17.253.31.196
+17.253.21.131
+17.253.21.133
 
 # Apple — init-s01st.push.apple.com
-17.253.31.139
-17.253.31.142
+17.253.21.136
+17.253.21.144
 
 # Apple — init.ess.apple.com
-17.253.31.133
-17.253.31.134
-17.253.31.136
-17.253.31.138
+17.253.21.131
+17.253.21.140
+17.253.21.145
+17.253.21.149
 
 # Apple — init.gc-lb.apple.com.akadns.net
-23.46.216.87
-23.46.216.90
+23.218.216.140
+23.218.216.145
 
 # Apple — init.gc.apple.com
-23.46.216.87
-23.46.216.90
+23.218.216.140
+23.218.216.145
 
 # Apple — insidear.cn
 # (no public DNS addresses found)
@@ -3792,8 +3806,8 @@
 17.253.142.4
 
 # Apple — ipcdn.apple.com
-17.253.31.134
-17.253.31.138
+17.253.251.5
+17.253.251.6
 
 # Apple — iphine.com
 # (no public DNS addresses found)
@@ -3808,8 +3822,8 @@
 # (no public DNS addresses found)
 
 # Apple — iphone-ld.apple.com
-17.253.31.196
-17.253.31.197
+17.253.251.5
+17.253.251.7
 
 # Apple — iphone-ld.origin-apple.com.akadns.net
 # (no public DNS addresses found)
@@ -4078,54 +4092,54 @@
 17.156.129.66
 
 # Apple — is1-ssl.mzstatic.com
-17.253.253.4
-17.253.253.6
-17.253.31.140
-17.253.31.142
+17.253.21.143
+17.253.21.151
+17.253.251.4
+17.253.251.7
 
 # Apple — is1.mzstatic.com
-23.11.232.117
-23.11.232.172
+23.15.3.132
+23.15.3.213
 
 # Apple — is2-ssl.mzstatic.com
-17.253.253.4
-17.253.253.6
-17.253.31.132
-17.253.31.133
+17.253.21.143
+17.253.21.151
+17.253.251.4
+17.253.251.7
 
 # Apple — is2.mzstatic.com
-23.11.232.117
-23.11.232.172
+23.15.3.132
+23.15.3.213
 
 # Apple — is3-ssl.mzstatic.com
-17.253.253.4
-17.253.253.5
-17.253.31.139
-17.253.31.198
+17.253.21.136
+17.253.21.140
+17.253.251.4
+17.253.251.6
 
 # Apple — is3.mzstatic.com
-23.11.232.117
-23.11.232.172
+23.15.3.132
+23.15.3.213
 
 # Apple — is4-ssl.mzstatic.com
-17.253.253.6
-17.253.253.8
-17.253.31.131
-17.253.31.138
+17.253.21.132
+17.253.21.156
+17.253.251.6
+17.253.251.7
 
 # Apple — is4.mzstatic.com
-23.11.232.117
-23.11.232.172
+23.15.3.132
+23.15.3.213
 
 # Apple — is5-ssl.mzstatic.com
-17.253.253.4
-17.253.253.6
-17.253.31.140
-17.253.31.142
+17.253.21.136
+17.253.21.142
+17.253.251.4
+17.253.251.6
 
 # Apple — is5.mzstatic.com
-23.192.228.20
-23.192.228.8
+23.15.3.132
+23.15.3.213
 
 # Apple — ischool.com
 17.253.142.4
@@ -4267,8 +4281,8 @@
 # (no public DNS addresses found)
 
 # Apple — km.support.apple.com
-23.46.228.137
-23.46.228.145
+23.205.104.27
+23.205.104.34
 
 # Apple — kobbeatssbydredk.com
 # (no public DNS addresses found)
@@ -4301,7 +4315,7 @@
 17.253.142.4
 
 # Apple — lookup-api.apple.com.edgekey.net
-69.192.33.78
+184.30.71.140
 
 # Apple — lovebeatsdr.com
 # (no public DNS addresses found)
@@ -4475,31 +4489,34 @@
 # (no public DNS addresses found)
 
 # Apple — maps.apple.com
-23.213.230.21
-23.213.230.5
+23.15.3.19
+23.15.3.9
 
 # Apple — mask-api.icloud.com
-17.248.232.7
+17.248.228.12
+17.248.228.19
+17.248.228.27
+17.248.228.67
 
 # Apple — mask-h2.icloud.com
-17.248.242.100
-17.248.242.103
-17.248.242.105
-17.248.242.51
-17.248.242.68
-17.248.242.71
-17.250.48.44
-17.250.48.45
+17.248.169.132
+17.248.169.133
+17.248.169.135
+17.250.96.104
+17.250.96.116
+17.250.96.117
+17.250.96.118
+17.250.96.121
 
 # Apple — mask.icloud.com
-17.248.242.100
-17.248.242.101
-17.248.242.104
-17.248.242.105
-17.248.242.19
-17.248.242.50
-17.248.242.68
-17.248.242.70
+17.248.169.165
+17.248.169.166
+17.248.169.167
+17.248.169.196
+17.250.96.103
+17.250.96.109
+17.250.96.119
+17.250.96.99
 
 # Apple — mbeats-tech.com
 # (no public DNS addresses found)
@@ -4508,18 +4525,22 @@
 # (no public DNS addresses found)
 
 # Apple — mdmenrollment.apple.com
-17.248.232.7
+17.248.228.12
+17.248.228.19
+17.248.228.27
+17.248.228.69
+17.248.228.71
 
 # Apple — me.com
 17.253.142.4
 
 # Apple — mensura.cdn-apple.com
-17.253.31.132
-17.253.31.140
+17.253.21.143
+17.253.21.146
 
 # Apple — mesu-cdn.apple.com.akadns.net
-17.253.31.134
-17.253.31.139
+2.18.67.24
+23.15.3.208
 
 # Apple — mesu-china.apple.com.akadns.net
 111.1.56.68
@@ -4528,18 +4549,21 @@
 223.109.243.1
 
 # Apple — mesu.apple.com
-17.253.31.131
-17.253.31.142
+17.253.21.152
+17.253.21.157
 
 # Apple — metrics.icloud.com
-17.248.232.10
+17.248.202.128
+17.248.202.130
+17.248.202.29
+17.248.202.9
 
 # Apple — micstl.com
 # (no public DNS addresses found)
 
 # Apple — ml.cdn-apple.com
-17.253.31.134
-17.253.31.195
+17.253.21.134
+17.253.21.145
 
 # Apple — mmonsterheadphones.net
 # (no public DNS addresses found)
@@ -4865,8 +4889,8 @@
 # (no public DNS addresses found)
 
 # Apple — oscdn.apple.com
-23.11.232.184
-23.11.232.7
+23.15.3.157
+23.15.3.222
 
 # Apple — oscdn.origin-apple.com.akadns.net
 # (no public DNS addresses found)
@@ -4878,14 +4902,14 @@
 # (no public DNS addresses found)
 
 # Apple — p-events-delivery.akamaized.net
-23.11.232.104
-23.11.232.175
+23.15.3.138
+23.15.3.207
 
 # Apple — pancake.apple.com
-17.253.253.8
-17.253.253.9
-17.253.31.134
-17.253.31.141
+17.253.21.139
+17.253.21.155
+17.253.251.5
+17.253.251.7
 
 # Apple — pascherbeatsmonster.com
 # (no public DNS addresses found)
@@ -4894,8 +4918,8 @@
 # (no public DNS addresses found)
 
 # Apple — pba0.apple.com
-17.253.31.133
-17.253.31.141
+17.253.21.141
+17.253.21.145
 
 # Apple — perfectkickz.net
 162.255.119.44
@@ -4916,14 +4940,10 @@
 # (no public DNS addresses found)
 
 # Apple — pong.icloud.com
-172.224.172.67
-172.224.172.68
-172.224.172.70
-172.224.172.72
-172.224.172.73
-172.224.172.74
-172.224.172.75
-172.224.172.77
+17.248.202.128
+17.248.202.17
+17.248.202.29
+17.248.202.9
 
 # Apple — powerbeats2wireless.com
 # (no public DNS addresses found)
@@ -4938,14 +4958,21 @@
 17.253.142.4
 
 # Apple — probe.icloud.com
-17.159.18.7
+172.224.4.131
+172.224.4.132
+172.224.4.135
+172.224.4.138
+172.224.4.139
+172.224.4.140
+172.224.4.141
+172.224.4.142
 
 # Apple — probe.siri.apple.com
-54.71.177.201
+34.225.66.6
 
 # Apple — prod-support.apple-support.akadns.net
-23.46.228.137
-23.46.228.145
+23.205.104.26
+23.205.104.27
 
 # Apple — promonsterbeatsbydre.com
 # (no public DNS addresses found)
@@ -4954,8 +4981,8 @@
 # (no public DNS addresses found)
 
 # Apple — publicassets.cdn-apple.com
-17.253.31.132
-17.253.31.138
+17.253.21.141
+17.253.21.146
 
 # Apple — pullstring.net
 # (no public DNS addresses found)
@@ -5026,23 +5053,23 @@
 # (no public DNS addresses found)
 
 # Apple — s.mzstatic.com
-17.253.31.137
-17.253.31.196
+17.253.21.143
+17.253.21.146
 
 # Apple — s1.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — s2.mzstatic.com
-23.40.24.29
+23.222.124.30
 
 # Apple — s3.mzstatic.com
-23.40.24.29
+23.222.124.30
 
 # Apple — s4.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — s5.mzstatic.com
-23.45.136.27
+23.222.124.30
 
 # Apple — safebrowsing.apple
 # (no public DNS addresses found)
@@ -5077,34 +5104,37 @@
 13.59.48.42
 
 # Apple — sequoia.apple.com
-54.71.177.201
+34.225.66.6
 
 # Apple — services-apple.net
 # (no public DNS addresses found)
 
 # Apple — servicetalk.io
-3.163.24.111
-3.163.24.61
-3.163.24.7
-3.163.24.70
+3.167.112.30
+3.167.112.39
+3.167.112.4
+3.167.112.85
 
 # Apple — setup.icloud.com
-17.248.232.64
-17.248.232.65
-17.248.232.7
+17.248.228.12
+17.248.228.19
+17.248.228.27
+17.248.228.66
+17.248.228.68
+17.248.228.69
 
 # Apple — sh-pod1-smp-device.apple.com
-101.230.204.224
+47.100.252.244
 
 # Apple — sh-pod2-smp-device.apple.com
-101.230.204.226
+47.100.250.20
 
 # Apple — sh-pod3-smp-device.apple.com
 47.101.153.163
 
 # Apple — shazam-insights.cdn-apple.com
-17.253.31.132
-17.253.31.195
+17.253.21.135
+17.253.21.137
 
 # Apple — shazam.com
 35.244.183.82
@@ -5146,14 +5176,14 @@
 17.253.142.4
 
 # Apple — smp-device-content.apple.com
-17.253.31.131
-17.253.31.134
-17.253.31.137
-17.253.31.195
-17.253.5.136
-17.253.5.137
-17.253.5.139
-17.253.5.140
+17.253.127.132
+17.253.127.133
+17.253.127.134
+17.253.127.139
+17.253.21.136
+17.253.21.145
+17.253.21.148
+17.253.21.150
 
 # Apple — sneaker666.com
 # (no public DNS addresses found)
@@ -5181,33 +5211,33 @@
 216.40.34.41
 
 # Apple — static.gc.apple.com
-23.46.216.87
-23.46.216.90
+23.218.216.140
+23.218.216.145
 
 # Apple — stocks-sparkline-lb.apple.com.akadns.net
 # (no public DNS addresses found)
 
 # Apple — stocks-sparkline.apple.com
-23.46.228.135
-23.46.228.139
+23.218.218.143
+23.218.218.160
 
 # Apple — store.apple.com
-23.46.228.143
-23.46.228.144
+23.205.104.26
+23.205.104.34
 
 # Apple — store.apple.com.edgekey.net
-23.6.248.249
+104.94.123.228
 
 # Apple — store.apple.com.edgekey.net.globalredir.akadns.net
-23.6.248.249
+104.94.123.228
 
 # Apple — store.storeimages.apple.com.akadns.net
-23.11.232.28
-23.11.232.41
+23.15.3.212
+23.15.3.217
 
 # Apple — store.storeimages.cdn-apple.com
-23.11.232.28
-23.11.232.41
+23.15.3.212
+23.15.3.217
 
 # Apple — straightouttasomewhere.com
 17.33.192.145
@@ -5230,12 +5260,14 @@
 # (no public DNS addresses found)
 
 # Apple — support-china.apple-support.akadns.net
-23.46.228.137
-23.46.228.145
+23.205.104.26
+23.205.104.27
+23.205.104.34
 
 # Apple — support.apple.com
-23.46.228.137
-23.46.228.145
+23.205.104.26
+23.205.104.27
+23.205.104.34
 
 # Apple — sustainthesound.com
 # (no public DNS addresses found)
@@ -5244,27 +5276,27 @@
 # (no public DNS addresses found)
 
 # Apple — swallow-apple-com.v.aaplimg.com
-54.71.177.201
+34.225.66.6
 
 # Apple — swallow.apple.com
-54.71.177.201
+34.225.66.6
 
 # Apple — swcatalog-cdn.apple.com.akadns.net
-23.45.136.210
+23.222.124.243
 
 # Apple — swcatalog.apple.com
-23.218.185.8
+23.222.124.243
 
 # Apple — swcdn.apple.com
-17.253.31.137
-17.253.31.140
+17.253.21.131
+17.253.21.139
 
 # Apple — swcdn.g.aaplimg.com
-17.253.31.133
-17.253.31.140
+17.253.21.131
+17.253.21.133
 
 # Apple — swdist.apple.com
-23.218.185.8
+23.222.124.243
 
 # Apple — swdist.apple.com.akadns.net
 # (no public DNS addresses found)
@@ -5279,14 +5311,14 @@
 # (no public DNS addresses found)
 
 # Apple — swscan-cdn.apple.com.akadns.net
-23.40.24.236
+23.222.124.243
 
 # Apple — swscan.apple.com
-23.45.136.210
+23.222.124.243
 
 # Apple — sylvan.apple.com
-17.253.31.134
-17.253.31.196
+17.253.21.142
+17.253.21.144
 
 # Apple — szcheapmonsterheadphones.com
 # (no public DNS addresses found)
@@ -5325,7 +5357,7 @@
 39.105.137.138
 
 # Apple — tj-pod3-smp-device.apple.com
-60.29.205.100
+47.93.173.229
 
 # Apple — topbeatsbydrdreoutlet.com
 # (no public DNS addresses found)
@@ -5374,15 +5406,16 @@
 # (no public DNS addresses found)
 
 # Apple — updates-http.cdn-apple.com
-146.75.43.6
+17.253.21.148
+17.253.21.150
 
 # Apple — updates-http.cdn-apple.com.akadns.net
-17.253.31.132
-17.253.31.195
+17.253.21.131
+17.253.21.133
 
 # Apple — updates.cdn-apple.com
-17.253.31.135
-17.253.31.141
+17.253.21.137
+17.253.21.139
 
 # Apple — usa-beatsbydreheadphonesonsale.net
 # (no public DNS addresses found)
@@ -5413,46 +5446,45 @@
 122.246.1.130
 
 # Apple — weather-data.apple.com
-23.213.230.16
-23.213.230.17
-23.213.230.19
-23.213.230.20
-23.213.230.21
-23.213.230.25
-23.213.230.4
-23.213.230.5
-23.213.230.6
+23.15.3.10
+23.15.3.15
+23.15.3.18
+23.15.3.19
+23.15.3.21
+23.15.3.22
+23.15.3.24
+23.15.3.6
+23.15.3.7
 
 # Apple — weather-data.apple.com.akadns.net
-23.213.230.13
-23.213.230.14
-23.213.230.17
-23.213.230.19
-23.213.230.22
-23.213.230.4
-23.213.230.5
-23.213.230.6
-23.213.230.9
+23.213.158.68
+23.213.158.71
+23.213.158.72
+23.213.158.74
+23.213.158.75
+23.213.158.76
+23.213.158.78
+23.213.158.84
+23.213.158.88
 
 # Apple — weather-map.apple.com
-23.46.228.137
-23.46.228.144
-23.46.228.145
+23.223.247.202
+23.223.247.225
 
 # Apple — weather-map2.apple.com
-17.253.31.132
-17.253.31.137
+17.253.21.143
+17.253.21.150
 
 # Apple — weatherkit.apple.com
-23.213.230.16
-23.213.230.17
-23.213.230.19
-23.213.230.20
-23.213.230.21
-23.213.230.25
-23.213.230.4
-23.213.230.5
-23.213.230.6
+23.213.158.68
+23.213.158.71
+23.213.158.72
+23.213.158.74
+23.213.158.75
+23.213.158.76
+23.213.158.78
+23.213.158.84
+23.213.158.88
 
 # Apple — webkit.org
 17.33.192.58
@@ -5508,17 +5540,18 @@
 # (no public DNS addresses found)
 
 # Apple — www.apple.com
-23.40.25.24
+23.222.125.27
 
 # Apple — www.apple.com.edgekey.net
-23.40.25.24
+23.222.125.27
 
 # Apple — www.apple.com.edgekey.net.globalredir.akadns.net
-23.45.136.241
+23.222.125.27
 
 # Apple — www.support.apple.com
-23.46.228.137
-23.46.228.145
+23.205.104.27
+23.205.104.34
+23.205.104.41
 
 # Apple — wwwapple.com
 17.253.142.4
@@ -5578,10 +5611,10 @@
 # (no public DNS addresses found)
 
 # Apple — xp.apple.com
-17.253.253.6
-17.253.253.8
-17.253.31.136
-17.253.31.142
+17.253.21.136
+17.253.21.154
+17.253.251.4
+17.253.251.5
 
 # Apple — yourmonsterbeats.com
 # (no public DNS addresses found)

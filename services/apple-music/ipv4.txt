@@ -2,56 +2,55 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Apple Music — amp-api-edge.music.apple.com
-151.101.23.6
+146.75.39.6
 
 # Apple Music — amp-api.music.apple.com
-146.75.43.6
+146.75.39.6
 
 # Apple Music — aod-ssl.itunes.apple.com
-17.253.31.197
-17.253.31.198
+17.253.21.152
+17.253.21.154
 
 # Apple Music — aod.itunes.apple.com
-17.253.31.133
-17.253.31.137
+17.253.21.131
+17.253.21.137
 
 # Apple Music — applemusic.com
 17.253.142.4
 
 # Apple Music — audio-ssl.itunes.apple.com
-17.253.31.197
-17.253.31.198
+17.253.21.152
+17.253.21.153
 
 # Apple Music — audio.itunes.apple.com
-17.253.31.137
-17.253.31.142
+17.253.21.131
+17.253.21.133
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-23.46.228.140
-23.46.228.141
+23.62.230.38
+23.62.230.41
 
 # Apple Music — music.apple.com
-146.75.43.6
+23.222.124.30
 
 # Apple Music — musicstatus.music.apple.com
-23.213.230.21
-23.213.230.25
-23.213.230.9
+23.213.158.78
+23.213.158.89
 
 # Apple Music — mvod.itunes.apple.com
-17.253.31.132
-17.253.31.139
+17.253.21.131
+17.253.21.143
 
 # Apple Music — play.music.apple.com
-23.46.228.137
-23.46.228.139
+23.223.247.199
+23.223.247.205
 
 # Apple Music — speedysub.music.apple.com
-146.75.43.6
+146.75.39.6
 
 # Apple Music — streamingaudio.itunes.apple.com
-17.253.31.133
-17.253.31.136
+17.253.21.146
+17.253.21.149

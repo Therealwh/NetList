@@ -2,8 +2,8 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Akamai — akamai.com
-23.216.147.232
-23.216.147.235
+23.212.250.139
+23.212.250.148
 
 # Akamai — akamai.net
 # (no public DNS addresses found)
