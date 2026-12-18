@@ -1,9 +1,9 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Deezer — deezer.com
-18.160.10.36/32
-18.160.10.39/32
-18.160.10.84/32
-18.160.10.94/32
+13.249.141.108/32
+13.249.141.12/32
+13.249.141.91/32
+13.249.141.95/32
 
 # Deezer — dzcdn.net
 # (no public DNS addresses found)

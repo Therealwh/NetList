@@ -1,5 +1,6 @@
 # NetList seed candidates: Apple Music
 # Кандидаты для проверки: наличие домена в списке не подтверждает блокировку, доступность или принадлежность IP сервису.
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api.music.apple.com
 aod-ssl.itunes.apple.com

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "dataset": "netlist",
-  "generated_at": "2026-12-07T12:50:38+00:00",
+  "generated_at": "2026-12-18T09:17:35+00:00",
   "notice": "Кандидаты для проверки: наличие домена в списке не подтверждает блокировку, доступность или принадлежность IP сервису.",
   "counts": {
     "services": 280,
     "categories": 28,
-    "domains": 24158
+    "domains": 24159
   },
   "categories": [
     {
@@ -97,7 +97,7 @@
     {
       "id": "music",
       "services_count": 12,
-      "domains_count": 90
+      "domains_count": 91
     },
     {
       "id": "news_education",
@@ -2342,8 +2342,9 @@
     {
       "name": "Apple Music",
       "slug": "apple-music",
-      "primary_domain": "amp-api-edge.music.apple.com",
+      "primary_domain": "amp-api-edge.media.apple.com",
       "domains": [
+        "amp-api-edge.media.apple.com",
         "amp-api-edge.music.apple.com",
         "amp-api.music.apple.com",
         "aod-ssl.itunes.apple.com",
@@ -2360,7 +2361,7 @@
         "speedysub.music.apple.com",
         "streamingaudio.itunes.apple.com"
       ],
-      "domain_count": 15,
+      "domain_count": 16,
       "categories": [
         "music"
       ],

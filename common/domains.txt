@@ -1978,6 +1978,7 @@ xp.apple.com
 yourmonsterbeats.com
 
 # Service — Apple Music
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api.music.apple.com
 aod-ssl.itunes.apple.com

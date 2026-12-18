@@ -2,7 +2,7 @@
   "counts": {
     "services": 280,
     "categories": 28,
-    "domains": 24158
+    "domains": 24159
   },
   "services": {
     "1337x": {
@@ -51,7 +51,7 @@
       "domain_count": 1744
     },
     "apple-music": {
-      "domain_count": 15
+      "domain_count": 16
     },
     "arch-linux": {
       "domain_count": 1
