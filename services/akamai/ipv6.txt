@@ -2,8 +2,8 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Akamai — akamai.com
-2600:1404:1200:1d::1726:6f93
-2600:1404:1200:1d::1726:6f9e
+2600:1408:c400:c::17cd:689a
+2600:1408:c400:c::17cd:689b
 
 # Akamai — akamai.net
 # (no public DNS addresses found)
