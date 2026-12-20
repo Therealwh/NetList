@@ -1,15 +1,15 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # GitHub Pages — atom.io
-140.82.113.17/32
+140.82.114.17/32
 
 # GitHub Pages — dependabot.com
-140.82.113.18/32
+140.82.113.17/32
 
 # GitHub Pages — ghcr.io
-140.82.114.33/32
+140.82.112.33/32
 
 # GitHub Pages — git.io
-140.82.113.21/32
+140.82.114.22/32
 
 # GitHub Pages — github-atom-io-herokuapp-com.freetls.fastly.net
 140.248.150.79/32
@@ -18,14 +18,14 @@
 47.79.66.58/32
 
 # GitHub Pages — github-cloud.s3.amazonaws.com
-16.15.174.191/32
-16.15.174.205/32
-16.15.207.153/32
-16.15.236.197/32
-16.15.253.138/32
-16.182.32.218/32
-52.216.12.24/32
-52.216.34.66/32
+16.15.171.207/32
+16.15.244.120/32
+16.15.253.45/32
+16.182.99.2/32
+52.216.212.138/32
+52.217.227.170/32
+54.231.162.226/32
+54.231.227.2/32
 
 # GitHub Pages — github.blog
 185.199.108.105/32
@@ -34,10 +34,10 @@
 185.199.111.105/32
 
 # GitHub Pages — github.com
-140.82.114.3/32
+40.121.125.208/32
 
 # GitHub Pages — github.community
-140.82.114.17/32
+140.82.113.18/32
 
 # GitHub Pages — github.dev
 52.224.38.193/32
@@ -68,7 +68,7 @@
 140.82.114.18/32
 
 # GitHub Pages — githubhackathon.com
-140.82.114.17/32
+140.82.112.17/32
 
 # GitHub Pages — githubnext.com
 185.199.108.153/32
@@ -101,7 +101,7 @@
 185.199.111.153/32
 
 # GitHub Pages — npm.community
-140.82.114.17/32
+140.82.113.17/32
 
 # GitHub Pages — npmjs.com
 104.17.134.117/32
@@ -135,7 +135,7 @@
 # (no public DNS addresses found)
 
 # GitHub Pages — repo.new
-140.82.112.18/32
+140.82.114.18/32
 
 # GitHub Pages — thegithubshop.com
 23.227.38.65/32

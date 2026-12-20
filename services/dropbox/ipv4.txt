@@ -8,10 +8,10 @@
 162.125.6.14
 
 # Dropbox — api-content-eu.dropbox.com
-162.125.6.14
+162.125.9.14
 
 # Dropbox — api-content-jp.dropbox.com
-162.125.6.14
+162.125.9.14
 
 # Dropbox — api-content-photos.dropbox.com
 162.125.4.16
@@ -23,28 +23,28 @@
 162.125.4.14
 
 # Dropbox — api-content1-eu.dropbox.com
-162.125.6.14
+162.125.9.14
 
 # Dropbox — app.hellosign.com
-162.125.6.25
+162.125.9.25
 
 # Dropbox — bolt.dropbox.com
 162.125.21.3
 
 # Dropbox — content-au.dropboxapi.com
-162.125.9.14
+162.125.4.14
 
 # Dropbox — content-eu.dropboxapi.com
-162.125.9.14
+162.125.4.14
 
 # Dropbox — content-jp.dropboxapi.com
 162.125.6.14
 
 # Dropbox — content-uk.dropboxapi.com
-162.125.6.14
+162.125.9.14
 
 # Dropbox — content.dropboxapi.com
-162.125.6.14
+162.125.4.14
 
 # Dropbox — dash.ai
 3.170.42.114
@@ -56,10 +56,10 @@
 162.125.248.21
 
 # Dropbox — dl-au.dropbox.com
-162.125.9.15
+162.125.6.15
 
 # Dropbox — dl-au.dropboxusercontent.com
-162.125.9.15
+162.125.4.15
 
 # Dropbox — dl-client.dropbox.com
 # (no public DNS addresses found)
@@ -74,22 +74,22 @@
 162.125.6.15
 
 # Dropbox — dl-eu.dropboxusercontent.com
-162.125.6.15
+162.125.9.15
 
 # Dropbox — dl-jp.dropbox.com
-162.125.6.15
+162.125.4.15
 
 # Dropbox — dl-jp.dropboxusercontent.com
 162.125.9.15
 
 # Dropbox — dl-uk.dropbox.com
-162.125.9.15
-
-# Dropbox — dl-uk.dropboxusercontent.com
 162.125.6.15
 
+# Dropbox — dl-uk.dropboxusercontent.com
+162.125.4.15
+
 # Dropbox — dl-web-au.dropbox.com
-162.125.9.15
+162.125.4.15
 
 # Dropbox — dl-web-eu.dropbox.com
 162.125.9.15
@@ -104,7 +104,7 @@
 162.125.6.15
 
 # Dropbox — dl.dropbox.com
-162.125.9.15
+162.125.6.15
 
 # Dropbox — dl.dropboxusercontent.com
 162.125.6.15
@@ -165,10 +165,10 @@
 162.125.248.21
 
 # Dropbox — dropboxmail.com
-18.160.41.123
-18.160.41.51
-18.160.41.75
-18.160.41.92
+3.161.213.18
+3.161.213.29
+3.161.213.36
+3.161.213.9
 
 # Dropbox — dropboxpartners.com
 13.226.238.100
@@ -189,16 +189,16 @@
 # (no public DNS addresses found)
 
 # Dropbox — files-au.dropbox.com
-162.125.4.15
+162.125.9.15
 
 # Dropbox — files-eu.dropbox.com
-162.125.9.15
+162.125.4.15
 
 # Dropbox — files-jp.dropbox.com
 162.125.9.15
 
 # Dropbox — files-uk.dropbox.com
-162.125.4.15
+162.125.6.15
 
 # Dropbox — getdropbox.com
 162.125.248.21
@@ -219,11 +219,11 @@
 162.125.9.18
 
 # Dropbox — paper-attachments.s3.amazonaws.com
-16.15.0.133
-16.15.0.247
-16.15.4.147
-16.15.4.185
-16.15.4.204
-16.15.5.19
-52.219.117.2
-52.219.216.1
+16.15.0.117
+16.15.0.131
+16.15.0.40
+16.15.1.101
+16.15.4.169
+16.15.4.22
+16.15.5.194
+52.219.220.9

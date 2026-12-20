@@ -2,31 +2,31 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Facebook — aboutfacebook.com
-57.144.196.141
-
-# Facebook — accessfacebookfromschool.com
-57.144.196.141
-
-# Facebook — accountkit.com
 157.240.14.15
 
-# Facebook — acebooik.com
+# Facebook — accessfacebookfromschool.com
+157.240.14.15
+
+# Facebook — accountkit.com
 57.144.196.141
 
+# Facebook — acebooik.com
+157.240.14.15
+
 # Facebook — acebook.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — achat-followers-instagram.com
 57.144.196.141
 
 # Facebook — acheter-followers-instagram.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — acheterdesfollowersinstagram.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — acheterfollowersinstagram.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — advancediddetection.com
 157.240.14.15
@@ -35,7 +35,7 @@
 157.240.14.15
 
 # Facebook — askfacebook.org
-57.144.230.141
+157.240.14.15
 
 # Facebook — atdmt2.com
 157.240.14.15
@@ -44,16 +44,16 @@
 157.240.14.15
 
 # Facebook — atlasonepoint.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — atscaleconference.com
 192.0.66.56
 
 # Facebook — binoculus.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — bookstagram.com
-57.144.230.141
+57.144.196.141
 
 # Facebook — botorch.org
 185.199.108.153
@@ -72,7 +72,7 @@
 172.67.137.45
 
 # Facebook — buyingfacebooklikes.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — buyoculus.com
 57.144.196.141
@@ -87,7 +87,7 @@
 # (no public DNS addresses found)
 
 # Facebook — celebgramme.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — chickstagram.com
 157.240.14.15
@@ -96,10 +96,10 @@
 157.240.14.15
 
 # Facebook — click-url.com
-57.144.230.141
+57.144.196.141
 
 # Facebook — como-hackearfacebook.com
-157.240.14.15
+157.240.254.12
 
 # Facebook — componentkit.org
 104.21.50.31
@@ -109,10 +109,10 @@
 # (no public DNS addresses found)
 
 # Facebook — dacebook.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — dlfacebook.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — dotfacebook.com
 157.240.14.15
@@ -130,34 +130,34 @@
 # (no public DNS addresses found)
 
 # Facebook — f8.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — faacebok.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — faacebook.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — faasbook.com
 157.240.14.15
 
 # Facebook — facbebook.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — facbeok.com
-57.144.196.141
-
-# Facebook — facboo.com
-57.145.36.141
-
-# Facebook — facbook.com
-57.144.196.141
-
-# Facebook — facbool.com
 157.240.14.15
 
+# Facebook — facboo.com
+57.144.196.141
+
+# Facebook — facbook.com
+57.144.78.141
+
+# Facebook — facbool.com
+157.240.254.12
+
 # Facebook — facboox.com
-57.145.36.141
+57.144.78.141
 
 # Facebook — faccebook.com
 157.240.14.15
@@ -172,64 +172,64 @@
 57.144.78.141
 
 # Facebook — face-book.com
-57.145.36.141
+157.240.254.12
 
 # Facebook — faceabook.com
 157.240.14.15
 
 # Facebook — facebboc.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebbook.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebboook.com
 157.240.14.15
 
 # Facebook — facebcook.com
-157.240.14.15
-
-# Facebook — facebdok.com
-157.240.14.15
-
-# Facebook — facebgook.com
 57.144.196.141
 
-# Facebook — facebhook.com
+# Facebook — facebdok.com
+57.144.196.141
+
+# Facebook — facebgook.com
 157.240.14.15
+
+# Facebook — facebhook.com
+57.144.196.141
 
 # Facebook — facebkkk.com
 157.240.14.15
 
 # Facebook — facebo-ok.com
-157.240.14.15
+157.240.254.12
 
 # Facebook — faceboak.com
 157.240.14.15
 
 # Facebook — facebock.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — facebocke.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — facebof.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — faceboik.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — facebok.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebokbook.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebokc.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebokk.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebokok.com
 157.240.14.15
@@ -241,22 +241,22 @@
 157.240.14.15
 
 # Facebook — facebolk.com
-57.144.78.141
-
-# Facebook — facebomok.com
-57.144.78.141
-
-# Facebook — faceboo.com
 157.240.14.15
 
+# Facebook — facebomok.com
+157.240.14.15
+
+# Facebook — faceboo.com
+57.144.196.141
+
 # Facebook — facebooa.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — faceboob.com
 157.240.14.15
 
 # Facebook — faceboobok.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebooc.com
 157.240.14.15
@@ -265,7 +265,7 @@
 157.240.14.15
 
 # Facebook — facebood.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebooe.com
 157.240.14.15
@@ -274,28 +274,28 @@
 157.240.14.15
 
 # Facebook — facebooi.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — facebooik.com
 157.240.14.15
 
 # Facebook — facebooik.org
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebooj.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — facebook-corp.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebook-covid-19.com
 # (no public DNS addresses found)
 
 # Facebook — facebook-ebook.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebook-forum.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — facebook-hardware.com
 57.144.196.141
@@ -307,28 +307,28 @@
 157.240.14.15
 
 # Facebook — facebook-newsroom.com
-157.240.14.15
-
-# Facebook — facebook-newsroom.org
-57.144.230.141
-
-# Facebook — facebook-pmdcenter.com
 57.144.196.141
 
+# Facebook — facebook-newsroom.org
+57.144.196.141
+
+# Facebook — facebook-pmdcenter.com
+157.240.14.15
+
 # Facebook — facebook-pmdcenter.net
-57.145.36.141
+57.144.78.141
 
 # Facebook — facebook-pmdcenter.org
 57.144.78.141
 
 # Facebook — facebook-privacy.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — facebook-program.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — facebook-studio.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebook-support.org
 57.144.196.141
@@ -337,25 +337,25 @@
 157.240.14.15
 
 # Facebook — facebook-texas-holdem.net
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebook.br
 # (no public DNS addresses found)
 
 # Facebook — facebook.ca
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebook.cc
 57.144.78.141
 
 # Facebook — facebook.com
-57.144.196.1
+157.240.14.35
 
 # Facebook — facebook.design
 18.65.238.19
 
 # Facebook — facebook.hu
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebook.in
 157.240.14.15
@@ -364,40 +364,40 @@
 # (no public DNS addresses found)
 
 # Facebook — facebook.nl
-57.144.78.141
-
-# Facebook — facebook.org
 157.240.14.15
 
+# Facebook — facebook.org
+57.144.78.141
+
 # Facebook — facebook.se
-57.145.36.141
+57.144.78.141
 
 # Facebook — facebook.shop
 157.240.14.15
 
 # Facebook — facebook.tv
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebook.us
 157.240.14.15
 
 # Facebook — facebook.wang
-57.145.36.141
+57.144.78.141
 
 # Facebook — facebook123.org
 157.240.14.15
 
 # Facebook — facebook30.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebook30.net
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebook30.org
 157.240.14.15
 
 # Facebook — facebook4business.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — facebookads.com
 157.240.14.15
@@ -412,91 +412,91 @@
 157.240.14.15
 
 # Facebook — facebookappcenter.org
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookatschool.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — facebookawards.com
 157.240.14.15
 
 # Facebook — facebookblueprint.net
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebookbrand.com
-57.144.78.141
+57.144.252.141
 
 # Facebook — facebookbrand.net
-157.240.14.15
+57.144.78.141
 
 # Facebook — facebookcanadianelectionintegrityinitiative.com
 57.144.104.141
 
 # Facebook — facebookcareer.com
-57.144.230.141
+57.144.78.141
 
 # Facebook — facebookcheats.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookck.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookclub.com
 157.240.14.15
 
 # Facebook — facebookcom.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — facebookconnect.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebookconsultant.org
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookcoronavirus.com
 # (no public DNS addresses found)
 
 # Facebook — facebookcovers.org
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookcredits.info
-57.145.36.141
+157.240.14.15
 
 # Facebook — facebookdating.net
 157.240.14.15
 
 # Facebook — facebookdevelopergarage.com
-57.145.36.141
+57.144.196.141
 
 # Facebook — facebookdusexe.org
 57.144.78.141
 
 # Facebook — facebookemail.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — facebookenespanol.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookexchange.com
 157.240.14.15
 
 # Facebook — facebookexchange.net
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebookfacebook.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — facebookflow.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookgames.com
 157.240.14.15
 
 # Facebook — facebookgraphsearch.com
-57.145.36.141
+157.240.254.12
 
 # Facebook — facebookgraphsearch.info
-157.240.14.15
+57.144.78.141
 
 # Facebook — facebookgroups.com
 157.240.14.15
@@ -505,7 +505,7 @@
 157.240.14.15
 
 # Facebook — facebookhome.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookhome.info
 157.240.14.15
@@ -514,19 +514,19 @@
 157.240.14.15
 
 # Facebook — facebooki.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookinc.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookland.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebooklikeexchange.com
 157.240.14.15
 
 # Facebook — facebooklive.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebooklivestaging.net
 157.240.14.15
@@ -538,16 +538,16 @@
 157.240.14.15
 
 # Facebook — facebooklogin.info
-57.144.196.141
-
-# Facebook — facebookloginhelp.net
-57.144.196.141
-
-# Facebook — facebooklogs.com
 157.240.14.15
 
+# Facebook — facebookloginhelp.net
+157.240.14.15
+
+# Facebook — facebooklogs.com
+157.240.254.12
+
 # Facebook — facebookmail.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookmail.tv
 157.240.14.15
@@ -559,70 +559,70 @@
 57.144.78.141
 
 # Facebook — facebookmarketingpartner.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookmarketingpartners.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookmobile.com
-57.145.36.141
+57.144.196.141
 
 # Facebook — facebookmsn.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebooknews.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — facebooknfl.com
 57.144.196.141
 
 # Facebook — facebooknude.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookofsex.com
 157.240.14.15
 
 # Facebook — facebookook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — facebookpaper.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — facebookpay.com
 157.240.14.15
 
 # Facebook — facebookphonenumber.net
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookphoto.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookphotos.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebookpmdcenter.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebookpoke.net
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookpoke.org
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookpoker.info
-57.144.78.141
-
-# Facebook — facebookpokerchips.info
 157.240.14.15
 
+# Facebook — facebookpokerchips.info
+57.144.196.141
+
 # Facebook — facebookporn.net
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookporn.org
 157.240.14.15
 
 # Facebook — facebookporno.net
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookportal.com
 157.240.14.15
@@ -634,34 +634,34 @@
 57.144.78.141
 
 # Facebook — facebooksafety.com
-157.240.14.15
-
-# Facebook — facebooksecurity.net
 57.144.78.141
 
+# Facebook — facebooksecurity.net
+57.144.252.141
+
 # Facebook — facebookshop.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — facebooksignup.net
 157.240.14.15
 
 # Facebook — facebooksite.net
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebookstories.com
 157.240.14.15
 
 # Facebook — facebookstudios.net
-57.144.78.141
+57.144.196.141
 
 # Facebook — facebookstudios.org
 157.240.14.15
 
 # Facebook — facebooksupplier.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebooksuppliers.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookswagemea.com
 52.149.44.102
@@ -673,19 +673,19 @@
 157.240.14.15
 
 # Facebook — facebookthreads.net
-57.144.230.141
+157.240.254.12
 
 # Facebook — facebooktv.net
 57.144.196.141
 
 # Facebook — facebooktv.org
-157.240.14.15
+57.144.196.141
 
 # Facebook — facebookvacation.com
 157.240.14.15
 
 # Facebook — facebookw.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebookwork.com
 157.240.14.15
@@ -697,13 +697,13 @@
 157.240.14.15
 
 # Facebook — facebool.info
-57.144.230.141
+157.240.14.15
 
 # Facebook — facebooll.com
 157.240.14.15
 
 # Facebook — faceboom.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — faceboon.com
 157.240.14.15
@@ -712,7 +712,7 @@
 157.240.14.15
 
 # Facebook — faceboooik.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — faceboook.com
 157.240.14.15
@@ -721,16 +721,16 @@
 157.240.14.15
 
 # Facebook — faceboot.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — faceboox.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebopk.com
-57.144.230.141
+157.240.254.12
 
 # Facebook — facebpook.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — facebuk.com
 157.240.14.15
@@ -739,34 +739,34 @@
 157.240.14.15
 
 # Facebook — facebvook.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — facebyook.com
 157.240.14.15
 
 # Facebook — facebzook.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — facecbgook.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — facecbook.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — facecbook.org
-157.240.14.15
+57.144.78.141
 
 # Facebook — facecook.com
 157.240.14.15
 
 # Facebook — facecook.org
-157.240.14.15
+57.144.196.141
 
 # Facebook — facedbook.com
 157.240.14.15
 
 # Facebook — faceebok.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — faceebook.com
 157.240.14.15
@@ -790,10 +790,10 @@
 157.240.14.15
 
 # Facebook — faceook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — facerbooik.com
-57.145.36.141
+57.144.196.141
 
 # Facebook — facerbook.com
 157.240.14.15
@@ -802,13 +802,13 @@
 57.144.78.141
 
 # Facebook — facesounds.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — facetook.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — facevbook.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — facewbook.co
 157.240.14.15
@@ -817,22 +817,22 @@
 157.240.14.15
 
 # Facebook — facfacebook.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — facfebook.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — faciometrics.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — fackebook.com
 157.240.14.15
 
 # Facebook — facnbook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — facrbook.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — facvebook.com
 157.240.14.15
@@ -844,31 +844,31 @@
 157.240.14.15
 
 # Facebook — fadebook.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — faebok.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — faebook.com
 157.240.14.15
 
 # Facebook — faebookc.com
-57.144.78.141
+157.240.254.12
 
 # Facebook — faeboook.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — faecebok.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — faesebook.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — fafacebook.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — faicbooc.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — fasebokk.com
 57.144.196.141
@@ -877,7 +877,7 @@
 157.240.14.15
 
 # Facebook — faseboox.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — fasttext.cc
 104.21.47.198
@@ -887,22 +887,22 @@
 157.240.14.15
 
 # Facebook — faycbok.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — fb.careers
 # (no public DNS addresses found)
 
 # Facebook — fb.com
-57.144.78.1
+157.240.14.35
 
 # Facebook — fb.me
 157.240.14.35
 
 # Facebook — fbacebook.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — fbaddins.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — fbbmarket.com
 35.225.6.229
@@ -914,7 +914,7 @@
 # (no public DNS addresses found)
 
 # Facebook — fbcdn.com
-57.145.36.141
+57.144.78.141
 
 # Facebook — fbcdn.net
 57.144.78.1
@@ -923,10 +923,10 @@
 # (no public DNS addresses found)
 
 # Facebook — fbfeedback.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — fbhome.com
-57.144.196.141
+57.144.252.141
 
 # Facebook — fbidb.io
 104.21.37.209
@@ -942,17 +942,17 @@
 185.199.111.153
 
 # Facebook — fbinnovation.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — fblitho.com
 104.21.94.102
 172.67.222.89
 
 # Facebook — fbmarketing.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — fbmessenger.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — fbredex.com
 185.199.108.153
@@ -970,7 +970,7 @@
 # (no public DNS addresses found)
 
 # Facebook — fbsbx.com
-157.240.14.35
+57.144.196.1
 
 # Facebook — fbsbx.net
 157.240.14.15
@@ -988,13 +988,13 @@
 # (no public DNS addresses found)
 
 # Facebook — fburl.com
-57.144.78.146
+157.240.14.7
 
 # Facebook — fbworkmail.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — fcacebook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — fcaebook.com
 57.144.78.141
@@ -1015,34 +1015,34 @@
 57.144.78.141
 
 # Facebook — feacbook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — feacbooke.com
-57.144.78.141
-
-# Facebook — feacebook.com
-57.144.230.141
-
-# Facebook — fecbbok.com
-157.240.14.15
-
-# Facebook — fecbooc.com
-57.144.78.141
-
-# Facebook — fecbook.com
 57.144.196.141
 
-# Facebook — feceboock.com
+# Facebook — feacebook.com
 157.240.14.15
+
+# Facebook — fecbbok.com
+157.240.254.12
+
+# Facebook — fecbooc.com
+57.144.196.141
+
+# Facebook — fecbook.com
+57.144.78.141
+
+# Facebook — feceboock.com
+57.144.196.141
 
 # Facebook — fecebook.net
 157.240.14.15
 
 # Facebook — feceboox.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — fececbook.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — feook.com
 157.240.14.15
@@ -1057,13 +1057,13 @@
 57.144.196.141
 
 # Facebook — ffacebook.com
-157.240.14.15
-
-# Facebook — fgacebook.com
 57.144.78.141
 
+# Facebook — fgacebook.com
+157.240.14.15
+
 # Facebook — ficeboock.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — flow.dev
 # (no public DNS addresses found)
@@ -1078,7 +1078,7 @@
 # (no public DNS addresses found)
 
 # Facebook — fmcebook.com
-57.145.36.141
+57.144.196.141
 
 # Facebook — fnacebook.com
 157.240.14.15
@@ -1087,28 +1087,28 @@
 157.240.14.15
 
 # Facebook — fpacebook.com
-57.144.78.141
-
-# Facebook — fqcebook.com
 57.144.196.141
 
-# Facebook — fracebook.com
+# Facebook — fqcebook.com
 157.240.14.15
 
+# Facebook — fracebook.com
+57.144.196.141
+
 # Facebook — freeb.com
-57.144.230.141
+57.144.196.141
 
 # Facebook — freebasics.com
 157.240.14.36
 
 # Facebook — freebasics.net
-157.240.14.15
+57.144.196.141
 
 # Facebook — freebs.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — freefacebook.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — freefacebook.net
 157.240.14.15
@@ -1117,7 +1117,7 @@
 157.240.14.15
 
 # Facebook — freefblikes.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — freindfeed.com
 157.240.14.15
@@ -1132,55 +1132,55 @@
 157.240.14.15
 
 # Facebook — friendfed.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — friendfeed-api.com
 157.240.14.15
 
 # Facebook — friendfeed-media.com
-57.144.230.141
+57.144.196.141
 
 # Facebook — friendfeed.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — friendfeedmedia.com
 157.240.14.15
 
 # Facebook — fsacebok.com
-57.144.78.141
-
-# Facebook — fscebook.com
-57.144.230.141
-
-# Facebook — fundraisingwithfacebook.com
-57.144.78.141
-
-# Facebook — funnyfacebook.org
-57.144.196.141
-
-# Facebook — futureofbusinesssurvey.org
 157.240.14.15
 
+# Facebook — fscebook.com
+157.240.254.12
+
+# Facebook — fundraisingwithfacebook.com
+57.144.252.141
+
+# Facebook — funnyfacebook.org
+157.240.14.15
+
+# Facebook — futureofbusinesssurvey.org
+57.144.78.141
+
 # Facebook — gacebook.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — gameroom.com
 57.144.78.141
 
 # Facebook — gfacecbook.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — groups.com
 157.240.14.15
 
 # Facebook — hackerfacebook.com
-57.144.230.141
+57.144.78.141
 
 # Facebook — hackfacebook.com
 157.240.14.15
 
 # Facebook — hackfacebookid.com
-157.240.14.15
+57.144.252.141
 
 # Facebook — hacklang.org
 185.199.108.153
@@ -1195,7 +1195,7 @@
 185.199.111.153
 
 # Facebook — hifacebook.info
-157.240.14.15
+57.144.78.141
 
 # Facebook — howtohackfacebook-account.com
 # (no public DNS addresses found)
@@ -1204,19 +1204,19 @@
 157.240.14.15
 
 # Facebook — httpfacebook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — httpsfacebook.com
 157.240.14.15
 
 # Facebook — httpwwwfacebook.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — i.org
-57.145.36.141
+157.240.14.15
 
 # Facebook — ig.me
-57.144.78.34
+157.240.14.174
 
 # Facebook — igcdn.com
 # (no public DNS addresses found)
@@ -1231,22 +1231,22 @@
 57.144.196.141
 
 # Facebook — imtagram.com
-57.144.230.141
-
-# Facebook — instaadder.com
-57.144.196.141
-
-# Facebook — instachecker.com
-57.144.230.141
-
-# Facebook — instafallow.com
 57.144.78.141
 
-# Facebook — instafollower.com
+# Facebook — instaadder.com
 157.240.14.15
 
-# Facebook — instagainer.com
+# Facebook — instachecker.com
+157.240.14.15
+
+# Facebook — instafallow.com
 57.144.196.141
+
+# Facebook — instafollower.com
+57.144.196.141
+
+# Facebook — instagainer.com
+157.240.14.15
 
 # Facebook — instagda.com
 157.240.14.15
@@ -1255,34 +1255,34 @@
 157.240.14.15
 
 # Facebook — instagmania.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — instagor.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — instagr.am
-57.144.78.34
+157.240.14.174
 
 # Facebook — instagram-brand.com
 192.0.66.79
 
 # Facebook — instagram-engineering.com
-52.4.38.70
+52.5.181.79
 
 # Facebook — instagram-help.com
 157.240.14.15
 
 # Facebook — instagram-press.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — instagram-press.net
-157.240.14.15
+57.144.78.141
 
 # Facebook — instagram.com
 157.240.14.174
 
 # Facebook — instagramci.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — instagramcn.com
 157.240.14.15
@@ -1291,7 +1291,7 @@
 157.240.14.15
 
 # Facebook — instagramhashtags.net
-57.144.78.141
+157.240.14.15
 
 # Facebook — instagramhilecim.com
 157.240.14.15
@@ -1300,13 +1300,13 @@
 157.240.14.15
 
 # Facebook — instagramium.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — instagramizlenme.com
 157.240.14.15
 
 # Facebook — instagramkusu.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — instagramlogin.com
 157.240.14.15
@@ -1315,7 +1315,7 @@
 157.240.14.15
 
 # Facebook — instagramn.com
-57.145.36.141
+57.144.196.141
 
 # Facebook — instagrampartners.com
 157.240.14.15
@@ -1330,16 +1330,16 @@
 57.144.196.141
 
 # Facebook — instagramtakipcisatinal.net
-57.144.196.141
+157.240.14.15
 
 # Facebook — instagramtakiphilesi.com
 157.240.14.15
 
 # Facebook — instagramtips.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — instagramtr.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — instagran.com
 157.240.14.15
@@ -1351,31 +1351,31 @@
 157.240.14.15
 
 # Facebook — instagrm.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — instagtram.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — instagy.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — instamgram.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — instangram.com
 157.240.14.15
 
 # Facebook — instanttelegram.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — instaplayer.net
 157.240.14.15
 
 # Facebook — instastyle.tv
-157.240.14.15
+157.240.254.12
 
 # Facebook — instgram.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — intagram.com
 157.240.14.15
@@ -1384,10 +1384,10 @@
 157.240.14.15
 
 # Facebook — internet.org
-57.144.78.6
+157.240.14.36
 
 # Facebook — intgram.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — ip6.static.sl-reverse.com
 # (no public DNS addresses found)
@@ -1396,22 +1396,22 @@
 157.240.14.15
 
 # Facebook — klik.me
-157.240.14.15
+57.144.196.141
 
 # Facebook — liverail.com
-57.144.78.141
-
-# Facebook — liverail.tv
-57.144.78.141
-
-# Facebook — lnstagram-help.com
 157.240.14.15
 
+# Facebook — liverail.tv
+157.240.14.15
+
+# Facebook — lnstagram-help.com
+57.144.252.141
+
 # Facebook — login-account.net
-57.144.78.141
+57.144.252.141
 
 # Facebook — m.me
-57.144.230.141
+157.240.14.15
 
 # Facebook — makeitopen.com
 185.199.108.153
@@ -1426,34 +1426,34 @@
 57.144.196.141
 
 # Facebook — mcrouter.org
-57.144.230.141
+157.240.14.15
 
 # Facebook — messenger.com
-57.144.78.141
+57.144.252.141
 
 # Facebook — messengerdevelopers.com
-57.144.78.141
+57.144.252.141
 
 # Facebook — meta.com
-157.240.14.15
+157.240.254.12
 
 # Facebook — midentsolutions.com
 157.240.14.15
 
 # Facebook — mobilefacebook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — moneywithfacebook.com
 57.144.196.141
 
 # Facebook — myfbfans.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — nbabot.net
 157.240.14.15
 
 # Facebook — newsfeed.com
-57.144.78.141
+157.240.14.15
 
 # Facebook — nextstop.com
 157.240.14.15
@@ -1468,19 +1468,19 @@
 57.144.79.141
 
 # Facebook — oculus2014.com
-57.145.36.141
+57.144.196.141
 
 # Facebook — oculus3d.com
 69.195.124.86
 
 # Facebook — oculusblog.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — oculusbrand.com
-157.240.14.15
+57.144.78.141
 
 # Facebook — oculuscasino.net
-157.240.14.15
+57.144.196.141
 
 # Facebook — oculuscdn.com
 # (no public DNS addresses found)
@@ -1489,13 +1489,13 @@
 # (no public DNS addresses found)
 
 # Facebook — oculusdiving.com
-157.240.14.15
+157.240.254.12
 
 # Facebook — oculusforbusiness.com
 157.240.14.15
 
 # Facebook — oculusrift.com
-157.240.14.49
+57.144.197.141
 
 # Facebook — oculusvr.com
 157.240.14.49
@@ -1507,10 +1507,10 @@
 185.199.111.153
 
 # Facebook — oninstagram.com
-57.144.230.141
+157.240.14.15
 
 # Facebook — online-deals.net
-57.144.196.141
+157.240.14.15
 
 # Facebook — online-instagram.com
 157.240.14.15
@@ -1533,7 +1533,7 @@
 157.240.14.15
 
 # Facebook — powersunitedvr.com
-157.240.14.49
+57.144.197.141
 
 # Facebook — pyrobot.org
 104.21.73.186
@@ -1576,10 +1576,10 @@
 185.199.111.153
 
 # Facebook — shopfacebook.com
-57.144.230.141
+57.144.196.141
 
 # Facebook — sportsfacebook.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — sportstream.com
 # (no public DNS addresses found)
@@ -1594,25 +1594,25 @@
 185.199.111.153
 
 # Facebook — thefacebook.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — thefacebook.net
-157.240.14.15
+57.144.78.141
 
 # Facebook — thefind.com
-57.144.196.141
+157.240.254.12
 
 # Facebook — theinstagramhack.com
 # (no public DNS addresses found)
 
 # Facebook — toplayerserver.com
-57.145.36.141
+157.240.14.15
 
 # Facebook — viewpointsfromfacebook.com
 157.240.14.15
 
 # Facebook — wa.me
-157.240.14.52
+57.144.79.32
 
 # Facebook — web-instagram.net
 157.240.14.15
@@ -1621,55 +1621,55 @@
 157.240.14.15
 
 # Facebook — whatsapp-plus.me
-57.145.36.141
+157.240.14.15
 
 # Facebook — whatsapp-plus.net
-57.144.78.141
+157.240.14.15
 
 # Facebook — whatsapp.biz
 # (no public DNS addresses found)
 
 # Facebook — whatsapp.cc
-157.240.14.15
+157.240.254.12
 
 # Facebook — whatsapp.com
-57.144.197.32
+157.240.14.52
 
 # Facebook — whatsapp.info
 3.33.139.32
 
 # Facebook — whatsapp.net
-57.144.79.32
+157.240.14.52
 
 # Facebook — whatsapp.org
 # (no public DNS addresses found)
 
 # Facebook — whatsapp.tv
-57.145.36.141
+157.240.14.15
 
 # Facebook — whatsappbrand.com
 157.240.14.15
 
 # Facebook — whyfacebook.com
-157.240.14.15
+57.144.196.141
 
 # Facebook — workplace.com
 157.240.14.15
 
 # Facebook — workplaceusecases.com
-57.144.196.141
+157.240.14.15
 
 # Facebook — worldhack.com
-57.144.230.141
+57.144.78.141
 
 # Facebook — www-facebook.com
 157.240.14.15
 
 # Facebook — wwwfacebok.com
-57.144.196.141
+57.144.78.141
 
 # Facebook — wwwfacebook.com
-57.144.78.141
+57.144.196.141
 
 # Facebook — wwwinstagram.com
 157.240.14.15
@@ -1682,7 +1682,7 @@
 172.67.183.59
 
 # Facebook — zuckerberg.com
-57.144.230.141
+57.144.196.141
 
 # Facebook — zuckerberg.net
-57.144.78.141
+57.144.196.141

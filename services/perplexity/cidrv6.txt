@@ -7,5 +7,5 @@
 # (no public DNS addresses found)
 
 # Perplexity — pplx-res.cloudinary.com
-2600:1408:ec00:1081::523/128
-2600:1408:ec00:1088::523/128
+2600:1408:c400:385::523/128
+2600:1408:c400:386::523/128
