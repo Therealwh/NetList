@@ -23,7 +23,7 @@
 # Discord — discord-attachments-uploads-prd.storage.googleapis.com
 2607:f8b0:4004:c17::cf
 2607:f8b0:4004:c19::cf
-2607:f8b0:4004:c1d::cf
+2607:f8b0:4004:c1b::cf
 2607:f8b0:4004:c23::cf
 
 # Discord — discord.co
@@ -81,7 +81,7 @@
 # (no public DNS addresses found)
 
 # Discord — discordapp.page.link
-2607:f8b0:4004:c23::84
+2607:f8b0:4004:c1f::84
 
 # Discord — discordcdn.com
 # (no public DNS addresses found)

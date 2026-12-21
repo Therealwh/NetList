@@ -5,7 +5,7 @@
 151.101.1.91
 
 # Mozilla — ads.mozilla.org
-146.75.29.91
+146.75.37.91
 
 # Mozilla — bugzilla.org
 104.21.65.126
@@ -45,8 +45,8 @@
 18.160.41.80
 
 # Mozilla — incoming-telemetry.thunderbird.net
-52.55.144.153
-98.87.209.196
+3.211.227.20
+44.218.216.166
 
 # Mozilla — incoming.telemetry.mozilla.org
 34.54.185.247
