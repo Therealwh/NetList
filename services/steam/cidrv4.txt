@@ -3,20 +3,20 @@
 # (no public DNS addresses found)
 
 # Steam — alibaba.cdn.steampipe.steamcontent.com
-3.162.130.132/32
-3.162.130.148/32
-3.162.130.202/32
-3.162.130.40/32
+18.238.213.114/32
+18.238.213.135/32
+18.238.213.178/32
+18.238.213.205/32
 
 # Steam — cdn-ali.content.steamchina.com
-39.91.180.35/32
-39.91.180.36/32
-39.91.180.37/32
-39.91.180.38/32
-39.91.180.39/32
-39.91.180.40/32
-39.91.180.41/32
-39.91.180.42/32
+117.162.47.161/32
+117.162.47.162/32
+117.162.47.163/32
+117.162.47.164/32
+117.162.47.165/32
+117.162.47.166/32
+117.162.47.167/32
+117.162.47.168/32
 
 # Steam — cdn-qc.content.steamchina.com
 113.56.212.91/32
@@ -27,8 +27,8 @@
 42.4.56.98/32
 
 # Steam — cdn-ws.content.steamchina.com
-138.113.128.105/32
-157.185.179.22/32
+138.113.128.124/32
+38.109.251.3/32
 
 # Steam — csgo.wmsj.cn
 # (no public DNS addresses found)
@@ -43,19 +43,19 @@
 # (no public DNS addresses found)
 
 # Steam — dota2.com
-104.96.221.51/32
-104.96.221.59/32
+23.53.122.70/32
+23.53.122.76/32
 
 # Steam — dota2.wmsj.cn
 # (no public DNS addresses found)
 
 # Steam — edge.steam-dns.top.comcast.net
-69.241.49.102/32
-69.241.85.133/32
-69.241.85.138/32
-69.241.85.140/32
-69.241.85.161/32
-69.241.85.166/32
+96.96.211.22/32
+96.96.211.27/32
+96.96.211.34/32
+96.96.211.4/32
+96.96.211.45/32
+96.96.211.6/32
 
 # Steam — f3b7q2p3.ssl.hwcdn.net
 # (no public DNS addresses found)
@@ -69,20 +69,20 @@
 172.64.148.24/32
 
 # Steam — lv.queniujq.cn
-218.244.8.21/32
-218.244.8.22/32
-218.244.8.23/32
-218.244.8.24/32
-218.244.8.25/32
-218.244.8.26/32
-218.244.8.27/32
-218.244.8.28/32
+223.109.73.28/32
+223.109.73.29/32
+223.109.73.30/32
+223.109.73.31/32
+223.109.73.32/32
+223.109.73.33/32
+223.109.73.58/32
+223.109.73.59/32
 
 # Steam — playartifact.com
 172.234.232.226/32
 
 # Steam — s.team
-2.23.136.4/32
+23.209.28.90/32
 
 # Steam — st.dl.bscstorage.net
 171.105.185.65/32
@@ -107,7 +107,7 @@
 # (no public DNS addresses found)
 
 # Steam — steam-chat.com
-23.35.28.216/32
+184.30.152.223/32
 
 # Steam — steam.apac.qtlglb.com
 # (no public DNS addresses found)
@@ -134,15 +134,15 @@
 # (no public DNS addresses found)
 
 # Steam — steam.tv
-23.35.28.216/32
+184.30.152.223/32
 
 # Steam — steambroadcast.akamaized.net
-23.218.218.74/32
-23.218.218.77/32
+23.44.175.70/32
+23.44.175.76/32
 
 # Steam — steamcdn-a.akamaihd.net
-23.199.55.31/32
-23.199.55.44/32
+23.44.175.70/32
+23.44.175.81/32
 
 # Steam — steamcloudsweden.blob.core.windows.net
 20.209.216.97/32
@@ -150,19 +150,19 @@
 20.60.253.225/32
 
 # Steam — steamcommunity-a.akamaihd.net
-23.205.105.138/32
-23.205.105.152/32
+23.46.228.10/32
+23.46.228.12/32
 
 # Steam — steamcommunity-a.akamaihd.net.edgesuite.net
-173.223.163.205/32
-173.223.163.219/32
+23.53.122.146/32
+23.53.122.152/32
 
 # Steam — steamcommunity.com
-23.35.28.216/32
+184.30.152.223/32
 
 # Steam — steamconnecttest.com
-173.223.163.211/32
-173.223.163.212/32
+23.44.175.69/32
+23.44.175.70/32
 
 # Steam — steamcontent.com
 # (no public DNS addresses found)
@@ -171,30 +171,30 @@
 # (no public DNS addresses found)
 
 # Steam — steamdeck.com
-104.96.221.64/32
-104.96.221.67/32
+23.53.122.73/32
+23.53.122.78/32
 
 # Steam — steamgames.com
-2.23.136.4/32
+23.54.38.48/32
 
 # Steam — steammobile.akamaized.net
-23.223.247.210/32
-23.223.247.212/32
+23.53.122.132/32
+23.53.122.135/32
 
 # Steam — steampipe-kr.akamaized.net
-23.15.3.139/32
-23.15.3.146/32
+23.11.232.122/32
+23.11.232.123/32
 
 # Steam — steampipe-partner.akamaized.net
-23.218.216.139/32
-23.218.216.148/32
+23.44.175.73/32
+23.44.175.78/32
 
 # Steam — steampipe.akamaized.net
-23.218.216.133/32
-23.218.216.146/32
+23.44.175.70/32
+23.44.175.76/32
 
 # Steam — steampowered.com
-2.23.136.4/32
+23.54.38.48/32
 
 # Steam — steampowered.com.8686c.com
 # (no public DNS addresses found)
@@ -213,8 +213,8 @@
 # (no public DNS addresses found)
 
 # Steam — steamstore-a.akamaihd.net
-23.205.105.140/32
-23.205.105.148/32
+23.44.175.68/32
+23.44.175.77/32
 
 # Steam — steamugcquincy.blob.core.windows.net
 135.130.16.65/32
@@ -226,36 +226,37 @@
 172.67.206.131/32
 
 # Steam — steamusercontent-a.akamaihd.net
-23.205.105.135/32
-23.205.105.171/32
+23.46.228.6/32
+23.46.228.9/32
 
 # Steam — steamuserimages-a.akamaihd.net
-23.205.105.140/32
-23.205.105.159/32
+23.44.175.73/32
+23.44.175.78/32
 
 # Steam — steamvideo-a.akamaihd.net
-23.218.217.43/32
-23.218.217.49/32
+23.212.62.77/32
+23.212.62.79/32
 
 # Steam — underlords.com
-2.23.136.4/32
+23.209.28.90/32
 
 # Steam — valve.net
 # (no public DNS addresses found)
 
 # Steam — valvesoftware.com
-23.53.11.167/32
-23.53.11.172/32
+184.30.150.145/32
+184.30.150.80/32
+184.30.150.81/32
 
 # Steam — wmsjsteam.com
 # (no public DNS addresses found)
 
 # Steam — xz.pphimalayanrt.com
-159.226.227.20/32
-159.226.227.27/32
-159.226.227.28/32
-159.226.227.29/32
-159.226.227.30/32
-159.226.227.31/32
-159.226.227.64/32
-159.226.227.65/32
+101.71.84.144/32
+101.71.84.145/32
+101.71.84.146/32
+101.71.84.147/32
+101.71.84.160/32
+101.71.84.161/32
+101.71.84.162/32
+101.71.84.163/32

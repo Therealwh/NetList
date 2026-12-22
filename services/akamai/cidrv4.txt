@@ -1,7 +1,7 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Akamai — akamai.com
-23.43.85.35/32
-23.43.85.40/32
+23.46.228.175/32
+23.46.228.176/32
 
 # Akamai — akamai.net
 # (no public DNS addresses found)

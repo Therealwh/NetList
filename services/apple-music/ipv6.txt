@@ -2,58 +2,62 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Apple Music — amp-api-edge.media.apple.com
-2a04:4e42:95::774
+2a04:4e42:7a::774
 
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:95::774
+2a04:4e42:7a::774
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:95::774
+2a04:4e42:7a::774
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a10:f000::151
-2620:149:a10:f000::155
+2620:149:a06:f000::197
+2620:149:a06:f000::198
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a10:f000::138
-2620:149:a10:f000::141
+2620:149:a06:f000::137
+2620:149:a06:f000::142
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
-2620:149:a10:f000::156
-2620:149:a10:f000::157
+2620:149:a06:f000::197
+2620:149:a06:f000::198
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a10:f000::131
-2620:149:a10:f000::137
+2620:149:a06:f000::136
+2620:149:a06:f000::140
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1408:a:54::170f:306
-2600:1408:a:54::170f:30a
+2600:1409:9800:e3::172e:e40b
+2600:1409:9800:e3::172e:e410
 
 # Apple Music — music.apple.com
-2a04:4e42:95::774
+2600:1409:3c00:a80::2a1
+2600:1409:3c00:a88::2a1
+2600:1409:3c00:a89::2a1
+2600:1409:3c00:a8e::2a1
+2600:1409:3c00:a8f::2a1
 
 # Apple Music — musicstatus.music.apple.com
-2600:1408:a:5d::17df:f7ce
-2600:1408:a:5d::17df:f7d2
+2600:1409:9800:e1::172e:e44b
+2600:1409:9800:e1::172e:e44e
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a10:f000::132
-2620:149:a10:f000::141
+2620:149:a06:f000::132
+2620:149:a06:f000::136
 
 # Apple Music — play.music.apple.com
-2600:1408:a:53::170f:354
-2600:1408:a:53::170f:35a
+2600:1409:9800:e3::172e:e405
+2600:1409:9800:e3::172e:e40f
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:95::774
+2a04:4e42:5::774
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a10:f000::145
-2620:149:a10:f000::150
+2620:149:a06:f000::131
+2620:149:a06:f000::137

@@ -2,7 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # HDRezka — hdrezka.ag
-82.221.104.146
+179.43.189.163
 
 # HDRezka — hdrezka.me
 82.221.104.147

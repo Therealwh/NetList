@@ -1,6 +1,6 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # HDRezka — hdrezka.ag
-82.221.104.146/32
+179.43.189.163/32
 
 # HDRezka — hdrezka.me
 82.221.104.147/32

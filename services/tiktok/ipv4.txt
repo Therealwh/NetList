@@ -14,14 +14,8 @@
 # (no public DNS addresses found)
 
 # TikTok — capcut.com
-23.205.106.68
-23.205.106.73
-23.205.106.74
-23.205.106.81
-23.205.106.86
-23.205.106.87
-23.205.106.89
-23.205.106.90
+23.59.88.13
+23.59.88.2
 
 # TikTok — capcutapi.com
 # (no public DNS addresses found)
@@ -45,16 +39,16 @@
 # (no public DNS addresses found)
 
 # TikTok — lf16-effectcdn.byteeffecttos-g.com
-23.205.105.166
-23.205.105.175
+23.46.228.13
+23.46.228.17
 
 # TikTok — lf16-pkgcdn.pitaya-clientai.com
-23.15.3.74
-23.15.3.84
+23.46.228.10
+23.46.228.15
 
 # TikTok — marscode.com
-2.18.67.6
-23.15.3.141
+23.213.230.13
+23.213.230.9
 
 # TikTok — muscdn.com
 # (no public DNS addresses found)
@@ -63,36 +57,36 @@
 # (no public DNS addresses found)
 
 # TikTok — p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
-23.205.105.146
-23.205.105.186
+23.44.175.76
+23.44.175.77
 
 # TikTok — p16-tiktokcdn-com.akamaized.net
-23.15.3.69
-23.15.3.85
+23.46.228.4
+23.46.228.9
 
 # TikTok — roovza-launches.appsflyersdk.com
-3.167.42.171
-3.167.42.204
-3.167.42.35
-3.167.42.79
+108.138.101.156
+108.138.101.227
+108.138.101.41
+108.138.101.82
 
 # TikTok — roovza.inapps.appsflyersdk.com
-13.226.209.114
-13.226.209.116
-13.226.209.50
-13.226.209.66
+3.175.34.107
+3.175.34.125
+3.175.34.31
+3.175.34.39
 
 # TikTok — roovza.launches.appsflyersdk.com
-3.170.42.120
-3.170.42.34
-3.170.42.40
-3.170.42.99
+108.138.94.10
+108.138.94.104
+108.138.94.121
+108.138.94.93
 
 # TikTok — roovza.skadsdk.appsflyersdk.com
-13.226.209.26
-13.226.209.55
-13.226.209.65
-13.226.209.74
+18.238.217.100
+18.238.217.105
+18.238.217.38
+18.238.217.93
 
 # TikTok — sgpstatp.com
 # (no public DNS addresses found)
@@ -104,12 +98,11 @@
 # (no public DNS addresses found)
 
 # TikTok — tiktok.com
-23.212.251.142
-23.212.251.149
-23.212.251.150
-23.212.251.152
-23.212.251.154
-23.212.251.155
+23.216.147.226
+23.216.147.230
+23.216.147.233
+23.216.147.237
+23.216.147.241
 
 # TikTok — tiktok.org
 104.21.0.123
@@ -131,26 +124,26 @@
 # (no public DNS addresses found)
 
 # TikTok — tiktokv.com
-23.49.248.13
-23.49.248.15
-23.49.248.16
-23.49.248.19
-23.49.248.35
-23.49.248.4
-23.49.248.40
-23.49.248.8
-23.49.248.9
+104.98.117.10
+104.98.117.18
+104.98.117.19
+104.98.117.26
+104.98.117.27
+104.98.117.35
+104.98.117.56
+104.98.117.57
+104.98.117.64
 
 # TikTok — tiktokv.us
 # (no public DNS addresses found)
 
 # TikTok — trae-api-sg.mchost.guru
-2.18.67.2
-2.18.67.207
+23.213.230.12
+23.213.230.6
 
 # TikTok — trae.ai
-23.193.201.210
-23.219.161.100
+23.1.255.197
+23.1.255.199
 
 # TikTok — ttwebview.com
 # (no public DNS addresses found)
