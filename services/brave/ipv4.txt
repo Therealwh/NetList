@@ -2,13 +2,13 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Brave — brave.com
-3.169.173.105
-3.169.173.113
-3.169.173.21
-3.169.173.53
+52.84.127.41
+52.84.127.61
+52.84.127.66
+52.84.127.94
 
 # Brave — search.brave.com
-3.169.173.110
-3.169.173.24
-3.169.173.56
-3.169.173.70
+143.204.204.31
+143.204.204.45
+143.204.204.49
+143.204.204.57

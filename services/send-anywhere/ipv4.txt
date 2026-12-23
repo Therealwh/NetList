@@ -2,7 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Send Anywhere — send-anywhere.com
-143.204.160.117
-143.204.160.120
-143.204.160.3
-143.204.160.89
+13.225.47.110
+13.225.47.32
+13.225.47.61
+13.225.47.68

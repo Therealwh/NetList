@@ -2,10 +2,10 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Deezer — deezer.com
-3.163.158.102
-3.163.158.51
-3.163.158.77
-3.163.158.83
+99.86.77.31
+99.86.77.5
+99.86.77.86
+99.86.77.92
 
 # Deezer — dzcdn.net
 # (no public DNS addresses found)
