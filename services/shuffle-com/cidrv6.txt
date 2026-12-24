@@ -16,8 +16,7 @@
 # (no public DNS addresses found)
 
 # shuffle.com — api.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — betradar-websocket.shuffle.com
 # (no public DNS addresses found)
@@ -53,15 +52,13 @@
 2606:4700:3108::ac42:2b8d/128
 
 # shuffle.com — kyc.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — landing.shuffle.com
 # (no public DNS addresses found)
 
 # shuffle.com — lottery.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — metabase.shuffle.com
 # (no public DNS addresses found)
@@ -85,8 +82,7 @@
 2606:4700:3108::ac42:2b8d/128
 
 # shuffle.com — reader.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — shfl-jp.shuffle.com
 2606:4700:4401::ac40:93d1/128
@@ -105,20 +101,16 @@
 2606:4700:3108::ac42:2b8d/128
 
 # shuffle.com — sports-main.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — sports-subscription.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — sports.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — stable-subscription.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — subscription-sports-temp.shuffle.com
 # (no public DNS addresses found)
@@ -127,8 +119,7 @@
 # (no public DNS addresses found)
 
 # shuffle.com — subscription.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — subscription2.shuffle.com
 2606:4700:3108::ac42:2873/128

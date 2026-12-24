@@ -8,14 +8,14 @@
 # (no public DNS addresses found)
 
 # Binance — binance.com
-13.193.183.25
-52.194.135.8
-54.64.151.103
+13.230.188.83
+18.180.134.148
+35.76.39.99
 
 # Binance — binance.me
-13.193.183.25
-52.194.135.8
-54.64.151.103
+13.230.188.83
+18.180.134.148
+35.76.39.99
 
 # Binance — binancecnt.com
 # (no public DNS addresses found)
@@ -30,7 +30,8 @@
 # (no public DNS addresses found)
 
 # Binance — bnbzh.ac
-54.215.31.113
+104.21.83.36
+172.67.211.37
 
 # Binance — bntrace.com
 # (no public DNS addresses found)
@@ -39,19 +40,19 @@
 # (no public DNS addresses found)
 
 # Binance — saasexch.com
-13.226.53.30
-13.226.53.38
-13.226.53.4
-13.226.53.59
+3.162.125.108
+3.162.125.117
+3.162.125.128
+3.162.125.5
 
 # Binance — zftksc.cdn-settings.appsflyersdk.com
-13.227.87.108
-13.227.87.111
-13.227.87.67
-13.227.87.75
+18.67.76.123
+18.67.76.27
+18.67.76.43
+18.67.76.7
 
 # Binance — zftksc.launches.appsflyersdk.com
-13.249.141.28
-13.249.141.62
-13.249.141.65
-13.249.141.81
+3.170.42.120
+3.170.42.34
+3.170.42.40
+3.170.42.99

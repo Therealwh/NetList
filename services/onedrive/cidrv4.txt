@@ -9,25 +9,18 @@
 # (no public DNS addresses found)
 
 # OneDrive — oneclient.sfx.ms
-23.220.206.4/32
-23.220.206.46/32
-23.220.206.5/32
-23.220.206.52/32
-23.220.206.63/32
-23.220.206.66/32
-23.220.206.72/32
-23.220.206.74/32
-23.220.206.75/32
+23.218.218.19/32
+23.218.218.24/32
 
 # OneDrive — onedrive.com
-52.182.212.209/32
+40.76.161.136/32
 
 # OneDrive — onedrive.live.com
 13.107.137.11/32
 13.107.139.11/32
 
 # OneDrive — photos.live.com
-20.84.251.247/32
+20.242.162.1/32
 
 # OneDrive — sharepoint.com
 13.107.136.10/32
@@ -37,14 +30,14 @@
 65.55.93.60/32
 
 # OneDrive — skydrive.wns.windows.com
-20.59.87.227/32
+104.208.203.89/32
 
 # OneDrive — spoprod-a.akamaihd.net
-23.33.22.142/32
-23.33.22.150/32
+23.218.218.144/32
+23.218.218.179/32
 
 # OneDrive — storage.live.com
-168.62.7.82/32
+168.62.216.242/32
 
 # OneDrive — storage.msn.com
 150.171.22.11/32

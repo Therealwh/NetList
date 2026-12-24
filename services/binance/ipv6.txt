@@ -26,7 +26,8 @@
 # (no public DNS addresses found)
 
 # Binance — bnbzh.ac
-# (no public DNS addresses found)
+2606:4700:3031::6815:5324
+2606:4700:3031::ac43:d325
 
 # Binance — bntrace.com
 # (no public DNS addresses found)
@@ -38,14 +39,14 @@
 # (no public DNS addresses found)
 
 # Binance — zftksc.cdn-settings.appsflyersdk.com
-2600:9000:207c:4a00:f:3bf0:f080:93a1
-2600:9000:207c:5800:f:3bf0:f080:93a1
-2600:9000:207c:6000:f:3bf0:f080:93a1
-2600:9000:207c:6c00:f:3bf0:f080:93a1
-2600:9000:207c:7800:f:3bf0:f080:93a1
-2600:9000:207c:b400:f:3bf0:f080:93a1
-2600:9000:207c:c200:f:3bf0:f080:93a1
-2600:9000:207c:d400:f:3bf0:f080:93a1
+2600:9000:2305:200:f:3bf0:f080:93a1
+2600:9000:2305:2200:f:3bf0:f080:93a1
+2600:9000:2305:4400:f:3bf0:f080:93a1
+2600:9000:2305:4e00:f:3bf0:f080:93a1
+2600:9000:2305:5a00:f:3bf0:f080:93a1
+2600:9000:2305:800:f:3bf0:f080:93a1
+2600:9000:2305:9200:f:3bf0:f080:93a1
+2600:9000:2305:9c00:f:3bf0:f080:93a1
 
 # Binance — zftksc.launches.appsflyersdk.com
 # (no public DNS addresses found)
