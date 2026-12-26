@@ -39,9 +39,9 @@
 172.65.90.23
 
 # ChatGPT — browser-intake-datadoghq.com
-3.233.158.24
-3.233.158.25
-3.233.158.26
+3.233.158.111
+3.233.158.112
+3.233.158.114
 
 # ChatGPT — cdn.oaistatic.com
 104.18.41.158
@@ -146,10 +146,10 @@
 172.64.154.211
 
 # ChatGPT — openaiapi-site.azureedge.net
-150.171.110.195
+150.171.110.210
 
 # ChatGPT — openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-150.171.110.194
+150.171.110.209
 
 # ChatGPT — openaicom.imgix.net
 140.248.146.208
@@ -162,12 +162,12 @@
 172.64.154.211
 
 # ChatGPT — production-openaicom-storage.azureedge.net
-150.171.110.195
+150.171.110.211
 
 # ChatGPT — segment.io
-32.185.83.207
-44.227.108.247
-54.212.131.205
+32.187.18.76
+35.162.153.59
+52.34.190.120
 
 # ChatGPT — sentry.io
 34.111.148.117
@@ -186,8 +186,8 @@
 76.76.21.98
 
 # ChatGPT — stripe.com
-198.137.150.111
-198.202.176.111
+198.137.150.161
+198.202.176.161
 
 # ChatGPT — tcr9i.chat.openai.com
 104.18.33.45

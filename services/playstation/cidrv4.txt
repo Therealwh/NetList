@@ -4,14 +4,12 @@
 204.236.129.130/32
 52.52.81.241/32
 52.8.180.211/32
-52.9.76.11/32
-54.241.54.182/32
 
 # PlayStation — playstation.net
 # (no public DNS addresses found)
 
 # PlayStation — playstationnetwork.com
-184.24.58.3/32
+23.13.152.212/32
 
 # PlayStation — sony.com
 44.218.59.236/32

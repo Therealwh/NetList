@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "source": "Certificate Transparency via crt.sh",
-  "updated_at": "2026-12-25T09:59:36+00:00",
-  "roots_checked": 3,
+  "updated_at": "2026-12-26T09:33:28+00:00",
+  "roots_checked": 1,
   "roots_failed": [
     "CT lookup failed for 2nd-no.com: HTTP Error 502: Bad Gateway",
     "CT lookup failed for jsonl.co: HTTP Error 502: Bad Gateway",
-    "CT lookup failed for kinogo.online: HTTP Error 502: Bad Gateway",
-    "CT lookup failed for zref.pro: HTTP Error 404: Not Found"
+    "CT lookup failed for kinogo.online: The read operation timed out",
+    "CT lookup failed for onehop.ai: HTTP Error 502: Bad Gateway",
+    "CT lookup failed for routemux.com: HTTP Error 502: Bad Gateway",
+    "CT lookup failed for shuffle.com: HTTP Error 502: Bad Gateway"
   ],
   "domains": [
     {

@@ -2,17 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Google Cloud — cloud.google.com
-74.125.126.100
-74.125.126.101
-74.125.126.102
-74.125.126.113
-74.125.126.138
-74.125.126.139
+142.250.189.142
 
 # Google Cloud — googlecloud.com
-142.251.183.100
-142.251.183.101
-142.251.183.102
-142.251.183.113
-142.251.183.138
-142.251.183.139
+142.251.32.14
