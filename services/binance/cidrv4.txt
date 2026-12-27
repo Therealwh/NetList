@@ -38,10 +38,10 @@
 # (no public DNS addresses found)
 
 # Binance — saasexch.com
-13.226.53.30/32
-13.226.53.38/32
-13.226.53.4/32
-13.226.53.59/32
+18.172.134.100/32
+18.172.134.129/32
+18.172.134.18/32
+18.172.134.78/32
 
 # Binance — zftksc.cdn-settings.appsflyersdk.com
 13.227.87.108/32

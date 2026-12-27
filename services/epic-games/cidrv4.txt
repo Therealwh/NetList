@@ -1,6 +1,6 @@
 # Exact IPv4 host routes (/32); not service-owned ranges.
 # Epic Games — battlebreakers.com
-184.195.32.41/32
+13.219.131.37/32
 34.237.7.62/32
 
 # Epic Games — eac-cdn.com
@@ -34,19 +34,19 @@
 18.160.249.67/32
 
 # Epic Games — paragon.com
-184.195.32.41/32
+13.219.131.37/32
 34.237.7.62/32
 
 # Epic Games — playparagon.com
-184.195.32.41/32
+13.219.131.37/32
 34.237.7.62/32
 
 # Epic Games — roborecall.com
-184.195.32.41/32
+13.219.131.37/32
 34.237.7.62/32
 
 # Epic Games — shadowcomplex.com
-184.195.32.41/32
+13.219.131.37/32
 34.237.7.62/32
 
 # Epic Games — spyjinx.com

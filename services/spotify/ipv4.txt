@@ -8,11 +8,11 @@
 140.248.146.248
 
 # Spotify — audio-ak-spotify-com.akamaized.net
-23.33.29.76
-23.33.29.87
+23.219.87.106
+23.219.87.68
 
 # Spotify — audio4-ak-spotify-com.akamaized.net
-23.192.220.133
+184.25.59.82
 23.192.220.201
 
 # Spotify — bloodhound.spotify.com
@@ -22,15 +22,15 @@
 # (no public DNS addresses found)
 
 # Spotify — cdn-spotify-experiments.conductrics.com
-185.152.66.247
+38.142.94.218
 
 # Spotify — heads-ak-spotify-com.akamaized.net
-23.1.254.201
-23.1.254.218
+23.32.45.18
+23.32.45.41
 
 # Spotify — heads4-ak-spotify-com.akamaized.net
-23.1.254.201
-23.1.254.218
+23.220.162.141
+23.220.162.149
 
 # Spotify — pscdn.co
 # (no public DNS addresses found)
