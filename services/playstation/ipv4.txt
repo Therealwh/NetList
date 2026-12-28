@@ -2,14 +2,14 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # PlayStation — playstation.com
-184.72.26.95
-52.8.8.200
+50.18.187.4
+52.9.66.248
 
 # PlayStation — playstation.net
 # (no public DNS addresses found)
 
 # PlayStation — playstationnetwork.com
-184.24.58.3
+23.13.152.212
 
 # PlayStation — sony.com
 44.218.59.236

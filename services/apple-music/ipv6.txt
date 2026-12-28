@@ -2,62 +2,62 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Apple Music — amp-api-edge.media.apple.com
-2a04:4e42:94::774
+2a04:4e42:95::774
 
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:94::774
+2a04:4e42:95::774
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:94::774
+2a04:4e42:95::774
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a32:f000::152
-2620:149:a32:f000::154
+2620:149:a10:f000::154
+2620:149:a10:f000::158
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a32:f000::147
-2620:149:a32:f000::150
+2620:149:a10:f000::136
+2620:149:a10:f000::148
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
-2620:149:a32:f000::151
-2620:149:a32:f000::198
+2620:149:a10:f000::156
+2620:149:a10:f000::158
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a32:f000::133
-2620:149:a32:f000::150
+2620:149:a10:f000::138
+2620:149:a10:f000::145
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1418:a000:9::1728:630e
-2600:1418:a000:9::1728:6314
+2600:1408:a:54::170f:306
+2600:1408:a:54::170f:30a
 
 # Apple Music — music.apple.com
-2600:1407:e800:b82::2a1
-2600:1407:e800:b89::2a1
-2600:1407:e800:b8b::2a1
-2600:1407:e800:b8f::2a1
-2600:1407:e800:b94::2a1
+2600:141b:f000:1784::2a1
+2600:141b:f000:1787::2a1
+2600:141b:f000:1789::2a1
+2600:141b:f000:1797::2a1
+2600:141b:f000:179f::2a1
 
 # Apple Music — musicstatus.music.apple.com
-2600:1418:a000:e::17c1:c8cb
-2600:1418:a000:e::17c1:c8d9
+2600:1402:b800:1a::6847:8fc6
+2600:1402:b800:1a::6847:8fd3
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a32:f000::132
-2620:149:a32:f000::143
+2620:149:a10:f000::135
+2620:149:a10:f000::148
 
 # Apple Music — play.music.apple.com
-2600:1418:a000:10::17c1:c80f
-2600:1418:a000:10::17c1:c813
+2600:1408:a:53::170f:354
+2600:1408:a:53::170f:35a
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:26::774
+2a04:4e42:95::774
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a32:f000::138
-2620:149:a32:f000::149
+2620:149:a10:f000::133
+2620:149:a10:f000::137

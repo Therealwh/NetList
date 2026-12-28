@@ -2,46 +2,46 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Ubisoft — ubisoft-orbit-savegames.s3.amazonaws.com
-16.15.237.169
-16.15.238.121
-16.15.244.6
-16.15.245.202
-16.15.245.252
-16.182.37.210
-52.216.62.90
-52.217.202.26
+16.15.191.59
+16.15.228.102
+16.15.253.204
+16.15.255.167
+16.182.108.42
+52.216.204.166
+52.217.89.224
+54.231.202.202
 
 # Ubisoft — ubisoft-uplay-savegames.s3.amazonaws.com
-16.15.162.253
-16.15.169.253
-16.15.171.47
-16.15.174.161
-16.15.213.254
-16.15.239.14
-16.15.254.107
-54.231.229.218
+16.15.161.166
+16.15.183.116
+16.15.212.137
+16.15.244.84
+52.216.217.66
+52.217.36.232
+54.231.226.202
+54.231.228.2
 
 # Ubisoft — ubisoft.com
-18.238.132.103
-18.238.132.68
-18.238.132.71
-18.238.132.84
+3.168.102.112
+3.168.102.114
+3.168.102.4
+3.168.102.81
 
 # Ubisoft — ubisoft.siteintercept.qualtrics.com
 104.17.208.240
 104.17.209.240
 
 # Ubisoft — ubistatic1-a.akamaihd.net
-23.220.206.29
-23.220.206.62
+23.218.217.189
+23.218.217.190
 
 # Ubisoft — ubistatic10-a.akamaihd.net
-23.220.206.30
-23.220.206.77
+23.218.216.143
+23.218.216.151
 
 # Ubisoft — ubistatic11-a.akamaihd.net
-23.220.206.13
-23.220.206.63
+23.218.217.134
+23.218.217.138
 
 # Ubisoft — ubistatic12-a.akamaihd.net
 # (no public DNS addresses found)
@@ -50,88 +50,80 @@
 # (no public DNS addresses found)
 
 # Ubisoft — ubistatic14-a.akamaihd.net
-23.220.206.43
-23.220.206.49
+23.218.217.148
+23.218.217.171
 
 # Ubisoft — ubistatic15-a.akamaihd.net
 # (no public DNS addresses found)
 
 # Ubisoft — ubistatic16-a.akamaihd.net
-23.32.45.23
-23.32.45.29
+23.205.105.166
+23.205.105.175
 
 # Ubisoft — ubistatic17-a.akamaihd.net
-23.195.81.112
-23.195.81.96
+23.205.106.143
+23.205.106.169
 
 # Ubisoft — ubistatic18-a.akamaihd.net
-23.195.81.121
-23.195.81.72
+23.215.0.37
+23.215.0.46
 
 # Ubisoft — ubistatic19-a.akamaihd.net
-23.195.81.57
-23.195.81.73
+23.215.0.43
+23.215.0.49
 
 # Ubisoft — ubistatic2-a.akamaihd.net
-23.220.206.19
-23.220.206.69
+23.218.217.136
+23.218.217.137
 
 # Ubisoft — ubistatic20-a.akamaihd.net
-23.195.81.58
-23.195.81.67
+23.205.106.169
+23.205.106.189
 
 # Ubisoft — ubistatic21-a.akamaihd.net
-23.195.81.104
-23.195.81.67
+23.215.0.47
+23.215.0.48
 
 # Ubisoft — ubistatic22-a.akamaihd.net
-23.195.81.83
-23.195.81.99
+23.215.0.38
+23.215.0.49
 
 # Ubisoft — ubistatic23-a.akamaihd.net
-23.195.81.80
-23.195.81.89
+23.205.106.152
+23.205.106.184
 
 # Ubisoft — ubistatic24-a.akamaihd.net
-23.195.81.107
-23.195.81.66
+23.205.106.166
+23.205.106.177
 
 # Ubisoft — ubistatic3-a.akamaihd.net
-23.220.206.19
-23.220.206.47
+23.218.217.137
+23.218.217.175
 
 # Ubisoft — ubistatic4-a.akamaihd.net
-23.220.206.59
-23.220.206.67
+23.205.105.160
+23.205.105.175
 
 # Ubisoft — ubistatic5-a.akamaihd.net
-23.220.206.13
-23.220.206.7
+23.218.217.141
+23.218.217.159
 
 # Ubisoft — ubistatic6-a.akamaihd.net
-23.220.206.11
-23.220.206.23
-23.220.206.32
-23.220.206.38
-23.220.206.47
-23.220.206.48
-23.220.206.63
-23.220.206.76
+23.205.105.138
+23.205.105.155
 
 # Ubisoft — ubistatic7-a.akamaihd.net
-23.220.206.19
-23.220.206.48
+23.218.217.135
+23.218.217.183
 
 # Ubisoft — ubistatic8-a.akamaihd.net
-23.220.206.66
-23.220.206.69
+23.218.217.161
+23.218.217.175
 
 # Ubisoft — ubistatic9-a.akamaihd.net
-23.220.206.51
-23.220.206.56
+23.205.105.141
+23.205.105.180
 
 # Ubisoft — uplaypc-s-ubisoft.cdn.ubi.com
-23.220.206.17
-23.220.206.28
-23.220.206.54
-23.220.206.6
+23.218.217.134
+23.218.217.141
