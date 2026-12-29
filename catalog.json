@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "dataset": "netlist",
-  "generated_at": "2026-12-18T09:17:35+00:00",
+  "generated_at": "2026-12-29T10:35:28+00:00",
   "notice": "Кандидаты для проверки: наличие домена в списке не подтверждает блокировку, доступность или принадлежность IP сервису.",
   "counts": {
     "services": 280,
     "categories": 28,
-    "domains": 24159
+    "domains": 24140
   },
   "categories": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "developer_tools",
       "services_count": 14,
-      "domains_count": 116
+      "domains_count": 96
     },
     {
       "id": "file_sharing",
@@ -107,7 +107,7 @@
     {
       "id": "os_security",
       "services_count": 11,
-      "domains_count": 2665
+      "domains_count": 2666
     },
     {
       "id": "search_ecosystems",
@@ -1480,6 +1480,7 @@
         "desktopmovies.org",
         "detaliczny.com",
         "developer-advisor.com",
+        "device-config.pcms.apple.com",
         "device-manager.us",
         "deviceenrollment.apple.com",
         "deviceservices-external.apple.com",
@@ -2328,7 +2329,7 @@
         "xp.apple.com",
         "yourmonsterbeats.com"
       ],
-      "domain_count": 1744,
+      "domain_count": 1745,
       "categories": [
         "os_security"
       ],
@@ -4913,32 +4914,12 @@
         "npmjs.com",
         "npmjs.org",
         "opensource.guide",
-        "productionresultssa0.blob.core.windows.net",
-        "productionresultssa1.blob.core.windows.net",
-        "productionresultssa10.blob.core.windows.net",
-        "productionresultssa11.blob.core.windows.net",
-        "productionresultssa12.blob.core.windows.net",
-        "productionresultssa13.blob.core.windows.net",
-        "productionresultssa14.blob.core.windows.net",
-        "productionresultssa15.blob.core.windows.net",
-        "productionresultssa16.blob.core.windows.net",
-        "productionresultssa17.blob.core.windows.net",
-        "productionresultssa18.blob.core.windows.net",
-        "productionresultssa19.blob.core.windows.net",
-        "productionresultssa2.blob.core.windows.net",
-        "productionresultssa3.blob.core.windows.net",
-        "productionresultssa4.blob.core.windows.net",
-        "productionresultssa5.blob.core.windows.net",
-        "productionresultssa6.blob.core.windows.net",
-        "productionresultssa7.blob.core.windows.net",
-        "productionresultssa8.blob.core.windows.net",
-        "productionresultssa9.blob.core.windows.net",
         "rawgit.com",
         "rawgithub.com",
         "repo.new",
         "thegithubshop.com"
       ],
-      "domain_count": 56,
+      "domain_count": 36,
       "categories": [
         "developer_tools"
       ],

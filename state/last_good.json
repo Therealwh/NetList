@@ -2,7 +2,7 @@
   "counts": {
     "services": 280,
     "categories": 28,
-    "domains": 24159
+    "domains": 24140
   },
   "services": {
     "1337x": {
@@ -48,7 +48,7 @@
       "domain_count": 1
     },
     "apple": {
-      "domain_count": 1744
+      "domain_count": 1745
     },
     "apple-music": {
       "domain_count": 16
@@ -234,7 +234,7 @@
       "domain_count": 1
     },
     "github": {
-      "domain_count": 56
+      "domain_count": 36
     },
     "github-pages": {
       "domain_count": 30

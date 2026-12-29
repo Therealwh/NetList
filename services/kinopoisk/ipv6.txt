@@ -5,8 +5,8 @@
 2a02:6b8::473
 
 # Кинопоиск — kp-config-smart-tv.akamaized.net
-2600:1402:9800:f02::1730:f68b
-2600:1402:9800:f04::17d5:1a0e
+2600:1406:2e00:b02::170b:e824
+2600:1406:2e00:b03::170b:e81c
 
 # Кинопоиск — kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
 # (no public DNS addresses found)

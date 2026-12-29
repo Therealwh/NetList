@@ -12,17 +12,17 @@
 # (no public DNS addresses found)
 
 # GitHub — github-api.arkoselabs.com
-2600:9000:201f:3400:1a:387f:96c0:93a1/128
-2600:9000:201f:5000:1a:387f:96c0:93a1/128
-2600:9000:201f:6c00:1a:387f:96c0:93a1/128
-2600:9000:201f:6e00:1a:387f:96c0:93a1/128
-2600:9000:201f:9600:1a:387f:96c0:93a1/128
-2600:9000:201f:a00:1a:387f:96c0:93a1/128
-2600:9000:201f:b200:1a:387f:96c0:93a1/128
-2600:9000:201f:b400:1a:387f:96c0:93a1/128
+2600:9000:2119:1a00:1a:387f:96c0:93a1/128
+2600:9000:2119:200:1a:387f:96c0:93a1/128
+2600:9000:2119:5200:1a:387f:96c0:93a1/128
+2600:9000:2119:5600:1a:387f:96c0:93a1/128
+2600:9000:2119:9800:1a:387f:96c0:93a1/128
+2600:9000:2119:ba00:1a:387f:96c0:93a1/128
+2600:9000:2119:c000:1a:387f:96c0:93a1/128
+2600:9000:2119:e400:1a:387f:96c0:93a1/128
 
 # GitHub — github-atom-io-herokuapp-com.freetls.fastly.net
-2a04:4e42:79::591/128
+2a04:4e42:2f::591/128
 
 # GitHub — github-avatars.oss-cn-hongkong.aliyuncs.com
 # (no public DNS addresses found)
@@ -121,66 +121,6 @@
 2606:4700::6810:b22/128
 
 # GitHub — opensource.guide
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa0.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa1.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa10.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa11.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa12.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa13.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa14.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa15.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa16.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa17.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa18.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa19.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa2.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa3.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa4.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa5.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa6.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa7.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa8.blob.core.windows.net
-# (no public DNS addresses found)
-
-# GitHub — productionresultssa9.blob.core.windows.net
 # (no public DNS addresses found)
 
 # GitHub — rawgit.com
