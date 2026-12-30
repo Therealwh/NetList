@@ -2,7 +2,7 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # WeTransfer — wetransfer.com
-65.8.180.106
-65.8.180.39
-65.8.180.49
-65.8.180.75
+13.226.238.12
+13.226.238.59
+13.226.238.76
+13.226.238.83

@@ -2,8 +2,8 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Госуслуги — esia.gosuslugi.ru
-109.207.2.205
-109.207.9.205
+213.59.253.8
+213.59.254.8
 
 # Госуслуги — gosuslugi.ru
 213.59.253.7

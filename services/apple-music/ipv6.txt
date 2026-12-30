@@ -2,62 +2,62 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Apple Music — amp-api-edge.media.apple.com
-2a04:4e42:a::774
+2a04:4e42:79::774
 
 # Apple Music — amp-api-edge.music.apple.com
-2a04:4e42:a::774
+2a04:4e42:79::774
 
 # Apple Music — amp-api.music.apple.com
-2a04:4e42:a::774
+2a04:4e42:79::774
 
 # Apple Music — aod-ssl.itunes.apple.com
-2620:149:a00:f000::158
-2620:149:a00:f000::160
+2620:149:a10:f000::154
+2620:149:a10:f000::158
 
 # Apple Music — aod.itunes.apple.com
-2620:149:a00:f000::139
-2620:149:a00:f000::146
+2620:149:a10:f000::141
+2620:149:a10:f000::147
 
 # Apple Music — applemusic.com
 # (no public DNS addresses found)
 
 # Apple Music — audio-ssl.itunes.apple.com
-2620:149:a00:f000::157
-2620:149:a00:f000::162
+2620:149:a10:f000::151
+2620:149:a10:f000::152
 
 # Apple Music — audio.itunes.apple.com
-2620:149:a00:f000::132
-2620:149:a00:f000::135
+2620:149:a10:f000::134
+2620:149:a10:f000::146
 
 # Apple Music — blobstore.apple.com
 # (no public DNS addresses found)
 
 # Apple Music — js-cdn.music.apple.com
-2600:1406:2e00:1c::1743:2149
-2600:1406:2e00:1c::1743:2169
+2600:1408:5400:2::170c:9285
+2600:1408:5400:2::170c:92a3
 
 # Apple Music — music.apple.com
-2600:1406:2e00:481::2a1
-2600:1406:2e00:495::2a1
-2600:1406:2e00:49e::2a1
-2600:1406:2e00:4a3::2a1
-2600:1406:2e00:4ac::2a1
+2600:141b:1c00:983::2a1
+2600:141b:1c00:98e::2a1
+2600:141b:1c00:991::2a1
+2600:141b:1c00:996::2a1
+2600:141b:1c00:99d::2a1
 
 # Apple Music — musicstatus.music.apple.com
-2600:1406:2e00:1c::1743:2153
-2600:1406:2e00:1c::1743:2154
+2600:1408:c400:5a::addf:a3ce
+2600:1408:c400:5a::addf:a3d3
 
 # Apple Music — mvod.itunes.apple.com
-2620:149:a00:f000::135
-2620:149:a00:f000::139
+2620:149:a10:f000::142
+2620:149:a10:f000::150
 
 # Apple Music — play.music.apple.com
-2600:1406:2e00:63::173d:f6d7
-2600:1406:2e00:63::173d:f6d9
+2600:1408:c400:28::17da:d888
+2600:1408:c400:28::17da:d895
 
 # Apple Music — speedysub.music.apple.com
-2a04:4e42:a::774
+2a04:4e42:95::774
 
 # Apple Music — streamingaudio.itunes.apple.com
-2620:149:a00:f000::143
-2620:149:a00:f000::147
+2620:149:a10:f000::145
+2620:149:a10:f000::150

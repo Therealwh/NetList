@@ -5,29 +5,29 @@
 140.82.114.17
 
 # GitHub Pages — dependabot.com
-140.82.113.17
+140.82.114.17
 
 # GitHub Pages — ghcr.io
-172.182.252.136
+140.82.112.33
 
 # GitHub Pages — git.io
-140.82.114.21
+140.82.112.21
 
 # GitHub Pages — github-atom-io-herokuapp-com.freetls.fastly.net
-151.101.202.79
+146.75.38.79
 
 # GitHub Pages — github-avatars.oss-cn-hongkong.aliyuncs.com
 47.79.66.58
 
 # GitHub Pages — github-cloud.s3.amazonaws.com
-16.15.171.207
-16.15.175.112
-16.15.215.14
-16.15.228.11
-16.15.237.195
-16.15.237.39
-16.15.245.252
-52.217.125.162
+16.15.160.84
+16.15.183.16
+16.15.230.128
+16.15.252.207
+16.15.255.254
+52.216.43.242
+52.217.125.154
+54.231.235.202
 
 # GitHub Pages — github.blog
 185.199.108.105
@@ -36,13 +36,13 @@
 185.199.111.105
 
 # GitHub Pages — github.com
-172.182.252.133
+140.82.114.3
 
 # GitHub Pages — github.community
 140.82.114.18
 
 # GitHub Pages — github.dev
-20.99.227.183
+52.224.38.193
 
 # GitHub Pages — github.io
 185.199.108.153
@@ -103,7 +103,7 @@
 185.199.111.153
 
 # GitHub Pages — npm.community
-140.82.114.17
+140.82.113.17
 
 # GitHub Pages — npmjs.com
 104.17.134.117
@@ -137,7 +137,7 @@
 # (no public DNS addresses found)
 
 # GitHub Pages — repo.new
-140.82.113.18
+140.82.114.18
 
 # GitHub Pages — thegithubshop.com
 23.227.38.65
