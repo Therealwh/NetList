@@ -10,16 +10,13 @@
 2001:4860:482d:1300::/128
 
 # Google Drive — drive.google.com
-2607:f8b0:4004:c23::64/128
-2607:f8b0:4004:c23::66/128
-2607:f8b0:4004:c23::71/128
-2607:f8b0:4004:c23::8a/128
+2607:f8b0:400a:808::200e/128
 
 # Google Drive — googledrive.com
-2607:f8b0:4004:c06::84/128
+2607:f8b0:400a:800::2001/128
 
 # Google Drive — googleusercontent.com
-2607:f8b0:4004:c08::84/128
+2607:f8b0:400a:80c::2001/128
 
 # Google Drive — www.googleapis.com
 2001:4860:4840:400::/128

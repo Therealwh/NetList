@@ -41,8 +41,7 @@
 # (no public DNS addresses found)
 
 # shuffle.com — game-provider.shuffle.com
-2606:4700:3108::ac42:2873/128
-2606:4700:3108::ac42:2b8d/128
+# (no public DNS addresses found)
 
 # shuffle.com — genius-receiver.shuffle.com
 # (no public DNS addresses found)
