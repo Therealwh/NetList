@@ -6,12 +6,12 @@
 2606:4700::6812:572a
 
 # Netflix — e13252.dscg.akamaiedge.net
-2600:1409:9800:1a86::33c4
-2600:1409:9800:1a8c::33c4
+2600:141b:1c00:2080::33c4
+2600:141b:1c00:2087::33c4
 
 # Netflix — fast.com
-2600:1409:9800:1a83::24fe
-2600:1409:9800:1a85::24fe
+2600:1408:ec00:1387::24fe
+2600:1408:ec00:138e::24fe
 
 # Netflix — flxvpn.net
 # (no public DNS addresses found)

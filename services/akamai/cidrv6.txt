@@ -1,7 +1,7 @@
 # Exact IPv6 host routes (/128); not service-owned ranges.
 # Akamai — akamai.com
-2600:1409:9800:ac::172e:e4af/128
-2600:1409:9800:ac::172e:e4b0/128
+2600:141b:f000:3b::1731:f845/128
+2600:141b:f000:3b::1731:f851/128
 
 # Akamai — akamai.net
 # (no public DNS addresses found)

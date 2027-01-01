@@ -3,10 +3,10 @@
 # (no public DNS addresses found)
 
 # Nintendo — ac-pocketcamp.com
-13.249.74.11/32
-13.249.74.27/32
-13.249.74.82/32
-13.249.74.94/32
+13.33.67.28/32
+13.33.67.38/32
+13.33.67.89/32
+13.33.67.94/32
 
 # Nintendo — amiibo.com
 151.101.130.132/32
@@ -38,14 +38,14 @@
 192.159.190.35/32
 
 # Nintendo — drmario-world.com
-23.196.150.28/32
+23.13.156.41/32
 
 # Nintendo — excitebots.com
 192.159.190.35/32
 3.218.0.127/32
 
 # Nintendo — fire-emblem-heroes.com
-23.44.240.123/32
+104.81.164.126/32
 
 # Nintendo — fireemblemawakening.com
 192.159.190.32/32
@@ -105,8 +105,9 @@
 3.218.0.127/32
 
 # Nintendo — miitomo.com
-23.46.228.140/32
-23.46.228.143/32
+23.62.230.31/32
+23.62.230.38/32
+23.62.230.8/32
 
 # Nintendo — miitomo.com.cn
 165.160.13.20/32
@@ -417,7 +418,7 @@
 3.218.0.127/32
 
 # Nintendo — supermariorun.com
-23.196.155.213/32
+23.13.160.220/32
 
 # Nintendo — superpapermario.com
 192.159.190.35/32
