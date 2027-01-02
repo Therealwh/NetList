@@ -2,14 +2,14 @@
 # Groups are labelled by domain; IPs may be shared by CDNs/hosting providers.
 # DNS answers change and do not prove exclusive service ownership.
 # Tidal — tidal-cms.s3.amazonaws.com
-16.15.161.30
-16.15.167.138
-16.15.236.123
-16.15.244.38
-16.15.252.51
-52.216.48.194
-54.231.161.18
-54.231.196.74
+16.15.169.161
+16.15.239.171
+16.15.252.105
+16.182.36.122
+16.182.67.202
+52.216.48.186
+52.217.37.64
+54.231.195.106
 
 # Tidal — tidal.com
 13.226.209.123

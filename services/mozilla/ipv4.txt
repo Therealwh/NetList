@@ -33,10 +33,10 @@
 3.33.139.32
 
 # Mozilla — firefoxusercontent.com
-13.249.30.111
-13.249.30.52
-13.249.30.8
-13.249.30.88
+3.170.3.22
+3.170.3.38
+3.170.3.49
+3.170.3.77
 
 # Mozilla — getpocket.com
 18.160.41.63
@@ -46,7 +46,7 @@
 
 # Mozilla — incoming-telemetry.thunderbird.net
 184.195.212.233
-52.3.217.54
+34.192.175.227
 
 # Mozilla — incoming.telemetry.mozilla.org
 34.54.185.247

@@ -7,13 +7,13 @@
 
 # Binance — binance.com
 13.196.245.47/32
+13.197.110.174/32
 35.73.182.180/32
-54.95.75.3/32
 
 # Binance — binance.me
 13.196.245.47/32
+13.197.110.174/32
 35.73.182.180/32
-54.95.75.3/32
 
 # Binance — binancecnt.com
 # (no public DNS addresses found)
